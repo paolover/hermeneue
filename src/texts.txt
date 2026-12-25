@@ -1,0 +1,237 @@
+#volpe|Esopo|Ἀλώπηξ καὶ βότρυς|La volpe e l'uva|Favole, Perry 15|facile|prosa
+@
+Ἀλώπηξ {λιμώττουσα|λιμώττω|part pres a nom f s}, ὡς {ἐθεάσατο|θεάομαι|ind aor m 3s} ἀπό τινος ἀναδενδράδος βότρυας {κρεμαμένους|κρεμάννυμι|part pres mp acc m p}, {!ἠβουλήθη|βούλομαι|ind aor p 3s} αὐτῶν {περιγενέσθαι|περιγίγνομαι|inf aor m} καὶ οὐκ {!ἠδύνατο|δύναμαι|ind impf mp 3s}.
+= Una volpe {1:affamata}, come {2:vide} dei grappoli d'uva {3:che pendevano} da una vite rampicante, {4:volle} {5:impadronirsene}, ma non {6:poteva}.
+~ ἠβουλήθη e ἠδύνατο hanno il doppio aumento (ἠ- invece di ἐ-). περιγίγνομαι regge il genitivo (αὐτῶν).
+{Ἀπαλλαττομένη|ἀπαλλάττω|part pres mp nom f s} δὲ πρὸς ἑαυτὴν {!εἶπεν|λέγω|ind aor a 3s}· «Ὄμφακές {εἰσιν|εἰμί|ind pres a 3p}.»
+= {1:Andandosene}, allora, {2:disse} tra sé: «{3:Sono} acerbi».
+Οὕτω καὶ τῶν ἀνθρώπων ἔνιοι τῶν πραγμάτων {ἐφικέσθαι|ἐφικνέομαι|inf aor m} μὴ {δυνάμενοι|δύναμαι|part pres mp nom m p} δι᾽ ἀσθένειαν τοὺς καιροὺς {!αἰτιῶνται|αἰτιάομαι|ind pres mp 3p}.
+= Così anche alcuni uomini, non {2:potendo} {1:raggiungere} i loro scopi per debolezza, {3:danno la colpa} alle circostanze.
+~ τῶν πραγμάτων è genitivo retto da ἐφικέσθαι, «giungere a, conseguire».
+#leone|Esopo|Λέων μῦν φοβηθεὶς καὶ ἀλώπηξ|Il leone spaventato dal topo e la volpe|Favole, Perry 146|facile|prosa
+@
+Λέοντος {κοιμωμένου|κοιμάω|part pres mp gen m s} μῦς τὸ σῶμα {!διέδραμεν|διατρέχω|ind aor a 3s}.
+= Mentre un leone {1:dormiva}, un topo gli {2:corse} su tutto il corpo.
+~ Λέοντος κοιμωμένου: genitivo assoluto con valore temporale.
+Ὁ δὲ {ἐξαναστὰς|ἐξανίστημι|part aor a nom m s} πανταχόθεν {!περιειλίττετο|περιελίττω|ind impf mp 3s} {ζητῶν|ζητέω|part pres a nom m s} τὸν {προσεληλυθότα|προσέρχομαι|part perf a acc m s}.
+= Quello, {1:balzato in piedi}, {2:si rigirava} da ogni parte {3:cercando} {4:chi gli si era avvicinato}.
+Ἀλώπηξ δὲ αὐτὸν {θεασαμένη|θεάομαι|part aor m nom f s} {!ὠνείδιζεν|ὀνειδίζω|ind impf a 3s}, εἰ λέων {ὤν|εἰμί|part pres a nom m s} μῦν {ηὐλαβήθη|εὐλαβέομαι|ind aor p 3s}.
+= Una volpe, {1:vedendolo}, lo {2:rimproverava} perché, pur {3:essendo} un leone, {4:aveva avuto paura} di un topo.
+Καὶ ὃς {!ἀπεκρίνατο|ἀποκρίνομαι|ind aor m 3s}· «Οὐ τὸν μῦν {ἐφοβήθην|φοβέω|ind aor p 1s}, {ἐθαύμασα|θαυμάζω|ind aor a 1s} δὲ εἴ τις λέοντος {κοιμωμένου|κοιμάω|part pres mp gen m s} τὸ σῶμα {ἐπιδραμεῖν|ἐπιτρέχω|inf aor a} {ἐτόλμησεν|τολμάω|ind aor a 3s}.»
+= E quello {1:rispose}: «Non {2:ho avuto paura} del topo: {3:mi sono meravigliato} che qualcuno {6:abbia osato} {5:correre} sul corpo di un leone {4:che dorme}».
+~ Καὶ ὅς: qui ὅς ha l'antico valore dimostrativo, «ed egli».
+Ὁ λόγος {!διδάσκει|διδάσκω|ind pres a 3s} τοὺς φρονίμους τῶν ἀνθρώπων μηδὲ τῶν μετρίων πραγμάτων {καταφρονεῖν|καταφρονέω|inf pres a}.
+= La favola {1:insegna} agli uomini assennati a non {2:disprezzare} neppure le cose modeste.
+#ciro|Senofonte|Κύρου Ἀνάβασις|La giovinezza di Ciro|Anabasi I, 1, 1-4|facile|prosa
+@ I, 1, 1-2
+Δαρείου καὶ Παρυσάτιδος {!γίγνονται|γίγνομαι|ind pres mp 3p} παῖδες δύο, πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος·
+= Da Dario e Parisatide {1:nascono} due figli: il maggiore Artaserse, il minore Ciro.
+~ Presente storico. Δαρείου καὶ Παρυσάτιδος: genitivo di origine.
+ἐπεὶ δὲ {ἠσθένει|ἀσθενέω|ind impf a 3s} Δαρεῖος καὶ {ὑπώπτευε|ὑποπτεύω|ind impf a 3s} τελευτὴν τοῦ βίου, {!ἐβούλετο|βούλομαι|ind impf mp 3s} τὼ παῖδε ἀμφοτέρω {παρεῖναι|πάρειμι|inf pres a}.
+= Quando Dario {1:era malato} e {2:presentiva} la fine della vita, {3:voleva} che entrambi i figli gli {4:fossero accanto}.
+~ τὼ παῖδε ἀμφοτέρω: duale accusativo, soggetto dell'infinitiva.
+ὁ μὲν οὖν πρεσβύτερος {παρὼν|πάρειμι|part pres a nom m s} {!ἐτύγχανε|τυγχάνω|ind impf a 3s}·
+= Il maggiore, dunque, {2:si trovava per caso} {1:lì presente};
+~ τυγχάνω con il participio predicativo: «trovarsi per caso a…».
+Κῦρον δὲ {!μεταπέμπεται|μεταπέμπω|ind pres mp 3s} ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην {ἐποίησε|ποιέω|ind aor a 3s}, καὶ στρατηγὸν δὲ αὐτὸν {!ἀπέδειξε|ἀποδείκνυμι|ind aor a 3s} πάντων ὅσοι ἐς Καστωλοῦ πεδίον {ἁθροίζονται|ἁθροίζω|ind pres mp 3p}.
+= Ciro, invece, lo {1:fa venire} dalla provincia di cui lo {2:aveva fatto} satrapo; e lo {3:aveva nominato} anche comandante di tutti quelli che {4:si radunano} nella piana di Castolo.
+@ I, 1, 2-3
+{!ἀναβαίνει|ἀναβαίνω|ind pres a 3s} οὖν ὁ Κῦρος {λαβὼν|λαμβάνω|part aor a nom m s} Τισσαφέρνην ὡς φίλον, καὶ τῶν Ἑλλήνων {ἔχων|ἔχω|part pres a nom m s} ὁπλίτας {!ἀνέβη|ἀναβαίνω|ind aor a 3s} τριακοσίους, ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον.
+= Ciro dunque {1:sale verso l'interno} {2:prendendo con sé} Tissaferne, che credeva amico, e {4:vi salì} {3:con} trecento opliti greci e il loro comandante, Senia di Parrasia.
+~ ἀναβαίνω indica il viaggio dalla costa verso l'interno: da qui il titolo Anabasi.
+ἐπεὶ δὲ {ἐτελεύτησε|τελευτάω|ind aor a 3s} Δαρεῖος καὶ {κατέστη|καθίστημι|ind aor a 3s} εἰς τὴν βασιλείαν Ἀρταξέρξης, Τισσαφέρνης {!διαβάλλει|διαβάλλω|ind pres a 3s} τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς {ἐπιβουλεύοι|ἐπιβουλεύω|ott pres a 3s} αὐτῷ.
+= Quando Dario {1:morì} e Artaserse {2:salì} al trono, Tissaferne {3:calunnia} Ciro presso il fratello, dicendo che {4:tramava} contro di lui.
+~ ἐπιβουλεύοι: ottativo obliquo, dopo un presente storico.
+ὁ δὲ {!πείθεται|πείθω|ind pres mp 3s} καὶ {!συλλαμβάνει|συλλαμβάνω|ind pres a 3s} Κῦρον ὡς {ἀποκτενῶν|ἀποκτείνω|part fut a nom m s}·
+= Quello {1:si lascia persuadere} e {2:fa arrestare} Ciro con l'intenzione di {3:ucciderlo};
+~ ὡς con il participio futuro esprime il fine.
+ἡ δὲ μήτηρ {ἐξαιτησαμένη|ἐξαιτέω|part aor m nom f s} αὐτὸν {!ἀποπέμπει|ἀποπέμπω|ind pres a 3s} πάλιν ἐπὶ τὴν ἀρχήν.
+= ma la madre, {1:ottenutane la grazia con le preghiere}, lo {2:rimanda} di nuovo nella sua provincia.
+@ I, 1, 4
+ὁ δ᾽ ὡς {ἀπῆλθε|ἀπέρχομαι|ind aor a 3s} {κινδυνεύσας|κινδυνεύω|part aor a nom m s} καὶ {ἀτιμασθείς|ἀτιμάζω|part aor p nom m s}, {!βουλεύεται|βουλεύω|ind pres mp 3s} ὅπως μήποτε ἔτι {ἔσται|εἰμί|ind fut m 3s} ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν {δύνηται|δύναμαι|cong pres mp 3s}, {βασιλεύσει|βασιλεύω|ind fut a 3s} ἀντ᾽ ἐκείνου.
+= Egli, quando {1:fu partito} dopo {2:aver corso pericolo} ed {3:essere stato disonorato}, {4:medita} come non {5:essere} mai più in potere del fratello, ma, {6:se possibile}, {7:regnare} al suo posto.
+~ ὅπως con l'indicativo futuro dopo un verbo di cura (βουλεύεται). ἤν = ἐάν.
+Παρύσατις μὲν δὴ ἡ μήτηρ {!ὑπῆρχε|ὑπάρχω|ind impf a 3s} τῷ Κύρῳ, {φιλοῦσα|φιλέω|part pres a nom f s} αὐτὸν μᾶλλον ἢ τὸν {βασιλεύοντα|βασιλεύω|part pres a acc m s} Ἀρταξέρξην.
+= La madre Parisatide {1:stava dalla parte} di Ciro, {2:poiché lo amava} più di Artaserse {3:che regnava}.
+#erodoto|Erodoto|Ἱστορίης ἀπόδεξις|Il proemio delle Storie|Storie, proemio|medio|prosa ionica
+@
+Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε,
+= Questa è l'esposizione della ricerca di Erodoto di Alicarnasso,
+~ Frase nominale: è sottinteso ἐστί. ἱστορίης: ionico per ἱστορίας.
+ὡς μήτε τὰ {γενόμενα|γίγνομαι|part aor m nom n p} ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα {γένηται|γίγνομαι|cong aor m 3s},
+= affinché {1:le imprese compiute} dagli uomini non {2:svaniscano} con il tempo,
+~ ὡς con il congiuntivo: proposizione finale. Soggetto neutro plurale, verbo singolare.
+μήτε ἔργα μεγάλα τε καὶ θωμαστά, τὰ μὲν Ἕλλησι, τὰ δὲ βαρβάροισι {ἀποδεχθέντα|ἀποδείκνυμι|part aor p nom n p}, ἀκλέα {γένηται|γίγνομαι|cong aor m 3s},
+= e le opere grandi e meravigliose, {1:compiute} le une dai Greci, le altre dai barbari, non {2:restino} senza gloria;
+~ θωμαστά: ionico per θαυμαστά. Ἕλλησι, βαρβάροισι: dativi d'agente.
+τά τε ἄλλα καὶ δι᾽ ἣν αἰτίην {ἐπολέμησαν|πολεμέω|ind aor a 3p} ἀλλήλοισι.
+= e, tra l'altro, per quale causa {1:si fecero guerra} gli uni con gli altri.
+#tucidide|Tucidide|Ξυγγραφή|La guerra più grande|Storie I, 1, 1-3|difficile|prosa
+@ I, 1, 1
+Θουκυδίδης Ἀθηναῖος {!ξυνέγραψε|συγγράφω|ind aor a 3s} τὸν πόλεμον τῶν Πελοποννησίων καὶ Ἀθηναίων, ὡς {ἐπολέμησαν|πολεμέω|ind aor a 3p} πρὸς ἀλλήλους,
+= Tucidide di Atene {1:ha narrato} la guerra dei Peloponnesiaci e degli Ateniesi, come {2:combatterono} tra loro,
+~ ξυν- è la forma attica antica di συν-.
+{ἀρξάμενος|ἄρχω|part aor m nom m s} εὐθὺς {καθισταμένου|καθίστημι|part pres mp gen m s} καὶ {ἐλπίσας|ἐλπίζω|part aor a nom m s} μέγαν τε {ἔσεσθαι|εἰμί|inf fut m} καὶ ἀξιολογώτατον τῶν {προγεγενημένων|προγίγνομαι|part perf mp gen m p},
+= {1:cominciando} subito, {2:al suo scoppiare}, e {3:prevedendo} che {4:sarebbe stata} grande e la più degna di memoria tra {5:quelle avvenute prima},
+~ καθισταμένου: genitivo assoluto con πολέμου sottinteso.
+{τεκμαιρόμενος|τεκμαίρομαι|part pres mp nom m s} ὅτι {ἀκμάζοντές|ἀκμάζω|part pres a nom m p} τε {ᾖσαν|εἶμι|ind impf a 3p} ἐς αὐτὸν ἀμφότεροι παρασκευῇ τῇ πάσῃ
+= {1:deducendolo} dal fatto che entrambi {3:vi andavano} {2:al culmine della forza} in ogni genere di preparativi
+~ ᾖσαν è l'imperfetto di εἶμι «andare»; alcuni editori leggono ἦσαν, da εἰμί «essere».
+καὶ τὸ ἄλλο Ἑλληνικὸν {ὁρῶν|ὁράω|part pres a nom m s} {ξυνιστάμενον|συνίστημι|part pres mp acc n s} πρὸς ἑκατέρους, τὸ μὲν εὐθύς, τὸ δὲ καὶ {διανοούμενον|διανοέομαι|part pres mp acc n s}.
+= e {1:vedendo} il resto del mondo greco {2:schierarsi} con gli uni o con gli altri, una parte subito, l'altra {3:avendone l'intenzione}.
+@ I, 1, 2-3
+κίνησις γὰρ αὕτη μεγίστη δὴ τοῖς Ἕλλησιν {!ἐγένετο|γίγνομαι|ind aor m 3s} καὶ μέρει τινὶ τῶν βαρβάρων, ὡς δὲ {εἰπεῖν|λέγω|inf aor a} καὶ ἐπὶ πλεῖστον ἀνθρώπων.
+= Questo infatti {1:fu} il più grande sconvolgimento per i Greci e per una parte dei barbari e, {2:per così dire}, per la maggior parte degli uomini.
+τὰ γὰρ πρὸ αὐτῶν καὶ τὰ ἔτι παλαίτερα σαφῶς μὲν {εὑρεῖν|εὑρίσκω|inf aor a} διὰ χρόνου πλῆθος ἀδύνατα {!ἦν|εἰμί|ind impf a 3s},
+= I fatti precedenti e quelli ancora più antichi {2:era} impossibile {1:accertarli} con chiarezza, per la gran quantità di tempo trascorso;
+~ Soggetto neutro plurale (τὰ πρὸ αὐτῶν) con verbo al singolare.
+ἐκ δὲ τεκμηρίων ὧν ἐπὶ μακρότατον {σκοποῦντί|σκοπέω|part pres a dat m s} μοι {πιστεῦσαι|πιστεύω|inf aor a} {ξυμβαίνει|συμβαίνω|ind pres a 3s} οὐ μεγάλα {!νομίζω|νομίζω|ind pres a 1s} {γενέσθαι|γίγνομαι|inf aor m} οὔτε κατὰ τοὺς πολέμους οὔτε ἐς τὰ ἄλλα.
+= ma, in base agli indizi a cui {3:mi accade} di {2:prestar fede} {1:indagando} il più indietro possibile, {4:ritengo} che non {5:siano stati} grandi, né per le guerre né per il resto.
+#apologia|Platone|Ἀπολογία Σωκράτους|Socrate davanti ai giudici|Apologia di Socrate 17a-b; 29a-b|medio|prosa
+@ 17a-b
+Ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, {πεπόνθατε|πάσχω|ind perf a 2p} ὑπὸ τῶν ἐμῶν κατηγόρων, οὐκ {!οἶδα|οἶδα|ind perf a 1s}·
+= Che effetto {1:abbiate provato} voi, Ateniesi, a causa dei miei accusatori, non lo {2:so};
+~ οἶδα: perfetto con valore di presente.
+ἐγὼ δ᾽ οὖν καὶ αὐτὸς ὑπ᾽ αὐτῶν ὀλίγου ἐμαυτοῦ {!ἐπελαθόμην|ἐπιλανθάνομαι|ind aor m 1s}, οὕτω πιθανῶς {!ἔλεγον|λέγω|ind impf a 3p}.
+= quanto a me, per colpa loro {1:mi sono} quasi {1:dimenticato} di me stesso, tanto {2:parlavano} in modo persuasivo.
+~ ὀλίγου (δεῖν): «per poco». ἐπιλανθάνομαι regge il genitivo.
+καίτοι ἀληθές γε ὡς ἔπος {εἰπεῖν|λέγω|inf aor a} οὐδὲν {!εἰρήκασιν|λέγω|ind perf a 3p}.
+= Eppure di vero, {1:per così dire}, non {2:hanno detto} nulla.
+μάλιστα δὲ αὐτῶν ἓν {!ἐθαύμασα|θαυμάζω|ind aor a 1s} τῶν πολλῶν ὧν {ἐψεύσαντο|ψεύδω|ind aor m 3p},
+= Tra le molte menzogne che {2:hanno detto}, di una soprattutto {1:mi sono meravigliato}:
+~ ὧν: attrazione del relativo nel caso dell'antecedente (τῶν πολλῶν).
+τοῦτο ἐν ᾧ {ἔλεγον|λέγω|ind impf a 3p} ὡς {χρῆν|χρή|ind impf a 3s} ὑμᾶς {εὐλαβεῖσθαι|εὐλαβέομαι|inf pres mp} μὴ ὑπ᾽ ἐμοῦ {ἐξαπατηθῆτε|ἐξαπατάω|cong aor p 2p} ὡς δεινοῦ {ὄντος|εἰμί|part pres a gen m s} {λέγειν|λέγω|inf pres a}.
+= quella in cui {1:dicevano} che {2:bisognava} che voi {3:steste attenti} a non {4:essere ingannati} da me, {5:perché sarei} abile a {6:parlare}.
+~ μή con il congiuntivo dopo un verbo di timore e cautela.
+@ 29a-b
+τὸ γάρ τοι θάνατον {δεδιέναι|δείδω|inf perf a}, ὦ ἄνδρες, οὐδὲν ἄλλο {!ἐστὶν|εἰμί|ind pres a 3s} ἢ {δοκεῖν|δοκέω|inf pres a} σοφὸν {εἶναι|εἰμί|inf pres a} μὴ {ὄντα|εἰμί|part pres a acc m s}·
+= {1:Temere} la morte, infatti, cittadini, non {2:è} altro che {3:credere} di {4:essere} sapienti senza {5:esserlo}:
+~ τὸ… δεδιέναι: infinito sostantivato, soggetto di ἐστίν.
+{δοκεῖν|δοκέω|inf pres a} γὰρ {εἰδέναι|οἶδα|inf perf a} {!ἐστὶν|εἰμί|ind pres a 3s} ἃ οὐκ {οἶδεν|οἶδα|ind perf a 3s}.
+= {3:è}, infatti, {1:credere} di {2:sapere} ciò che non {4:si sa}.
+{!οἶδε|οἶδα|ind perf a 3s} μὲν γὰρ οὐδεὶς τὸν θάνατον οὐδ᾽ εἰ {τυγχάνει|τυγχάνω|ind pres a 3s} τῷ ἀνθρώπῳ πάντων μέγιστον {ὂν|εἰμί|part pres a nom n s} τῶν ἀγαθῶν,
+= Nessuno {1:conosce} la morte, né se {2:per caso} {3:sia} per l'uomo il più grande di tutti i beni,
+{!δεδίασι|δείδω|ind perf a 3p} δ᾽ ὡς εὖ {εἰδότες|οἶδα|part perf a nom m p} ὅτι μέγιστον τῶν κακῶν {ἐστι|εἰμί|ind pres a 3s}.
+= e invece la {1:temono} come se {2:sapessero} bene che {3:è} il più grande dei mali.
+#metafisica|Aristotele|Τὰ μετὰ τὰ φυσικά|Il desiderio di sapere|Metafisica I, 980a 21-27|medio|prosa
+@
+Πάντες ἄνθρωποι τοῦ {εἰδέναι|οἶδα|inf perf a} {!ὀρέγονται|ὀρέγω|ind pres mp 3p} φύσει.
+= Tutti gli uomini per natura {2:desiderano} {1:sapere}.
+~ ὀρέγομαι regge il genitivo: τοῦ εἰδέναι è un infinito sostantivato.
+σημεῖον δ᾽ ἡ τῶν αἰσθήσεων ἀγάπησις·
+= Ne è segno l'amore per le sensazioni:
+~ Frase nominale: è sottinteso ἐστί.
+καὶ γὰρ χωρὶς τῆς χρείας {!ἀγαπῶνται|ἀγαπάω|ind pres p 3p} δι᾽ αὑτάς, καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν ὀμμάτων.
+= infatti {1:sono amate} per sé stesse anche indipendentemente dall'utilità, e più di tutte quella che si ha per mezzo degli occhi.
+~ αὑτάς con spirito aspro = ἑαυτάς, riflessivo.
+οὐ γὰρ μόνον ἵνα {πράττωμεν|πράττω|cong pres a 1p} ἀλλὰ καὶ μηθὲν {μέλλοντες|μέλλω|part pres a nom m p} {πράττειν|πράττω|inf pres a} τὸ {ὁρᾶν|ὁράω|inf pres a} {!αἱρούμεθα|αἱρέω|ind pres mp 1p} ἀντὶ πάντων ὡς {εἰπεῖν|λέγω|inf aor a} τῶν ἄλλων.
+= Non solo per {1:agire}, infatti, ma anche quando non {2:abbiamo intenzione} di {3:fare} nulla, {5:preferiamo} il {4:vedere}, {6:per così dire}, a tutte le altre sensazioni.
+αἴτιον δ᾽ ὅτι μάλιστα {ποιεῖ|ποιέω|ind pres a 3s} {γνωρίζειν|γνωρίζω|inf pres a} ἡμᾶς αὕτη τῶν αἰσθήσεων καὶ πολλὰς {δηλοῖ|δηλόω|ind pres a 3s} διαφοράς.
+= La causa è che, tra le sensazioni, è questa che ci {1:fa} {2:conoscere} di più e ci {3:mostra} molte differenze.
+~ Nella principale (αἴτιον δέ) è sottinteso ἐστί.
+#epicuro|Epicuro|Ἐπιστολὴ πρὸς Μενοικέα|Mai troppo presto, mai troppo tardi|Lettera a Meneceo 122|medio|prosa
+@
+Μήτε νέος τις {ὢν|εἰμί|part pres a nom m s} {!μελλέτω|μέλλω|imp pres a 3s} {φιλοσοφεῖν|φιλοσοφέω|inf pres a}, μήτε γέρων {ὑπάρχων|ὑπάρχω|part pres a nom m s} {!κοπιάτω|κοπιάω|imp pres a 3s} {φιλοσοφῶν|φιλοσοφέω|part pres a nom m s}.
+= Né, {1:quando si è} giovani, {2:si indugi} a {3:filosofare}, né, {4:quando si è} vecchi, {5:ci si stanchi} di {6:filosofare}.
+~ μελλέτω, κοπιάτω: imperativi di terza persona, con negazione μήτε.
+οὔτε γὰρ ἄωρος οὐδείς {!ἐστιν|εἰμί|ind pres a 3s} οὔτε πάρωρος πρὸς τὸ κατὰ ψυχὴν {ὑγιαῖνον|ὑγιαίνω|part pres a acc n s}.
+= Nessuno, infatti, {1:è} troppo giovane né troppo vecchio per {2:la salute} dell'anima.
+ὁ δὲ {λέγων|λέγω|part pres a nom m s} ἢ μήπω τοῦ {φιλοσοφεῖν|φιλοσοφέω|inf pres a} {ὑπάρχειν|ὑπάρχω|inf pres a} ὥραν ἢ {παρεληλυθέναι|παρέρχομαι|inf perf a} τὴν ὥραν,
+= E {1:chi dice} che l'età di {2:filosofare} non {3:è} ancora giunta, o che {4:è già passata},
+~ ὁ λέγων: participio sostantivato, soggetto della frase seguente.
+ὅμοιός {!ἐστιν|εἰμί|ind pres a 3s} τῷ {λέγοντι|λέγω|part pres a dat m s} πρὸς εὐδαιμονίαν ἢ μὴ {παρεῖναι|πάρειμι|inf pres a} τὴν ὥραν ἢ μηκέτι {εἶναι|εἰμί|inf pres a}.
+= {1:è} simile a {2:chi dice} che, per la felicità, il momento non {3:è ancora arrivato} o non {4:c'è} più.
+#epitteto|Epitteto|Ἐγχειρίδιον|Ciò che dipende da noi|Manuale 1, 1-2|facile|prosa
+@
+Τῶν {ὄντων|εἰμί|part pres a gen n p} τὰ μέν {!ἐστιν|εἰμί|ind pres a 3s} ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν.
+= Delle {1:cose che esistono}, alcune {2:sono} in nostro potere, altre non sono in nostro potere.
+~ τὰ ὄντα: participio sostantivato. ἐπί + dativo: «in potere di».
+ἐφ᾽ ἡμῖν μὲν ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις καὶ ἑνὶ λόγῳ ὅσα ἡμέτερα ἔργα·
+= In nostro potere sono il giudizio, l'impulso, il desiderio, l'avversione e, in una parola, tutto ciò che è opera nostra;
+~ Frase nominale: è sottinteso ἐστί.
+οὐκ ἐφ᾽ ἡμῖν δὲ τὸ σῶμα, ἡ κτῆσις, δόξαι, ἀρχαὶ καὶ ἑνὶ λόγῳ ὅσα οὐχ ἡμέτερα ἔργα.
+= non in nostro potere sono il corpo, i beni, la fama, le cariche e, in una parola, tutto ciò che non è opera nostra.
+~ Frase nominale: è sottinteso ἐστί.
+καὶ τὰ μὲν ἐφ᾽ ἡμῖν {!ἐστι|εἰμί|ind pres a 3s} φύσει ἐλεύθερα, ἀκώλυτα, ἀπαραπόδιστα· τὰ δὲ οὐκ ἐφ᾽ ἡμῖν ἀσθενῆ, δοῦλα, κωλυτά, ἀλλότρια.
+= E le cose in nostro potere {1:sono} per natura libere, senza impedimenti, senza ostacoli; quelle non in nostro potere sono deboli, schiave, soggette a impedimenti, altrui.
+#iliade|Omero|Ἰλιάς|L'ira di Achille|Iliade I, 1-7|difficile|esametri
+@ vv. 1-7
+μῆνιν {!ἄειδε|ἀείδω|imp pres a 2s} θεὰ Πηληϊάδεω Ἀχιλῆος /
+= {1:Canta}, o dea, l'ira di Achille figlio di Peleo,
+~ Πηληϊάδεω, Ἀχιλῆος: genitivi epici (attico Πηλείδου, Ἀχιλλέως).
+{οὐλομένην|ὄλλυμι|part aor m acc f s}, ἣ μυρί᾽ Ἀχαιοῖς ἄλγε᾽ {ἔθηκε|τίθημι|ind aor a 3s}, /
+= {1:rovinosa}, che infiniti dolori {2:inflisse} agli Achei
+~ οὐλομένην: forma epica di ὀλομένην, con allungamento metrico.
+πολλὰς δ᾽ ἰφθίμους ψυχὰς Ἄϊδι {προΐαψεν|προϊάπτω|ind aor a 3s} / ἡρώων,
+= e molte anime forti di eroi {1:gettò} all'Ade,
+~ προΐαψεν: aoristo senza aumento, frequente in Omero.
+αὐτοὺς δὲ ἑλώρια {τεῦχε|τεύχω|ind impf a 3s} κύνεσσιν / οἰωνοῖσί τε πᾶσι,
+= e i loro corpi {1:rendeva} preda per i cani e per tutti gli uccelli,
+Διὸς δ᾽ {!ἐτελείετο|τελέω|ind impf mp 3s} βουλή,
+= e {1:si compiva} il volere di Zeus,
+ἐξ οὗ δὴ τὰ πρῶτα {διαστήτην|διίστημι|ind aor a 3d} {ἐρίσαντε|ἐρίζω|part aor a nom m d} / Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς.
+= da quando, dapprima, {1:si divisero} {2:in contesa} l'Atride signore di uomini e il divino Achille.
+~ διαστήτην (senza aumento) ed ἐρίσαντε sono forme di duale.
+#odissea|Omero|Ὀδύσσεια|L'uomo dai molti percorsi|Odissea I, 1-10|difficile|esametri
+@ vv. 1-5
+ἄνδρα μοι {!ἔννεπε|ἐννέπω|imp pres a 2s}, μοῦσα, πολύτροπον,
+= L'uomo {1:narrami}, o Musa, dai molti percorsi,
+ὃς μάλα πολλὰ / {πλάγχθη|πλάζω|ind aor p 3s}, ἐπεὶ Τροίης ἱερὸν πτολίεθρον {ἔπερσεν|πέρθω|ind aor a 3s}·
+= che moltissimo {1:andò errando}, dopo che {2:ebbe distrutto} la sacra rocca di Troia;
+πολλῶν δ᾽ ἀνθρώπων {!ἴδεν|ὁράω|ind aor a 3s} ἄστεα καὶ νόον {!ἔγνω|γιγνώσκω|ind aor a 3s},
+= di molti uomini {1:vide} le città e {2:conobbe} l'indole,
+πολλὰ δ᾽ ὅ γ᾽ ἐν πόντῳ {!πάθεν|πάσχω|ind aor a 3s} ἄλγεα ὃν κατὰ θυμόν, / {ἀρνύμενος|ἄρνυμαι|part pres mp nom m s} ἥν τε ψυχὴν καὶ νόστον ἑταίρων.
+= e molti dolori {1:patì} sul mare nel suo animo, {2:cercando di salvare} la propria vita e il ritorno dei compagni.
+~ ὃν… θυμόν, ἣν… ψυχήν: possessivo ὅς, ἥ, ὅν «suo».
+@ vv. 6-10
+ἀλλ᾽ οὐδ᾽ ὣς ἑτάρους {!ἐρρύσατο|ἐρύομαι|ind aor m 3s}, {ἱέμενός|ἵημι|part pres mp nom m s} περ·
+= Ma neppure così {1:salvò} i compagni, pur {2:desiderandolo};
+~ περ con il participio ha valore concessivo.
+αὐτῶν γὰρ σφετέρῃσιν ἀτασθαλίῃσιν {!ὄλοντο|ὄλλυμι|ind aor m 3p}, / νήπιοι,
+= per la loro stessa follia, infatti, {1:perirono}, stolti,
+οἳ κατὰ βοῦς Ὑπερίονος Ἠελίοιο / {ἤσθιον|ἐσθίω|ind impf a 3p}·
+= che {1:divorarono} i buoi del Sole Iperione;
+~ κατὰ… ἤσθιον: tmesi, da κατεσθίω «divorare».
+αὐτὰρ ὁ τοῖσιν {!ἀφείλετο|ἀφαιρέω|ind aor m 3s} νόστιμον ἦμαρ.
+= ed egli {1:tolse} loro il giorno del ritorno.
+τῶν ἁμόθεν γε, θεά, θύγατερ Διός, {!εἰπὲ|λέγω|imp aor a 2s} καὶ ἡμῖν.
+= Di queste vicende, da un punto qualsiasi, o dea figlia di Zeus, {1:racconta} anche a noi.
+#antigone|Sofocle|Ἀντιγόνη|Le leggi non scritte|Antigone 450-464|difficile|trimetri giambici
+@ vv. 450-457
+οὐ γάρ τί μοι Ζεὺς {!ἦν|εἰμί|ind impf a 3s} ὁ {κηρύξας|κηρύσσω|part aor a nom m s} τάδε,
+= Per me, infatti, non {1:era} Zeus {2:chi ha proclamato} questi divieti,
+οὐδ᾽ ἡ ξύνοικος τῶν κάτω θεῶν Δίκη / τοιούσδ᾽ ἐν ἀνθρώποισιν {!ὥρισεν|ὁρίζω|ind aor a 3s} νόμους,
+= né la Giustizia che abita con gli dèi di sotterra {1:ha stabilito} tali leggi tra gli uomini;
+οὐδὲ {σθένειν|σθένω|inf pres a} τοσοῦτον {!ᾠόμην|οἴομαι|ind impf mp 1s} τὰ σὰ / κηρύγμαθ᾽ ὥστ᾽ ἄγραπτα κἀσφαλῆ θεῶν / νόμιμα {δύνασθαι|δύναμαι|inf pres mp} θνητὸν {ὄνθ᾽|εἰμί|part pres a acc m s} {ὑπερδραμεῖν|ὑπερτρέχω|inf aor a}.
+= né {2:credevo} che i tuoi bandi {1:avessero tanta forza} che un uomo, {4:essendo} mortale, {3:potesse} {5:calpestare} le leggi non scritte e incrollabili degli dèi.
+~ κἀσφαλῆ = καὶ ἀσφαλῆ (crasi). ὄνθ᾽ = ὄντα, eliso davanti a spirito aspro.
+οὐ γάρ τι νῦν γε κἀχθές, ἀλλ᾽ ἀεί ποτε / {!ζῇ|ζάω|ind pres a 3s} ταῦτα, κοὐδεὶς {!οἶδεν|οἶδα|ind perf a 3s} ἐξ ὅτου {᾽φάνη|φαίνω|ind aor p 3s}.
+= Esse infatti non {1:vivono} da oggi o da ieri, ma da sempre, e nessuno {2:sa} da quando {3:siano apparse}.
+~ κἀχθές = καὶ ἐχθές, κοὐδείς = καὶ οὐδείς (crasi); ᾽φάνη = ἐφάνη.
+@ vv. 458-464
+τούτων ἐγὼ οὐκ {!ἔμελλον|μέλλω|ind impf a 1s}, ἀνδρὸς οὐδενὸς / φρόνημα {δείσασ᾽|δείδω|part aor a nom f s}, ἐν θεοῖσι τὴν δίκην / {δώσειν|δίδωμι|inf fut a}·
+= Io non {1:avevo intenzione}, {2:per paura} della superbia di nessun uomo, di {3:pagare la pena} davanti agli dèi per averle violate.
+~ δίκην διδόναι: «pagare la pena», con il genitivo della colpa (τούτων).
+{θανουμένη|θνῄσκω|part fut m nom f s} γὰρ {!ἐξῄδη|ἔξοιδα|ind ppf a 1s}, τί δ᾽ οὔ; / κεἰ μὴ σὺ {προυκήρυξας|προκηρύσσω|ind aor a 2s}.
+= {2:Sapevo} bene, infatti, che {1:sarei morta} — e come no? — anche se tu non {3:avessi emanato il bando}.
+~ κεἰ = καὶ εἰ (crasi). ἐξῄδη regge il participio predicativo.
+εἰ δὲ τοῦ χρόνου / πρόσθεν {θανοῦμαι|θνῄσκω|ind fut m 1s}, κέρδος αὔτ᾽ ἐγὼ {!λέγω|λέγω|ind pres a 1s}.
+= E se {1:morirò} prima del tempo, io lo {2:chiamo} un guadagno.
+~ αὔτ᾽ = αὐτό: nell'elisione l'accento risale sulla prima sillaba.
+ὅστις γὰρ ἐν πολλοῖσιν ὡς ἐγὼ κακοῖς / {ζῇ|ζάω|ind pres a 3s}, πῶς ὅδ᾽ οὐχὶ {κατθανὼν|καταθνῄσκω|part aor a nom m s} κέρδος {!φέρει|φέρω|ind pres a 3s};
+= Chi infatti {1:vive}, come me, tra molti mali, come non {3:ricava} un guadagno {2:morendo}?
+~ κατθανών = καταθανών (apocope della preposizione).
+#giovanni|Nuovo Testamento|Κατὰ Ἰωάννην|In principio era il Logos|Vangelo di Giovanni 1, 1-5|facile|koinè
+@
+Ἐν ἀρχῇ {!ἦν|εἰμί|ind impf a 3s} ὁ λόγος, καὶ ὁ λόγος {!ἦν|εἰμί|ind impf a 3s} πρὸς τὸν θεόν, καὶ θεὸς {!ἦν|εἰμί|ind impf a 3s} ὁ λόγος.
+= In principio {1:era} il Verbo, e il Verbo {2:era} presso Dio, e il Verbo {3:era} Dio.
+~ θεὸς ἦν ὁ λόγος: il soggetto è ὁ λόγος, che ha l'articolo; θεός è il nome del predicato.
+Οὗτος {!ἦν|εἰμί|ind impf a 3s} ἐν ἀρχῇ πρὸς τὸν θεόν.
+= Egli {1:era} in principio presso Dio.
+Πάντα δι᾽ αὐτοῦ {!ἐγένετο|γίγνομαι|ind aor m 3s}, καὶ χωρὶς αὐτοῦ {!ἐγένετο|γίγνομαι|ind aor m 3s} οὐδὲ ἓν ὃ {γέγονεν|γίγνομαι|ind perf a 3s}.
+= Tutto {1:fu fatto} per mezzo di lui, e senza di lui non {2:fu fatto} nulla di ciò che {3:esiste}.
+Ἐν αὐτῷ ζωὴ {!ἦν|εἰμί|ind impf a 3s}, καὶ ἡ ζωὴ {!ἦν|εἰμί|ind impf a 3s} τὸ φῶς τῶν ἀνθρώπων·
+= In lui {1:era} la vita, e la vita {2:era} la luce degli uomini;
+καὶ τὸ φῶς ἐν τῇ σκοτίᾳ {!φαίνει|φαίνω|ind pres a 3s}, καὶ ἡ σκοτία αὐτὸ οὐ {!κατέλαβεν|καταλαμβάνω|ind aor a 3s}.
+= e la luce {1:splende} nelle tenebre, e le tenebre non l'{2:hanno sopraffatta}.
+~ κατέλαβεν può significare anche «comprendere, accogliere».

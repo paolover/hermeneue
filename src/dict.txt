@@ -1,0 +1,506 @@
+ὁ|art|ἡ, τό|il, lo, la; in Omero anche pronome: egli, quello. ὁ μέν… ὁ δέ: l'uno… l'altro|ὁ ἡ τό τοῦ τῆς τῷ τῇ τόν τήν οἱ αἱ τά τῶν τοῖς ταῖς τούς τάς τώ τοῖσι τοῖσιν τῇσι
+ὅς|pron|ἥ, ὅ|che, il quale; colui che; (possessivo epico) suo|ὅς ἥ ὅ οὗ ἧς ᾧ ᾗ ὅν ἥν οἵ αἵ ἅ ὧν οἷς αἷς οὕς ἅς
+ὅσπερ|pron|ἥπερ, ὅπερ|proprio quello che
+ὅσος|pron|ὅση, ὅσον|quanto, quanto grande; pl. tutti quelli che|ὅσοι ὅσα ὅσων ὅσους
+ὅστις|pron|ἥτις, ὅ τι|chiunque, chi; che cosa (interrogativa indiretta)|ἥτις ὅτου ὅτῳ οἵτινες ἅττα
+τις|pron|τι, gen. τινός|qualcuno, qualcosa; un certo (enclitico)|τις τι τινός τινί τινά τινές τινῶν τινάς τινος τινι τινα τινες
+τίς|pron|τί, gen. τίνος|chi?, che cosa?, quale?; τί: perché?|τίς τί τίνος τίνι τίνα τίνες
+οὗτος|pron|αὕτη, τοῦτο|questo, codesto|αὕτη τοῦτο τούτου ταύτης τούτῳ ταύτῃ τοῦτον ταύτην οὗτοι αὗται ταῦτα τούτων τούτοις τούτους ταύτας
+ὅδε|pron|ἥδε, τόδε|questo (qui), il seguente|ὅδ᾽ ἥδε τόδε τοῦδε τῇδε τόνδε τήνδε τάδε τῶνδε τούσδε τούσδ᾽
+ἐκεῖνος|pron|ἐκείνη, ἐκεῖνο|quello|ἐκείνου ἐκείνῳ ἐκεῖνον ἐκεῖνοι ἐκείνων
+αὐτός|pron|αὐτή, αὐτό|egli, lui (casi obliqui); stesso, in persona; ὁ αὐτός: il medesimo|αὐτοῦ αὐτῆς αὐτῷ αὐτῇ αὐτόν αὐτήν αὐτοί αὐτά αὐτῶν αὐτοῖς αὐτούς αὐτάς αὔτ᾽
+ἑαυτοῦ|pron|ἑαυτῆς|di sé, di sé stesso|ἑαυτήν ἑαυτόν ἑαυτῷ ἑαυτῶν ἑαυτούς αὑτάς αὑτόν αὑτοῦ αὑτῷ
+ἐμαυτοῦ|pron|ἐμαυτῆς|di me stesso|ἐμαυτόν ἐμαυτῷ
+ἐγώ|pron|gen. ἐμοῦ|io|ἐμοῦ μου ἐμοί μοι ἐμέ με
+σύ|pron|gen. σοῦ|tu|σοῦ σου σοί σοι σέ σε
+ἡμεῖς|pron|gen. ἡμῶν|noi|ἡμῶν ἡμῖν ἡμᾶς
+ὑμεῖς|pron|gen. ὑμῶν|voi|ὑμῶν ὑμῖν ὑμᾶς
+ἐμός|agg|-ή, -όν|mio|ἐμῶν
+σός|agg|σή, σόν|tuo|σά σόν σῷ
+ἡμέτερος|agg|-α, -ον|nostro
+σφέτερος|agg|-α, -ον|loro, proprio|σφετέρῃσιν
+ἀλλήλων|pron|solo casi obliqui|l'un l'altro, reciprocamente|ἀλλήλους ἀλλήλοις ἀλλήλοισι ἀλλήλας
+ἄλλος|pron|ἄλλη, ἄλλο|altro; τὰ ἄλλα: il resto|ἄλλο ἄλλα ἄλλων ἄλλοι ἄλλους
+ἕτερος|pron|-α, -ον|altro (tra due), diverso
+ἑκάτερος|pron|-α, -ον|ciascuno dei due
+ἕκαστος|pron|-η, -ον|ciascuno
+ἀμφότερος|pron|-α, -ον|entrambi (soprattutto pl. e duale)|ἀμφοτέρω
+οὐδείς|pron|οὐδεμία, οὐδέν|nessuno, niente|οὐδείς οὐδενός οὐδενί οὐδένα
+μηδείς|pron|μηδεμία, μηδέν|nessuno, niente (con congiuntivo, imperativo, infinito)|μηδενός μηθέν μηδένα
+τοιόσδε|pron|-άδε, -όνδε|tale, di questo genere|τοιούσδ᾽ τοιούσδε
+τοιοῦτος|pron|τοιαύτη, τοιοῦτο(ν)|tale, siffatto|τοιούτων τοιαῦτα
+τοσοῦτος|pron|τοσαύτη, τοσοῦτο(ν)|tanto, così grande|τοσοῦτον τοσούτων
+ἔνιοι|agg|-αι, -α|alcuni
+πᾶς|agg|πᾶσα, πᾶν, gen. παντός|tutto, ogni|πᾶν παντός πάσης παντί πάσῃ πάντα πᾶσαν πάντες πᾶσαι πάντων πᾶσι πᾶσιν πάντας
+εἷς|num|μία, ἕν, gen. ἑνός|uno|ἕν ἑνί ἕνα μιᾶς
+δύο|num|gen. δυοῖν|due
+τρεῖς|num|τρία, gen. τριῶν|tre
+τριακόσιοι|num|-αι, -α|trecento
+καί|cong||e, anche, perfino; τε καί: e
+δέ|cong|posposta|e, ma, invece; spesso segna solo il passaggio a un'altra frase|δ᾽
+μέν|part|posposta|da un lato (in coppia con δέ, spesso non si traduce)
+τε|cong|enclitica|e; τε… καί: sia… sia|τ᾽ θ᾽
+ἀλλά|cong||ma, bensì|ἀλλ᾽
+αὐτάρ|cong|epico|ma, d'altra parte
+γάρ|cong|posposta|infatti, poiché
+οὖν|part|posposta|dunque, quindi
+δή|part||proprio, appunto; dunque
+γε|part|enclitica|almeno, certo, proprio|γ᾽
+τοι|part|enclitica|certo, sappi che
+περ|part|enclitica|proprio; con participio: pur, sebbene
+καίτοι|part||eppure
+μέντοι|part|posposta|tuttavia; certamente
+νυν|part|enclitica|dunque, ora
+ἄν|part||dà valore di eventualità, possibilità o irrealtà|ἄν ἂν
+οὐ|avv|οὐκ, οὐχ, οὐχί|non (negazione dei fatti, con indicativo)|οὐ οὔ οὐκ οὐχ οὐχί
+μή|avv||non (con congiuntivo, imperativo, infinito); che, che non (dopo verbi di timore)
+οὐδέ|cong||e non, neppure|οὐδ᾽
+μηδέ|cong||e non, neppure|μηδ᾽
+οὔτε|cong||né|οὔτ᾽
+μήτε|cong||né|μήτ᾽
+οὐκέτι|avv||non più
+μηκέτι|avv||non più
+μήπω|avv||non ancora
+μήποτε|avv||mai, che non… mai
+κοὐδείς|pron|crasi: καὶ οὐδείς|e nessuno
+κεἰ|cong|crasi: καὶ εἰ|anche se, e se
+κἀχθές|avv|crasi: καὶ ἐχθές|e ieri
+ὡς|cong||come; che (discorso indiretto); quando; affinché; con participio: poiché, con l'intenzione di; con aggettivi: quanto!|ὡς
+ὥς|avv||così; οὐδ᾽ ὥς: neppure così|ὥς ὣς
+ὅτι|cong||che (dichiarativa); perché, poiché
+ὥστε|cong||così che, tanto da; perciò|ὥστ᾽ ὥσθ᾽
+ἵνα|cong||affinché (con congiuntivo o ottativo); dove (con indicativo)
+ὅπως|cong||come; affinché; in che modo
+ἐπεί|cong||quando, dopo che; poiché
+ἐπειδή|cong||dopo che; poiché
+ὅτε|cong||quando
+ὅταν|cong|con congiuntivo|quando, ogni volta che
+εἰ|cong||se|εἴ
+ἐάν|cong|anche ἤν, ἄν; con congiuntivo|se|ἐάν ἤν ἢν
+ἤ|cong||o, oppure; che, di (dopo un comparativo)|ἤ ἢ
+πότερον|avv|πότερον… ἤ|se… o (interrogativa doppia)
+πῶς|avv||come?, in che modo?
+διό|cong||perciò
+ἅμα|avv||insieme, nello stesso tempo; + dat.: insieme a
+ἐν|prep|+ dativo|in, dentro, tra (stato in luogo)
+εἰς|prep|anche ἐς; + accusativo|in, verso, a (moto a luogo)|εἰς ἐς
+ἐκ|prep|ἐξ davanti a vocale; + genitivo|da, fuori da (origine)|ἐξ
+ἀπό|prep|+ genitivo|da, lontano da|ἀπ᾽ ἀφ᾽
+πρός|prep|+ gen. / dat. / acc.|gen.: da parte di; dat.: presso, oltre a; acc.: verso, contro, presso
+πρό|prep|+ genitivo|davanti a, prima di
+διά|prep|+ gen. / acc.|gen.: attraverso, per mezzo di; acc.: a causa di|δι᾽
+κατά|prep|+ gen. / acc.|gen.: giù da, contro; acc.: lungo, secondo, durante, per|κατ᾽ καθ᾽
+μετά|prep|+ gen. / acc.|gen.: con, insieme a; acc.: dopo|μετ᾽ μεθ᾽
+παρά|prep|+ gen. / dat. / acc.|gen.: da parte di; dat.: presso; acc.: verso, lungo, contro|παρ᾽
+περί|prep|+ gen. / dat. / acc.|gen.: intorno a, riguardo a; acc.: intorno, presso, verso
+ἐπί|prep|+ gen. / dat. / acc.|gen.: su, al tempo di; dat.: su, presso, in potere di; acc.: verso, contro, su|ἐπ᾽ ἐφ᾽
+ὑπό|prep|+ gen. / dat. / acc.|gen.: da (agente), sotto; dat.: sotto; acc.: sotto (moto)|ὑπ᾽ ὑφ᾽
+ὑπέρ|prep|+ gen. / acc.|gen.: sopra, in difesa di; acc.: oltre
+ἀντί|prep|+ genitivo|al posto di, invece di|ἀντ᾽ ἀνθ᾽
+σύν|prep|anche ξύν; + dativo|con, insieme a|ξύν
+ἄνευ|prep|+ genitivo|senza
+χωρίς|avv|anche + genitivo|separatamente; senza, a parte
+ἕνεκα|prep|+ genitivo, posposta|a causa di, per
+πρόσθεν|avv|anche + genitivo|davanti; prima
+κάτω|avv||giù, sotto; οἱ κάτω: quelli dell'aldilà
+νῦν|avv||ora, adesso
+ἀεί|avv||sempre
+ποτε|avv|enclitica|un tempo, una volta, mai|ποτε ποτέ
+ἔτι|avv||ancora
+ἤδη|avv||già, ormai
+πάλιν|avv||di nuovo, indietro
+εὐθύς|avv||subito
+οὕτως|avv|οὕτω davanti a consonante|così|οὕτω
+εὖ|avv||bene
+μάλα|avv|comp. μᾶλλον, sup. μάλιστα|molto; più, piuttosto; soprattutto|μᾶλλον μάλιστα
+μόνον|avv||soltanto
+σαφῶς|avv||chiaramente
+πιθανῶς|avv||in modo convincente
+πανταχόθεν|avv||da ogni parte
+ἁμόθεν|avv|epico|da un punto qualsiasi
+δεῖπνον|s|-ου, τό|cena, pasto principale
+ὦ|int||o (davanti a vocativo)|ὦ
+ἀλώπηξ|s|ἀλώπεκος, ἡ|volpe
+ἀναδενδράς|s|ἀναδενδράδος, ἡ|vite rampicante
+βότρυς|s|βότρυος, ὁ|grappolo d'uva|βότρυας
+ὄμφαξ|s|ὄμφακος, ἡ|uva acerba|ὄμφακες
+ἄνθρωπος|s|-ου, ὁ|uomo, essere umano|ἀνθρώποισιν
+πρᾶγμα|s|πράγματος, τό|cosa, fatto, affare; pl. circostanze, politica
+ἀσθένεια|s|-ας, ἡ|debolezza, malattia|ἀσθένειαν
+καιρός|s|-οῦ, ὁ|momento opportuno, circostanza
+λέων|s|λέοντος, ὁ|leone
+μῦς|s|μυός, ὁ|topo|μῦς μῦν
+σῶμα|s|σώματος, τό|corpo
+λόγος|s|-ου, ὁ|parola, discorso, racconto; ragione, ragionamento; Verbo (NT)
+φρόνιμος|agg|-ον|assennato, saggio|φρονίμους
+μέτριος|agg|-α, -ον|moderato, modesto
+Δαρεῖος|np|-ου, ὁ|Dario (II), re di Persia|Δαρεῖος Δαρείου
+Παρύσατις|np|Παρυσάτιδος, ἡ|Parisatide, moglie di Dario II
+Ἀρταξέρξης|np|-ου, ὁ|Artaserse (II), re di Persia|Ἀρταξέρξην
+Κῦρος|np|-ου, ὁ|Ciro il Giovane|Κῦρον Κύρου Κύρῳ
+Τισσαφέρνης|np|-ους, ὁ|Tissaferne, satrapo persiano|Τισσαφέρνην
+Ξενίας|np|-ου, ὁ|Senia, comandante arcade|Ξενίαν
+Παρράσιος|agg|-α, -ον|di Parrasia (in Arcadia)
+Καστωλός|np|-οῦ, ἡ|Castolo, città della Lidia
+παῖς|s|παιδός, ὁ / ἡ|figlio, ragazzo; servo|παῖδες παῖδε παῖδα παιδί παισί
+πρέσβυς|agg|comp. πρεσβύτερος|vecchio, anziano; πρεσβύτερος: maggiore|πρεσβύτεροι
+νέος|agg|-α, -ον, comp. νεώτερος|giovane, nuovo; νεώτερος: minore
+τελευτή|s|-ῆς, ἡ|fine, morte
+βίος|s|-ου, ὁ|vita, modo di vivere
+ἀρχή|s|-ῆς, ἡ|inizio, principio; comando, carica, provincia|ἀρχῆς ἀρχῇ ἀρχήν ἀρχαί
+σατράπης|s|-ου, ὁ|satrapo|σατράπην
+στρατηγός|s|-οῦ, ὁ|stratego, generale
+πεδίον|s|-ου, τό|pianura
+φίλος|agg|-η, -ον|amico, caro
+Ἕλλην|np|Ἕλληνος, ὁ|Greco|Ἕλλησι Ἕλλησιν
+Ἑλληνικός|agg|-ή, -όν|greco; τὸ Ἑλληνικόν: il mondo greco
+ὁπλίτης|s|-ου, ὁ|oplita, fante con armatura pesante|ὁπλίτας ὁπλιτῶν
+ἄρχων|s|ἄρχοντος, ὁ|comandante, magistrato, arconte|ἄρχοντα ἄρχοντες
+βασιλεία|s|-ας, ἡ|regno, potere regale
+βασιλεύς|s|βασιλέως, ὁ|re (senza articolo: il re di Persia)|βασιλεῖ βασιλέα βασιλεῖς
+ἀδελφός|s|-οῦ, ὁ|fratello
+μήτηρ|s|μητρός, ἡ|madre|μητέρα μητρί
+Ἡρόδοτος|np|-ου, ὁ|Erodoto|Ἡροδότου
+Ἁλικαρνησσεύς|np|-έως, ὁ|di Alicarnasso|Ἁλικαρνησσέος
+ἱστορία|s|-ας, ἡ|ricerca, indagine; storia|ἱστορίης
+ἀπόδειξις|s|-εως, ἡ|esposizione, dimostrazione|ἀπόδεξις
+χρόνος|s|-ου, ὁ|tempo
+ἐξίτηλος|agg|-ον|svanito, sbiadito
+ἔργον|s|-ου, τό|opera, azione, impresa, fatto
+μέγας|agg|μεγάλη, μέγα, comp. μείζων, sup. μέγιστος|grande|μέγαν μεγάλα μεγάλου μεγάλην μεγίστη μέγιστον
+θαυμαστός|agg|-ή, -όν|meraviglioso, straordinario|θωμαστά
+βάρβαρος|agg|-ον|non greco, straniero, barbaro|βαρβάροισι
+ἀκλεής|agg|-ές|senza gloria, oscuro|ἀκλέα
+αἰτία|s|-ας, ἡ|causa, colpa, accusa|αἰτίην
+Θουκυδίδης|np|-ου, ὁ|Tucidide
+Ἀθηναῖος|agg|-α, -ον|ateniese
+Πελοποννήσιος|agg|-α, -ον|del Peloponneso
+πόλεμος|s|-ου, ὁ|guerra
+ἀξιόλογος|agg|-ον, sup. ἀξιολογώτατος|degno di menzione, importante|ἀξιολογώτατον
+παρασκευή|s|-ῆς, ἡ|preparazione, preparativo
+κίνησις|s|-εως, ἡ|movimento, sconvolgimento
+μέρος|s|μέρους, τό|parte|μέρει μέρη
+πολύς|agg|πολλή, πολύ, comp. πλείων, sup. πλεῖστος|molto, numeroso; οἱ πολλοί: i più, la gente|πολλοῦ πολλῆς πολλῷ πολύν πολλήν πολλοί πολλαί πολλά πολλῶν πολλοῖς πολλοῖσιν πολλούς πολλάς πλεῖστον πλείους
+παλαιός|agg|-ά, -όν, comp. παλαίτερος|antico, vecchio|παλαίτερα
+πλῆθος|s|πλήθους, τό|quantità, folla, moltitudine
+ἀδύνατος|agg|-ον|impossibile; incapace
+τεκμήριον|s|-ου, τό|prova, indizio
+μακρός|agg|-ά, -όν, sup. μακρότατος|lungo, lontano
+ἀνήρ|s|ἀνδρός, ὁ|uomo, marito, cittadino|ἄνδρα ἀνδρί ἄνδρες ἀνδρῶν ἀνδράσι ἄνδρας ἄνερ
+κατήγορος|s|-ου, ὁ|accusatore
+ὀλίγος|agg|-η, -ον|poco, piccolo; ὀλίγου (δεῖν): quasi, per poco
+ἀληθής|agg|-ές|vero, sincero|ἀληθές ἀληθῆ ἀληθοῦς
+ἀλήθεια|s|-ας, ἡ|verità|ἀλήθειαν
+ἔπος|s|ἔπους, τό|parola; pl. poesia epica; ὡς ἔπος εἰπεῖν: per così dire|ἔπη
+δεινός|agg|-ή, -όν|terribile, tremendo; abile, straordinario; δεινὸς λέγειν: abile a parlare
+θάνατος|s|-ου, ὁ|morte
+σοφός|agg|-ή, -όν|sapiente, saggio, esperto
+σοφία|s|-ας, ἡ|sapienza, abilità
+ἀγαθός|agg|-ή, -όν, comp. ἀμείνων, sup. ἄριστος|buono, valoroso; τὸ ἀγαθόν: il bene
+κακός|agg|-ή, -όν, comp. κακίων, sup. κάκιστος|cattivo, vile; τὸ κακόν: il male
+φύσις|s|-εως, ἡ|natura; φύσει: per natura
+σημεῖον|s|-ου, τό|segno, prova
+αἴσθησις|s|-εως, ἡ|sensazione, senso, percezione
+ἀγάπησις|s|-εως, ἡ|affetto, amore
+χρεία|s|-ας, ἡ|uso, bisogno, utilità
+ὄμμα|s|ὄμματος, τό|occhio
+αἴτιος|agg|-α, -ον|responsabile, colpevole; τὸ αἴτιον: la causa
+διαφορά|s|-ᾶς, ἡ|differenza; contesa
+γέρων|s|γέροντος, ὁ|vecchio, anziano
+ἄωρος|agg|-ον|prematuro, troppo giovane
+πάρωρος|agg|-ον|fuori tempo, troppo vecchio
+ψυχή|s|-ῆς, ἡ|anima, vita, respiro vitale
+ὥρα|s|-ας, ἡ|stagione, momento, ora, età|ὥραν
+ὅμοιος|agg|-α, -ον|simile, uguale (+ dat.)
+εὐδαιμονία|s|-ας, ἡ|felicità
+εὐδαίμων|agg|-ον, gen. εὐδαίμονος|felice, fortunato, prospero
+ὑπόληψις|s|-εως, ἡ|giudizio, opinione
+ὁρμή|s|-ῆς, ἡ|impulso, slancio
+ὄρεξις|s|-εως, ἡ|desiderio
+ἔκκλισις|s|-εως, ἡ|avversione, rifiuto
+κτῆσις|s|-εως, ἡ|possesso, proprietà
+δόξα|s|-ης, ἡ|opinione; fama, gloria|δόξαι δόξαν
+ἐλεύθερος|agg|-α, -ον|libero
+ἐλευθερία|s|-ας, ἡ|libertà
+ἀκώλυτος|agg|-ον|non impedito
+ἀπαραπόδιστος|agg|-ον|senza ostacoli
+ἀσθενής|agg|-ές|debole, malato|ἀσθενῆ
+δοῦλος|agg|-η, -ον|schiavo; (sost.) lo schiavo
+κωλυτός|agg|-ή, -όν|che può essere impedito
+ἀλλότριος|agg|-α, -ον|altrui, estraneo
+μῆνις|s|μήνιδος (epico -ιος), ἡ|ira, collera|μῆνιν
+θεός|s|-οῦ, ὁ / ἡ|dio, divinità|θεοῖσι θεῶν
+θεά|s|-ᾶς, ἡ|dea|θεά
+Πηληϊάδης|np|-εω (attico Πηλείδης)|Pelide, figlio di Peleo|Πηληϊάδεω
+Ἀχιλλεύς|np|Ἀχιλλέως (epico Ἀχιλῆος), ὁ|Achille
+Ἀχαιός|np|-οῦ, ὁ|Acheo, Greco
+μυρίος|agg|-α, -ον|innumerevole, infinito; μύριοι: diecimila|μυρί᾽
+ἄλγος|s|ἄλγους, τό|dolore, sofferenza|ἄλγεα ἄλγε᾽ ἄλγη
+ἴφθιμος|agg|-ον (anche -η)|forte, valoroso (epico)|ἰφθίμους
+Ἅιδης|np|-ου, ὁ (epico dat. Ἄϊδι)|Ade, l'oltretomba|Ἄϊδι Ἅιδου
+ἥρως|s|ἥρωος, ὁ|eroe|ἡρώων
+ἑλώριον|s|-ου, τό|preda (epico)
+κύων|s|κυνός, ὁ / ἡ|cane, cagna|κύνεσσιν κύνα κύνες κυσί
+οἰωνός|s|-οῦ, ὁ|uccello rapace, da presagio|οἰωνοῖσί
+Ζεύς|np|Διός, ὁ|Zeus|Διί Δία
+βουλή|s|-ῆς, ἡ|volontà, decisione; consiglio
+πρῶτος|agg|-η, -ον|primo; (τὰ) πρῶτα: dapprima
+Ἀτρεΐδης|np|-ου, ὁ|Atride, figlio di Atreo
+ἄναξ|s|ἄνακτος, ὁ|signore, sovrano
+δῖος|agg|-α, -ον|divino, illustre
+μοῦσα|s|-ης, ἡ|Musa
+πολύτροπος|agg|-ον|dai molti percorsi; dal multiforme ingegno, versatile
+Τροία|np|-ας (epico Τροίης), ἡ|Troia
+ἱερός|agg|-ά, -όν|sacro
+πτολίεθρον|s|-ου, τό|rocca, città (epico)
+ἄστυ|s|ἄστεως, τό|città, centro abitato|ἄστεα ἄστη
+νοῦς|s|νοῦ (epico νόος, νόου), ὁ|mente, pensiero, intenzione|νόον νοῦν
+πόντος|s|-ου, ὁ|mare aperto
+θυμός|s|-οῦ, ὁ|animo, cuore, passione, ira
+νόστος|s|-ου, ὁ|ritorno in patria
+νόστιμος|agg|-ον|del ritorno
+ἑταῖρος|s|-ου, ὁ (epico anche ἕταρος)|compagno, amico|ἑταίρων ἑτάρους
+ἀτασθαλία|s|-ας, ἡ|follia, empia arroganza (epico)|ἀτασθαλίῃσιν
+νήπιος|agg|-α, -ον|infantile, stolto, ignaro
+βοῦς|s|βοός, ὁ / ἡ|bue, vacca|βοῦς βοῦν βόες
+Ὑπερίων|np|Ὑπερίονος, ὁ|Iperione, epiteto del Sole
+ἥλιος|s|-ου (epico Ἠελίοιο), ὁ|sole; Elio, dio del sole
+ἦμαρ|s|ἤματος, τό|giorno (epico)
+ἡμέρα|s|-ας, ἡ|giorno
+θυγάτηρ|s|θυγατρός, ἡ|figlia|θύγατερ θυγατέρα
+ξύνοικος|agg|-ον (= σύνοικος)|che abita insieme
+δίκη|s|-ης, ἡ|giustizia, diritto; processo, pena; δίκην διδόναι: pagare la pena
+δίκαιος|agg|-α, -ον|giusto
+νόμος|s|-ου, ὁ|legge, usanza
+νόμιμος|agg|-η, -ον|conforme alla legge; τὰ νόμιμα: le leggi, le usanze
+κήρυγμα|s|κηρύγματος, τό|bando, editto|κηρύγμαθ᾽
+ἄγραπτος|agg|-ον|non scritto
+ἀσφαλής|agg|-ές|sicuro, incrollabile|ἀσφαλῆ κἀσφαλῆ
+θνητός|agg|-ή, -όν|mortale
+φρόνημα|s|φρονήματος, τό|pensiero, orgoglio, superbia
+κέρδος|s|κέρδους, τό|guadagno, vantaggio
+ζωή|s|-ῆς, ἡ|vita
+φῶς|s|φωτός, τό|luce
+σκοτία|s|-ας, ἡ|tenebra, oscurità
+πόλις|s|-εως, ἡ|città, città-stato|πόλεις πόλει πόλεσι
+πολίτης|s|-ου, ὁ|cittadino|πολῖται πολίτας
+δῆμος|s|-ου, ὁ|popolo, assemblea popolare
+οἶκος|s|-ου, ὁ|casa, famiglia, patrimonio
+οἰκία|s|-ας, ἡ|casa, edificio
+γῆ|s|γῆς, ἡ|terra
+θάλασσα|s|-ης, ἡ (attico θάλαττα)|mare|θάλατταν θάλασσαν
+ναῦς|s|νεώς, ἡ|nave|ναῦν νῆες ναῦς νεῶν ναυσί
+στρατιώτης|s|-ου, ὁ|soldato|στρατιῶται στρατιώτας
+στράτευμα|s|στρατεύματος, τό|esercito, spedizione
+ὅπλον|s|-ου, τό|arma (soprattutto pl.)
+μάχη|s|-ης, ἡ|battaglia
+νίκη|s|-ης, ἡ|vittoria
+εἰρήνη|s|-ης, ἡ|pace
+πολέμιος|agg|-α, -ον|nemico; οἱ πολέμιοι: i nemici
+ξένος|s|-ου, ὁ|straniero, ospite
+γυνή|s|γυναικός, ἡ|donna, moglie|γυναῖκα γυναῖκες γυναικί γύναι
+πατήρ|s|πατρός, ὁ|padre|πατέρα πατρί πάτερ
+υἱός|s|-οῦ, ὁ|figlio
+ἀρετή|s|-ῆς, ἡ|virtù, valore, eccellenza
+τέχνη|s|-ης, ἡ|arte, tecnica, mestiere
+ἐπιστήμη|s|-ης, ἡ|conoscenza, scienza
+γνώμη|s|-ης, ἡ|opinione, giudizio, mente
+ὁδός|s|-οῦ, ἡ|strada, viaggio
+ὕδωρ|s|ὕδατος, τό|acqua
+πῦρ|s|πυρός, τό|fuoco
+χείρ|s|χειρός, ἡ|mano|χεῖρα χεῖρες χερσί
+κεφαλή|s|-ῆς, ἡ|testa
+ὄνομα|s|ὀνόματος, τό|nome
+χρῆμα|s|χρήματος, τό|cosa; pl. denaro, beni
+δῶρον|s|-ου, τό|dono
+τέλος|s|τέλους, τό|fine, scopo, compimento; (avv.) infine
+γένος|s|γένους, τό|stirpe, genere
+ἔτος|s|ἔτους, τό|anno
+ὄρος|s|ὄρους, τό|monte
+τόπος|s|-ου, ὁ|luogo
+καλός|agg|-ή, -όν, comp. καλλίων, sup. κάλλιστος|bello, nobile, onesto
+αἰσχρός|agg|-ά, -όν|brutto, vergognoso
+μικρός|agg|-ά, -όν|piccolo
+χαλεπός|agg|-ή, -όν|difficile, duro
+ῥᾴδιος|agg|-α, -ον|facile
+ἱκανός|agg|-ή, -όν|sufficiente, capace
+μόνος|agg|-η, -ον|solo, unico
+ἴσος|agg|-η, -ον|uguale
+κοινός|agg|-ή, -όν|comune, pubblico
+ἡδύς|agg|-εῖα, -ύ|dolce, piacevole
+ἡδονή|s|-ῆς, ἡ|piacere
+λύπη|s|-ης, ἡ|dolore, afflizione
+φόβος|s|-ου, ὁ|paura
+ἔρως|s|ἔρωτος, ὁ|amore, desiderio
+φιλία|s|-ας, ἡ|amicizia
+ἔχθρα|s|-ας, ἡ|odio, inimicizia
+ἐχθρός|agg|-ά, -όν|nemico personale, odioso
+ζῷον|s|-ου, τό|animale, essere vivente
+δένδρον|s|-ου, τό|albero
+λιμώττω|v|solo tema del presente|avere fame
+θεάομαι|v|aor. ἐθεασάμην, perf. τεθέαμαι|guardare, contemplare, vedere
+κρεμάννυμι|v|aor. ἐκρέμασα|appendere; medio: pendere
+βούλομαι|v|fut. βουλήσομαι, aor. ἐβουλήθην|volere
+περιγίγνομαι|v|aor. περιεγενόμην|+ gen.: superare, impadronirsi di; sopravvivere
+δύναμαι|v|fut. δυνήσομαι, aor. ἐδυνήθην|potere, essere capace|δύναται
+ἀπαλλάττω|v|aor. ἀπήλλαξα, pass. ἀπηλλάγην|liberare, allontanare; medio: andarsene
+λέγω|v|fut. ἐρῶ / λέξω, aor. εἶπον / ἔλεξα, perf. εἴρηκα|dire, parlare; chiamare
+εἰμί|v|fut. ἔσομαι, impf. ἦν|essere, esistere, esserci|εἰμί εἶ εἴη ἐστί ἐσμέν ἐστέ εἰσί ὦ ᾖ εἴη ἦσαν ὤν οὖσα ὄν ὄντες οὖσαι ἔστι ἔστιν
+ἐφικνέομαι|v|aor. ἐφικόμην|+ gen.: giungere a, raggiungere, conseguire
+αἰτιάομαι|v|aor. ᾐτιασάμην|accusare, dare la colpa a
+κοιμάω|v|medio κοιμάομαι|addormentare; medio: dormire
+διατρέχω|v|aor. διέδραμον|correre attraverso
+τρέχω|v|fut. δραμοῦμαι, aor. ἔδραμον|correre
+ἐξανίστημι|v|aor. III ἐξανέστην|far alzare; aor. III e medio: alzarsi, balzare in piedi
+περιελίττω|v|medio περιελίττομαι|avvolgere; medio: girarsi intorno
+ζητέω|v|aor. ἐζήτησα|cercare, indagare
+προσέρχομαι|v|aor. προσῆλθον, perf. προσελήλυθα|avvicinarsi
+ἔρχομαι|v|fut. ἐλεύσομαι, aor. ἦλθον, perf. ἐλήλυθα|andare, venire
+ὀνειδίζω|v|aor. ὠνείδισα|rimproverare, insultare
+εὐλαβέομαι|v|aor. ηὐλαβήθην|guardarsi da, temere, stare attenti
+ἀποκρίνομαι|v|aor. ἀπεκρινάμην|rispondere
+φοβέω|v|medio φοβέομαι, aor. ἐφοβήθην|spaventare; medio: temere|φοβηθείς
+θαυμάζω|v|aor. ἐθαύμασα|meravigliarsi, ammirare
+ἐπιτρέχω|v|aor. ἐπέδραμον|correre sopra, assalire
+τολμάω|v|aor. ἐτόλμησα|osare, avere il coraggio
+διδάσκω|v|aor. ἐδίδαξα|insegnare (+ doppio acc.)
+καταφρονέω|v|aor. κατεφρόνησα|+ gen.: disprezzare
+γίγνομαι|v|fut. γενήσομαι, aor. ἐγενόμην, perf. γέγονα|nascere, diventare, accadere, essere
+ἀσθενέω|v|aor. ἠσθένησα|essere debole, essere malato
+ὑποπτεύω|v|aor. ὑπώπτευσα|sospettare, presentire
+πάρειμι|v|inf. παρεῖναι, impf. παρῆν|essere presente, essere accanto; πάρεστι: è possibile
+τυγχάνω|v|aor. ἔτυχον|+ gen.: ottenere; + participio: trovarsi per caso a
+μεταπέμπω|v|medio μεταπέμπομαι|mandare a chiamare
+πέμπω|v|fut. πέμψω, aor. ἔπεμψα, perf. πέπομφα|mandare, inviare
+ποιέω|v|fut. ποιήσω, aor. ἐποίησα|fare, creare; rendere
+ἀποδείκνυμι|v|aor. ἀπέδειξα, aor. pass. ἀπεδείχθην|mostrare, esporre; nominare; compiere
+δείκνυμι|v|fut. δείξω, aor. ἔδειξα|mostrare, indicare
+ἁθροίζω|v|aor. ἥθροισα|radunare; medio: radunarsi
+ἀναβαίνω|v|aor. III ἀνέβην|salire, andare verso l'interno
+βαίνω|v|fut. βήσομαι, aor. III ἔβην, perf. βέβηκα|andare, camminare
+λαμβάνω|v|fut. λήψομαι, aor. ἔλαβον, perf. εἴληφα|prendere, ricevere
+ἔχω|v|fut. ἕξω / σχήσω, impf. εἶχον, aor. ἔσχον|avere, tenere; + avv.: trovarsi, stare; ἔχων: con
+τελευτάω|v|aor. ἐτελεύτησα|finire, morire
+καθίστημι|v|aor. III κατέστην|stabilire, collocare; aor. III e medio: mettersi, insediarsi, iniziare
+ἵστημι|v|fut. στήσω, aor. ἔστησα / ἔστην, perf. ἕστηκα|collocare; aor. III e perf.: stare in piedi
+διαβάλλω|v|aor. διέβαλον|calunniare; attraversare
+βάλλω|v|fut. βαλῶ, aor. ἔβαλον, perf. βέβληκα|gettare, colpire
+ἐπιβουλεύω|v|aor. ἐπεβούλευσα|+ dat.: tramare contro
+πείθω|v|aor. ἔπεισα, perf. πέποιθα|persuadere; medio + dat.: obbedire, lasciarsi convincere
+συλλαμβάνω|v|aor. συνέλαβον|raccogliere, arrestare; comprendere
+ἀποκτείνω|v|fut. ἀποκτενῶ, aor. ἀπέκτεινα|uccidere
+ἐξαιτέω|v|medio aor. ἐξῃτησάμην|richiedere; medio: ottenere la grazia per qualcuno
+ἀποπέμπω|v|aor. ἀπέπεμψα|mandare via, rimandare
+ἀπέρχομαι|v|aor. ἀπῆλθον|andarsene, partire
+κινδυνεύω|v|aor. ἐκινδύνευσα|correre pericolo, rischiare
+ἀτιμάζω|v|aor. pass. ἠτιμάσθην|disonorare, disprezzare
+βουλεύω|v|medio βουλεύομαι|deliberare; medio: riflettere, decidere
+βασιλεύω|v|aor. ἐβασίλευσα|essere re, regnare
+ὑπάρχω|v|aor. ὑπῆρξα|esserci, essere (già); + dat.: appartenere a, sostenere
+φιλέω|v|aor. ἐφίλησα|amare, voler bene; essere solito
+ἀγαπάω|v|aor. ἠγάπησα|amare, avere caro
+πολεμέω|v|aor. ἐπολέμησα|combattere, fare guerra (+ dat.)
+συγγράφω|v|antico ξυγγράφω, aor. ξυνέγραψα|narrare per iscritto, comporre
+γράφω|v|aor. ἔγραψα, perf. γέγραφα|scrivere
+ἄρχω|v|medio ἄρχομαι, aor. ἦρξα / ἠρξάμην|+ gen.: comandare; medio: cominciare
+ἐλπίζω|v|aor. ἤλπισα|sperare, aspettarsi, prevedere
+προγίγνομαι|v|perf. προγεγένημαι|accadere prima
+τεκμαίρομαι|v|aor. ἐτεκμηράμην|dedurre, congetturare
+ἀκμάζω|v|aor. ἤκμασα|essere al culmine, fiorire
+εἶμι|v|inf. ἰέναι, impf. ᾖα|andare (il presente vale spesso come futuro)|εἶμι ἰέναι ἰών ἴασι
+ὁράω|v|fut. ὄψομαι, aor. εἶδον, perf. ἑώρακα|vedere, guardare
+συνίστημι|v|antico ξυνίστημι|mettere insieme; medio: unirsi, schierarsi
+διανοέομαι|v|aor. διενοήθην|avere in mente, progettare
+εὑρίσκω|v|fut. εὑρήσω, aor. ηὗρον, perf. ηὕρηκα|trovare, scoprire
+σκοπέω|v|fut. σκέψομαι, aor. ἐσκεψάμην|osservare, indagare
+πιστεύω|v|aor. ἐπίστευσα|+ dat.: credere, fidarsi
+συμβαίνω|v|antico ξυμβαίνω, aor. συνέβην|accadere; συμβαίνει: accade
+νομίζω|v|aor. ἐνόμισα|ritenere, pensare, credere
+πάσχω|v|fut. πείσομαι, aor. ἔπαθον, perf. πέπονθα|subire, soffrire, provare
+οἶδα|v|perf. con valore di presente, inf. εἰδέναι, ppf. ᾔδη|sapere, conoscere|οἶσθα ἴσμεν ἴσασι
+ἔξοιδα|v|ppf. ἐξῄδη|sapere bene
+ἐπιλανθάνομαι|v|aor. ἐπελαθόμην|+ gen.: dimenticare
+λανθάνω|v|aor. ἔλαθον|sfuggire, restare nascosto; + part.: fare qualcosa di nascosto
+ψεύδω|v|medio ψεύδομαι, aor. ἐψευσάμην|ingannare; medio: mentire
+χρή|v|impf. χρῆν / ἐχρῆν|bisogna, è necessario (+ inf.)
+δεῖ|v|impf. ἔδει, aor. ἐδέησε|bisogna, occorre (+ inf.)
+ἐξαπατάω|v|aor. ἐξηπάτησα|ingannare
+δείδω|v|aor. ἔδεισα, perf. δέδοικα / δέδια|temere (perf. con valore di presente)
+δοκέω|v|aor. ἔδοξα|credere, sembrare; δοκεῖ μοι: mi sembra bene
+ὀρέγω|v|medio ὀρέγομαι|tendere; medio + gen.: desiderare
+πράττω|v|anche πράσσω, aor. ἔπραξα, perf. πέπραγα|fare, agire; εὖ πράττειν: stare bene
+μέλλω|v|impf. ἔμελλον|stare per, avere intenzione di; indugiare
+αἱρέω|v|fut. αἱρήσω, aor. εἷλον, perf. ᾕρηκα|prendere, catturare; medio: scegliere, preferire
+γνωρίζω|v|aor. ἐγνώρισα|conoscere, far conoscere
+δηλόω|v|aor. ἐδήλωσα|mostrare, rivelare
+φιλοσοφέω|v|aor. ἐφιλοσόφησα|filosofare, amare il sapere
+κοπιάω|v|aor. ἐκοπίασα|stancarsi, affaticarsi
+ὑγιαίνω|v|aor. ὑγίανα|essere sano, stare bene
+παρέρχομαι|v|aor. παρῆλθον, perf. παρελήλυθα|passare, passare oltre
+ἀείδω|v|attico ᾄδω, aor. ἤεισα|cantare
+ὄλλυμι|v|fut. ὀλῶ, aor. ὤλεσα / ὠλόμην, perf. ὄλωλα|distruggere, perdere; medio: perire
+τίθημι|v|fut. θήσω, aor. ἔθηκα, perf. τέθηκα|porre, mettere; procurare
+προϊάπτω|v|aor. προΐαψα|gettare, precipitare (epico)
+τεύχω|v|aor. ἔτευξα|costruire, rendere (epico)
+τελέω|v|aor. ἐτέλεσα|compiere, portare a termine
+διίστημι|v|aor. III διέστην|separare; aor. III: dividersi, venire a contesa
+ἐρίζω|v|aor. ἤρισα|contendere, litigare
+ἐννέπω|v|aor. ἔνισπον|narrare, dire (epico)
+πλάζω|v|aor. pass. ἐπλάγχθην|far vagare; passivo: andare errando
+πέρθω|v|aor. ἔπερσα|distruggere, saccheggiare
+γιγνώσκω|v|fut. γνώσομαι, aor. III ἔγνων, perf. ἔγνωκα|conoscere, capire
+ἄρνυμαι|v|aor. ἠρόμην|cercare di ottenere, salvare per sé
+ἐρύομαι|v|anche ῥύομαι, aor. ἐρρυσάμην|proteggere, salvare
+ἵημι|v|fut. ἥσω, aor. ἧκα|mandare, lanciare; medio: desiderare, tendere a
+ἐσθίω|v|fut. ἔδομαι, aor. ἔφαγον|mangiare
+ἀφαιρέω|v|aor. ἀφεῖλον, medio ἀφειλόμην|togliere, portare via
+κηρύσσω|v|aor. ἐκήρυξα|proclamare, bandire
+προκηρύσσω|v|aor. προεκήρυξα / προυκήρυξα|proclamare pubblicamente
+ὁρίζω|v|aor. ὥρισα|delimitare, stabilire, definire
+σθένω|v|solo presente e imperfetto|avere forza, avere potere
+οἴομαι|v|anche οἶμαι, aor. ᾠήθην|credere, pensare
+ὑπερτρέχω|v|aor. ὑπερέδραμον|superare di corsa; trasgredire
+ζάω|v|impf. ἔζων|vivere
+φαίνω|v|aor. ἔφηνα, aor. pass. ἐφάνην|mostrare; splendere; medio-pass.: apparire
+δίδωμι|v|fut. δώσω, aor. ἔδωκα, perf. δέδωκα|dare; δίκην διδόναι: pagare la pena
+θνῄσκω|v|fut. θανοῦμαι, aor. ἔθανον, perf. τέθνηκα|morire
+καταθνῄσκω|v|aor. κατέθανον|morire
+φέρω|v|fut. οἴσω, aor. ἤνεγκον / ἤνεγκα, perf. ἐνήνοχα|portare, sopportare; ricavare
+καταλαμβάνω|v|aor. κατέλαβον|afferrare, sopraffare, occupare; comprendere
+λύω|v|fut. λύσω, aor. ἔλυσα, perf. λέλυκα|sciogliere, liberare
+παιδεύω|v|fut. παιδεύσω, aor. ἐπαίδευσα|educare, istruire
+φημί|v|impf. ἔφην, fut. φήσω|dire, affermare|φησί φησίν φασί φασίν ἔφη φάναι
+ἀκούω|v|fut. ἀκούσομαι, aor. ἤκουσα, perf. ἀκήκοα|ascoltare, sentire (+ gen. della persona)
+λείπω|v|fut. λείψω, aor. ἔλιπον, perf. λέλοιπα|lasciare, abbandonare
+φεύγω|v|fut. φεύξομαι, aor. ἔφυγον, perf. πέφευγα|fuggire; essere esule, essere accusato
+διώκω|v|fut. διώξω, aor. ἐδίωξα|inseguire; accusare in giudizio
+ἄγω|v|fut. ἄξω, aor. ἤγαγον, perf. ἦχα|condurre, guidare
+μανθάνω|v|fut. μαθήσομαι, aor. ἔμαθον, perf. μεμάθηκα|imparare, capire
+νικάω|v|aor. ἐνίκησα|vincere
+τιμάω|v|aor. ἐτίμησα|onorare, stimare
+τιμή|s|-ῆς, ἡ|onore, stima, carica; prezzo
+ἐρωτάω|v|aor. ἠρόμην / ἠρώτησα|domandare
+αἰτέω|v|aor. ᾔτησα|chiedere (per avere)
+κελεύω|v|aor. ἐκέλευσα|ordinare, esortare
+θέλω|v|anche ἐθέλω, aor. ἠθέλησα|volere, essere disposto
+κρίνω|v|fut. κρινῶ, aor. ἔκρινα|separare, giudicare, decidere
+μένω|v|fut. μενῶ, aor. ἔμεινα|restare, attendere
+στέλλω|v|fut. στελῶ, aor. ἔστειλα|inviare, preparare
+τρέπω|v|aor. ἔτρεψα / ἔτραπον|volgere; medio: volgersi, fuggire
+κτάομαι|v|aor. ἐκτησάμην, perf. κέκτημαι|acquistare; perf.: possedere
+μάχομαι|v|aor. ἐμαχεσάμην|combattere (+ dat.)
+ἀδικέω|v|aor. ἠδίκησα|commettere ingiustizia, fare torto a
+ἑρμηνεύω|v|aor. ἡρμήνευσα|interpretare, spiegare, tradurre; ἑρμήνευε: traduci!, interpreta!|ἑρμήνευε
+ἀνάβασις|s|-εως, ἡ|salita, spedizione verso l'interno
+συγγραφή|s|-ῆς, ἡ (antico ξυγγραφή)|narrazione scritta, opera storica|ξυγγραφή
+ἀπολογία|s|-ας, ἡ|discorso di difesa|ἀπολογία
+Σωκράτης|np|Σωκράτους, ὁ|Socrate|Σωκράτη
+φυσικός|agg|-ή, -όν|naturale, che riguarda la natura; τὰ φυσικά: la fisica
+ἐπιστολή|s|-ῆς, ἡ|lettera, messaggio|ἐπιστολήν
+Μενοικεύς|np|-έως, ὁ|Meneceo|Μενοικέα
+ἐγχειρίδιον|s|-ου, τό|manuale; pugnale («ciò che sta in mano»)
+Ἰλιάς|np|Ἰλιάδος, ἡ|Iliade, il poema di Ilio (Troia)
+Ὀδύσσεια|np|-ας, ἡ|Odissea, il poema di Odisseo
+Ἀντιγόνη|np|-ης, ἡ|Antigone
+Ἰωάννης|np|-ου, ὁ|Giovanni|Ἰωάννην
+φθάνω|v|aor. ἔφθασα / ἔφθην|precedere, arrivare prima; + participio: fare qualcosa per primo

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>ἑρμήνευε</title>
+<meta name="claude:search" content="App in italiano per imparare a tradurre dal greco antico: testi con traduzione a fronte, dizionario greco-italiano, metodo ed esempi svolti. Passando il mouse su qualsiasi parola greca, titoli compresi, se ne legge la traduzione; cliccando una frase si illuminano la corrispondente nell'altra lingua e i verbi. Si può incollare un testo o cercarlo online. Scaffale di libri color vino e zafferano; ambiente di lettura bilingue, versioni di greco per il liceo classico.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;650&family=GFS+Didot&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a12);--ink:light-dark(#2b0e19,#f8e9ec);--soft:light-dark(#71505b,#cfaeb7);--line:light-dark(#e6d3d8,#4a2333);--wine:#5c1230;--sel:light-dark(#fbe6ea,#46192b);--panel:light-dark(#fdf4f5,#2a111b);--saf:#ffc72e;--saf2:light-dark(#fff0c2,#6b4a10);--sub:light-dark(#0c6b7c,#6fd3e4);--link:light-dark(#8a1746,#ff9dba)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Commissioner,system-ui,sans-serif;overflow-x:clip}
+.gr{font-family:"GFS Didot",Literata,"Times New Roman",serif}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:500}h2{font:400 clamp(28px,4vw,40px)/1.1 "GFS Didot",Literata,serif}h3{font-size:18px;font-weight:650}
+p{margin:0 0 .8em}a{color:var(--link)}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.b{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.b:hover{border-color:var(--link)}.b.on,.b.k{background:var(--saf);border-color:var(--saf);color:#2b0e19;font-weight:650}
+.b:disabled{opacity:.5;cursor:default}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:44px;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+textarea{resize:vertical;line-height:1.6}label{display:block;font-weight:500;margin-bottom:4px}
+.chk{display:flex;gap:8px;align-items:center;font-weight:400;min-height:44px}.chk input{width:20px;height:20px;accent-color:var(--wine)}
+:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+.soft{color:var(--soft)}.sm{font-size:14px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--wine);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:14px 10px}
+h1{font:400 clamp(34px,5vw,46px)/1 "GFS Didot",Literata,serif}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;max-width:100%}
+nav a{flex:none;color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;min-height:44px}
+nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);color:#2b0e19;font-weight:650}
+.shelf{background:var(--wine)}
+.shelf>div{display:flex;align-items:flex-end;gap:5px;overflow-x:auto;padding-top:18px;border-bottom:10px solid #3a0a1d}
+.bk{flex:1 0 58px;max-width:92px;height:196px;border:0;border-radius:4px 4px 0 0;padding:12px 6px;writing-mode:vertical-rl;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:2px;transition:height .2s;border-inline:3px solid #0002}
+.bk b{font-weight:650;font-size:15px;line-height:1.15}.bk span{font-size:15px;line-height:1.15;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-height:100%}
+.bk:nth-child(4n+1){background:#a32c52}.bk:nth-child(4n+2){background:#d9748c;color:#2b0e19;height:180px}.bk:nth-child(4n+3){background:#86203f;height:206px}.bk:nth-child(4n){background:#f3cdd3;color:#2b0e19;height:188px}
+.bk[aria-current=true]{background:var(--saf);color:#2b0e19;height:222px}
+.bk.add{background:transparent;color:#fff;border:2px dashed #d9748c;border-bottom:0;height:180px}
+</style>
+<header><div class="wrap"><h1 lang="grc">ἑρμήνευε</h1>
+<nav aria-label="Sezioni"><a href="#leggi">Testi</a><a href="#dizionario">Dizionario</a><a href="#metodo">Metodo</a><a href="#nuovo">Aggiungi testo</a><a href="#quaderno">Quaderno</a></nav></div></header>
+
+<main>
+<section id="v-leggi">
+<div class="shelf"><div class="wrap" id="shelf"></div></div>
+<style>
+.top{padding-block:24px 14px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.top p{margin:4px 0 0}
+.read{display:grid;grid-template-columns:minmax(0,1fr);gap:0 28px;padding-bottom:40px}
+.cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 26px}
+.s{display:contents}
+.c{padding:9px 12px;border-radius:8px;cursor:pointer;margin-bottom:3px}
+.c.g{font:21px/1.62 "GFS Didot",Literata,serif}.c.i{font:17px/1.62 Literata,Georgia,serif}
+.c:hover{background:var(--panel)}.s.on .c{background:var(--sel)}
+.v{font-weight:inherit;border-radius:4px;padding:1px 3px;margin:0 -3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.s.on .v,.all .v{background:var(--saf2);box-shadow:inset 0 -2px var(--saf)}
+.s.on .v.m,.all .v.m{background:var(--saf);color:#2b0e19}
+.v.foc{outline:2px solid var(--ink);outline-offset:1px}
+.w:hover{text-decoration:underline;text-decoration-color:var(--link);text-underline-offset:4px}
+.w.cur{text-decoration:underline 2px var(--link);text-underline-offset:4px}
+.guide .s.on .v{background:none;box-shadow:none;color:inherit}
+.guide .s.on .v.gm{background:var(--saf);color:#2b0e19}.guide .s.on .v.gs{background:var(--saf2);box-shadow:inset 0 -2px var(--saf)}
+.guide .w.sj{color:var(--sub);text-decoration:underline 3px;text-underline-offset:5px}
+.guide .w.cn{border:1.5px solid var(--ink);border-radius:4px;padding:0 3px}
+.w[data-w]{cursor:help}#tip{position:fixed;z-index:9;max-width:300px;background:#2b0e19;color:#fff;border-radius:8px;padding:8px 12px;font-size:15px;line-height:1.4;pointer-events:none;box-shadow:0 6px 20px #0005}#tip b{color:#ffc72e;font-weight:650}#tip .gr{font-size:18px}
+.cover{color:var(--soft);font-style:italic}
+#panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;grid-column:1/-1;margin:2px 0 16px}
+#panel h3{margin-bottom:6px}#panel section+section{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.lem{font:26px/1.2 "GFS Didot",Literata,serif}
+.vb{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:8px;margin-inline:-8px;min-height:44px}
+.vb:hover{background:var(--sel)}.vb .gr{font-size:19px;background:var(--saf2);padding:0 4px;border-radius:4px}.vb.m .gr{background:var(--saf);color:#2b0e19}
+.steps{display:flex;gap:4px;margin:8px 0 12px}.steps i{flex:1;height:6px;border-radius:3px;background:var(--line)}.steps i.on{background:var(--saf)}
+@media(min-width:1000px){.read{grid-template-columns:minmax(0,1fr) 350px}#panel{position:sticky;top:16px;align-self:start;margin:0;grid-column:auto;max-height:calc(100vh - 32px);overflow:auto}}
+@media(max-width:999px){.shelf .bk{height:142px}.shelf .bk[aria-current=true]{height:160px}.bk b,.bk span{font-size:14px}.vbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 20px}}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.c{margin:0;border-radius:8px 8px 0 0}.c.i{border-radius:0 0 8px 8px;padding-top:0;margin-bottom:12px}}
+</style>
+<div class="wrap"><div class="top"><div><h2 id="tt" lang="grc">Ἀλώπηξ καὶ βότρυς</h2><p id="ti" class="soft">Carico i testi…</p><p id="tsync" class="sync sm soft" hidden></p></div><div class="row" id="ctl"></div></div>
+<div class="read"><div><div class="cols" id="spread"></div><div class="row" id="pager" style="margin-top:14px"></div></div><aside id="panel" aria-live="polite" aria-label="Analisi della frase"></aside></div></div>
+</section>
+
+<section id="v-dizionario" hidden>
+<style>
+.pad{padding-block:32px 64px}.find{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:12px;margin:18px 0 10px}
+#abc{display:flex;gap:2px;overflow-x:auto;margin-bottom:14px}#abc button{flex:1 0 40px;min-height:44px;border:0;background:none;border-radius:6px;font:20px "GFS Didot",Literata,serif}#abc button:hover,#abc .on{background:var(--saf);color:#2b0e19}
+.en{border-bottom:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 28px}
+.en .row{margin-top:6px}.en p{margin:0}.en .b{min-height:40px;padding:5px 12px;font-size:14px}
+.occ{background:none;border:0;padding:8px 0;text-align:left;font:17px/1.4 "GFS Didot",Literata,serif;text-decoration:underline;text-decoration-color:var(--saf);text-underline-offset:4px}
+@media(max-width:600px){.find,.en{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap pad"><h2>Dizionario greco – italiano</h2>
+<div class="find"><div><label for="q">Cerca una parola, anche declinata o coniugata</label><input id="q" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="λογος, logos oppure parola"></div><div><label for="pos">Tipo di parola</label><select id="pos"><option value="">Tutte</option><option value="v">Verbi</option><option value="s np">Nomi</option><option value="agg num">Aggettivi e numerali</option><option value="pron art">Pronomi e articolo</option><option value="cong part">Congiunzioni e particelle</option><option value="prep">Preposizioni</option><option value="avv">Avverbi</option></select></div></div>
+<div id="abc" aria-label="Lettera iniziale"></div><p id="dn" class="soft sm" aria-live="polite"></p><div id="dl"></div></div>
+</section>
+
+<section id="v-metodo" hidden>
+<style>
+.me{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px}.me>section.full{grid-column:1/-1}
+.me h3{font:400 26px/1.2 "GFS Didot",Literata,serif;margin-bottom:10px}
+.me ol,.me ul{margin:0;padding-left:1.3em}.me li{margin-bottom:8px}
+.me table{width:100%;border-collapse:collapse}.me td,.me th{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}.me th{font-weight:650}
+.me .gr{font-size:1.12em}.me td.gr{color:var(--ink)}
+.ex{background:var(--wine);color:#fff;padding-block:32px}.ex .row .b{background:transparent;color:#fff;border-color:#d9748c}.ex .row .b.on,.ex .row .b.k{background:var(--saf);color:#2b0e19}
+.ex .big{font:clamp(24px,4vw,38px)/1.5 "GFS Didot",Literata,serif;margin:20px 0 14px;min-height:3em}
+.ex .big mark{background:var(--saf);color:#2b0e19;border-radius:5px;padding:0 5px}.ex .big s{text-decoration:none;opacity:.45}
+.ex .say{min-height:7.5em;max-width:68ch;font-size:17px}.ex h2{color:#fff}
+@media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ex"><div class="wrap"><h2>Parti dal verbo: il resto si aggancia</h2><p style="max-width:66ch;margin-top:10px">Tre frasi vere, tradotte un passo alla volta. Scegli un esempio e vai avanti.</p><div class="row" id="exs"></div><div class="big" id="exg" lang="grc"></div><div class="say" id="ext" aria-live="polite"></div><div class="row"><button class="b" id="exb">Indietro</button><button class="b k" id="exn">Passo successivo</button><span id="exc" class="sm"></span></div></div></div>
+<div class="wrap pad me">
+<section class="full"><h3>L'ordine che fa risparmiare tempo</h3><ol>
+<li><b>Leggi tutto due volte</b>, titolo compreso, senza vocabolario. Segna nomi propri, punti e connettivi: sai già di chi si parla e quante frasi ci sono.</li>
+<li><b>Cerchia i verbi di modo finito</b> e sottolinea participi e infiniti. Tanti verbi finiti, tante proposizioni.</li>
+<li><b>Separa la principale.</b> Il verbo preceduto da ὡς, ὅτι, ἐπεί, εἰ, ἵνα o da un relativo è subordinato. Quello che resta libero è il principale.</li>
+<li><b>Trova il soggetto</b> partendo dalla persona del verbo, poi cerca il nominativo che concorda.</li>
+<li><b>Completa il verbo</b>: guarda sul vocabolario quale caso regge (genitivo? dativo? accusativo?) e cerca proprio quello.</li>
+<li><b>Aggiungi il resto</b>: genitivi accanto al nome da cui dipendono, participi, complementi.</li>
+<li><b>Prima letterale, poi bella.</b> Scrivi una versione parola per parola, controlla che ogni parola greca sia stata resa, e solo allora sistema l'italiano.</li></ol></section>
+<section><h3>Riconoscere il verbo</h3><p>Guarda l'inizio e la fine della parola.</p><table><tbody>
+<tr><th>Inizio</th><td><span class="gr">ἐ-</span> davanti a consonante, oppure vocale allungata (<span class="gr">α, ε → η; ο → ω; αι → ῃ; οι → ῳ</span>): aumento, quindi passato dell'indicativo.</td></tr>
+<tr><th>Raddoppiamento</th><td><span class="gr">λέ-λυ-κα, γέ-γον-ε, πέ-πονθ-α</span>: perfetto.</td></tr>
+<tr><th>Dentro</th><td><span class="gr">-σ-</span>: futuro o aoristo. <span class="gr">-θη-</span>: aoristo passivo (o futuro, <span class="gr">-θησ-</span>). <span class="gr">-κ-</span> con raddoppiamento: perfetto.</td></tr>
+<tr><th>Infinito</th><td class="gr">-ειν, -σαι, -ναι, -σθαι</td></tr>
+<tr><th>Participio</th><td class="gr">-ων/-οντ-, -σας/-σαντ-, -θείς/-θέντ-, -ώς/-οτ-, -μενος</td></tr></tbody></table></section>
+<section><h3>Dalla desinenza alla persona</h3><table><thead><tr><th>Persona</th><th>Attivo</th><th>Medio-passivo</th></tr></thead><tbody class="gr">
+<tr><td>io</td><td>-ω, -μι, -ν, -α</td><td>-μαι, -μην</td></tr><tr><td>tu</td><td>-εις, -ες, -ας</td><td>-ῃ (-ει), -ου, -ω</td></tr><tr><td>egli</td><td>-ει, -ε(ν)</td><td>-ται, -το</td></tr><tr><td>noi</td><td>-μεν</td><td>-μεθα</td></tr><tr><td>voi</td><td>-τε</td><td>-σθε</td></tr><tr><td>essi</td><td>-ουσι(ν), -ασι(ν), -ν, -σαν</td><td>-νται, -ντο</td></tr></tbody></table><p class="sm soft" style="margin-top:8px"><span class="gr">ἔλεγον</span> può essere «io dicevo» o «essi dicevano»: decide il contesto.</p></section>
+<section><h3>Riconoscere il soggetto</h3><ul>
+<li><b>Cerca il nominativo</b> che concorda con la persona del verbo. L'articolo aiuta: <span class="gr">ὁ, ἡ, οἱ, αἱ</span> sono sempre nominativi.</li>
+<li><b>Neutro plurale, verbo singolare</b>: <span class="gr">ζῇ ταῦτα</span>, «queste cose vivono».</li>
+<li><b>Nominativo e accusativo neutri sono uguali</b>: prova prima a trovare un altro soggetto.</li>
+<li><b>Con «essere»</b> il soggetto ha di solito l'articolo, il predicato no: <span class="gr">θεὸς ἦν ὁ λόγος</span>, «il Verbo era Dio».</li>
+<li><b>Con l'infinito</b> il soggetto va in accusativo: <span class="gr">ἐβούλετο τὼ παῖδε παρεῖναι</span>, «voleva che i figli fossero presenti».</li>
+<li><b><span class="gr">ὁ δέ</span> a inizio frase</b> vuol dire «quello invece»: il soggetto è cambiato.</li>
+<li><b>Non c'è?</b> È nella desinenza, o è quello della frase prima.</li></ul></section>
+<section><h3>I casi in una domanda</h3><table><tbody>
+<tr><th>Nominativo</th><td>Chi compie l'azione?</td></tr><tr><th>Genitivo</th><td>Di chi, di che cosa? Da dove? Molti verbi lo reggono: desiderare, raggiungere, dimenticare, comandare.</td></tr><tr><th>Dativo</th><td>A chi? Con che mezzo? Quando? <span class="gr">φύσει</span>, «per natura».</td></tr><tr><th>Accusativo</th><td>Chi, che cosa? Verso dove? Per quanto tempo?</td></tr><tr><th>Vocativo</th><td>Chi viene chiamato? Spesso con <span class="gr">ὦ</span>.</td></tr></tbody></table></section>
+<section><h3>Il participio in tre domande</h3><ol>
+<li><b>Ha l'articolo?</b> «Colui che…»: <span class="gr">ὁ λέγων</span>, «chi dice».</li>
+<li><b>Concorda con un nome della frase?</b> Participio congiunto: prova il gerundio, poi scegli tra «mentre, dopo che, poiché, sebbene».</li>
+<li><b>È in genitivo, insieme a un nome che non dipende da nulla?</b> Genitivo assoluto: <span class="gr">λέοντος κοιμωμένου</span>, «mentre un leone dormiva».</li></ol><p style="margin-top:8px">Fanno eccezione <span class="gr">τυγχάνω, λανθάνω, φθάνω</span> con participio: il participio diventa il verbo italiano. <span class="gr">παρὼν ἐτύγχανε</span>, «per caso era presente».</p></section>
+<section><h3><span class="gr">ὡς</span>, la parola dai molti sensi</h3><table><tbody>
+<tr><th>+ indicativo</th><td>«come», «quando», oppure «che» dopo un verbo di dire</td></tr><tr><th>+ congiuntivo o ottativo</th><td>«affinché» (l'ottativo dopo un verbo di dire vale «che»)</td></tr><tr><th>+ participio futuro</th><td>«con l'intenzione di»: <span class="gr">ὡς ἀποκτενῶν</span>, «per ucciderlo»</td></tr><tr><th>+ altro participio</th><td>«pensando che, con il pretesto che»</td></tr><tr><th>+ superlativo</th><td>«il più possibile»</td></tr><tr><th>+ numero</th><td>«circa»</td></tr></tbody></table></section>
+<section><h3>Risalire alla voce del vocabolario</h3><ul>
+<li><b>Togli il prefisso</b>, poi l'aumento, poi la desinenza: <span class="gr">ἀπ-έ-πεμψ-ε → ἀπο-πέμπω</span>. L'aumento sta <i>dopo</i> la preposizione.</li>
+<li><b>Sciogli la consonante</b>: <span class="gr">ξ</span> nasconde <span class="gr">κ, γ, χ</span>; <span class="gr">ψ</span> nasconde <span class="gr">π, β, φ</span>; davanti a <span class="gr">σ</span> i suoni <span class="gr">τ, δ, θ</span> spariscono. <span class="gr">ἔπραξα → πράττω</span>.</li>
+<li><b>Se inizia per <span class="gr">η</span></b>, cerca sotto <span class="gr">α</span> e sotto <span class="gr">ε</span>; se inizia per <span class="gr">ω</span>, cerca sotto <span class="gr">ο</span>.</li>
+<li><b>Impara gli irregolari frequenti</b>: <span class="gr">εἶπον</span> (λέγω), <span class="gr">εἶδον</span> (ὁράω), <span class="gr">ἦλθον</span> (ἔρχομαι), <span class="gr">ἤνεγκον</span> (φέρω), <span class="gr">εἷλον</span> (αἱρέω), <span class="gr">ἔδραμον</span> (τρέχω), <span class="gr">ἔφαγον</span> (ἐσθίω).</li>
+<li><b>Nei nomi</b> parti dal genitivo: <span class="gr">παιδός → παῖς, γυναικός → γυνή</span>.</li></ul></section>
+<section><h3>Trucchi per fare prima</h3><ul>
+<li><b>Il panino</b>: tutto ciò che sta tra articolo e nome appartiene al nome. <span class="gr">ἡ τῶν αἰσθήσεων ἀγάπησις</span>, «l'amore per le sensazioni».</li>
+<li><b><span class="gr">μέν… δέ</span></b> apre due metà parallele: capita una, l'altra ha la stessa struttura.</li>
+<li><b><span class="gr">γάρ</span></b> spiega la frase prima; <b><span class="gr">οὖν</span></b> tira la conclusione; <b><span class="gr">ἀλλά</span></b> corregge.</li>
+<li><b>L'italiano ti aiuta</b>: <span class="gr">κίνησις</span> cinetica, <span class="gr">χρόνος</span> cronometro, <span class="gr">σῶμα</span> somatico. Usa l'etimologia per un'ipotesi, poi verifica.</li>
+<li><b>Vocabolario per ultimo</b>: prima l'analisi, poi cerca. Leggi la voce fino alla reggenza e all'esempio simile al tuo.</li>
+<li><b>Le parole più frequenti a memoria</b>: articolo, pronomi, preposizioni e particelle sono una gran parte di ogni versione.</li></ul></section>
+<section><h3>Piccoli segni, grandi differenze</h3><table><tbody>
+<tr><td class="gr">ἡ / ἥ / ἤ / ᾗ</td><td>la / la quale / oppure, che / alla quale</td></tr><tr><td class="gr">εἰ / εἶ / εἴη</td><td>se / tu sei / sia, fosse (ottativo)</td></tr><tr><td class="gr">ὤν / ὧν</td><td>essendo / dei quali</td></tr><tr><td class="gr">ὄν / ὅν</td><td>essendo (neutro) / il quale (acc.)</td></tr><tr><td class="gr">αὐτή / αὕτη</td><td>essa, stessa / questa</td></tr><tr><td class="gr">τίς / τις</td><td>chi? / qualcuno</td></tr><tr><td class="gr">οὐ / οὗ</td><td>non / del quale, dove</td></tr><tr><td class="gr">ἦν / ἥν / ἤν</td><td>era / la quale (acc.) / se</td></tr></tbody></table></section>
+<section class="full"><h3>Controllo finale</h3><p style="max-width:75ch">Ogni verbo finito è reso? I tempi sono coerenti? Hai tradotto tutte le negazioni? Ogni genitivo dipende da qualcosa? La frase italiana ha senso da sola, anche per chi non ha letto il greco? Se una frase non torna, quasi sempre l'errore è nel verbo principale o nel soggetto: ricomincia da lì.</p></section>
+</div>
+</section>
+
+<section id="v-nuovo" hidden>
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}.two h3{font:400 26px/1.2 "GFS Didot",Literata,serif;margin-bottom:12px}
+.two>div>*+*{margin-top:12px}#ng{font:20px/1.6 "GFS Didot",Literata,serif;min-height:240px}
+.res{border-top:1px solid var(--line);padding:14px 0}.res .gr{font-size:18px;max-height:9em;overflow:auto;white-space:pre-line}
+.msg{background:var(--sel);border-radius:8px;padding:12px 14px}.msg:empty{display:none}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--saf);width:0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap pad"><h2>Porta il tuo testo</h2><p class="soft" style="margin:10px 0 26px;max-width:68ch">Incolla una versione o cercala online. Diventa una pagina a fronte come le altre: frasi abbinate, verbi analizzati, soggetti, guida passo passo.</p>
+<div class="two"><div><h3>Cerca online</h3><div><label for="nq">Autore, opera e passo, oppure le prime parole</label><input id="nq" placeholder="Lisia, Per l'invalido, 1"></div><div class="row"><button class="b k" id="nsb">Cerca il testo</button></div><div class="msg" id="nsm" aria-live="polite"></div><div id="nsr"></div>
+<p class="sm soft">Puoi anche copiare il brano da una biblioteca libera: <a href="https://scaife.perseus.org/">Scaife Viewer</a>, <a href="https://www.perseus.tufts.edu/hopper/">Perseus</a>, <a href="https://el.wikisource.org/">Wikisource</a>.</p></div>
+<div><h3>Incolla il testo</h3><div><label for="nt">Titolo</label><input id="nt" placeholder="Versione di lunedì"></div><div><label for="ng">Testo greco</label><textarea id="ng" lang="grc" spellcheck="false"></textarea></div><label class="chk" for="np"><input type="checkbox" id="np">È poesia: conserva gli a capo</label>
+<details><summary>Ho già una traduzione italiana</summary><label for="ni" style="margin-top:8px">Una riga per ogni frase greca</label><textarea id="ni" rows="5"></textarea></details>
+<div class="row"><button class="b k" id="nb1">Traduci e analizza con Claude</button><button class="b" id="nb2">Dividi in frasi e traduco io</button></div><div class="bar" id="nbar" hidden><i></i></div><div class="msg" id="nm" aria-live="polite"></div><p class="sync sm soft"></p></div></div></div>
+</section>
+
+<section id="v-quaderno" hidden><style>.qw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}.qw .gr{font-size:21px}.hid{background:var(--line);color:transparent;border-radius:4px;cursor:pointer}.qt{border-bottom:1px solid var(--line);padding:12px 0}.qt .gr{font-size:19px}</style>
+<div class="wrap pad"><div class="top" style="padding-top:0"><h2>Il mio quaderno</h2><div class="row" id="qc"></div></div><p class="sync soft" style="max-width:68ch" aria-live="polite"></p><div id="qb"></div>
+<details style="margin-top:36px;max-width:68ch"><summary><b>Trasferisci su un altro dispositivo a mano</b></summary><p style="margin-top:10px">Serve solo se non usi lo stesso account Claude. Copia il codice qui, incollalo nell'app sull'altro dispositivo e premi «Importa». Nulla viene cancellato.</p><div class="row"><button class="b" id="xo">Copia il codice</button></div><label for="xi" style="margin-top:12px">Codice da importare</label><textarea id="xi" rows="3" spellcheck="false"></textarea><div class="row" style="margin-top:8px"><button class="b k" id="xb">Importa</button></div><p id="xm" aria-live="polite" style="margin-top:8px"></p></details></div></section>
+</main>
+<footer class="wrap sm soft" style="padding-block:20px 32px;border-top:1px solid var(--line)">I testi greci sono in pubblico dominio. Traduzioni, analisi e dizionario sono scritti da Claude per lo studio: confrontali con il tuo vocabolario e con l'insegnante.</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

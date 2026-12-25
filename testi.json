@@ -1,0 +1,2350 @@
+[
+{
+"id": "volpe",
+"a": "Esopo",
+"g": "Ἀλώπηξ καὶ βότρυς",
+"t": "La volpe e l'uva",
+"r": "Favole, Perry 15",
+"d": "facile",
+"k": "prosa",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Ἀλώπηξ {1:λιμώττουσα}, ὡς {2:ἐθεάσατο} ἀπό τινος ἀναδενδράδος βότρυας {3:κρεμαμένους}, {4:ἠβουλήθη} αὐτῶν {5:περιγενέσθαι} καὶ οὐκ {6:ἠδύνατο}.",
+"v": [
+{
+"f": "λιμώττουσα",
+"l": "λιμώττω",
+"c": "part pres a nom f s",
+"a": "participio presente attivo, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "ἐθεάσατο",
+"l": "θεάομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "κρεμαμένους",
+"l": "κρεμάννυμι",
+"c": "part pres mp acc m p",
+"a": "participio presente medio-passivo, accusativo maschile plurale",
+"m": 0
+},
+{
+"f": "ἠβουλήθη",
+"l": "βούλομαι",
+"c": "ind aor p 3s",
+"a": "indicativo aoristo passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "περιγενέσθαι",
+"l": "περιγίγνομαι",
+"c": "inf aor m",
+"a": "infinito aoristo medio",
+"m": 0
+},
+{
+"f": "ἠδύνατο",
+"l": "δύναμαι",
+"c": "ind impf mp 3s",
+"a": "indicativo imperfetto medio-passivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "Ἀλώπηξ",
+"w": "Nominativo singolare: è l'unico nominativo della frase e concorda con la 3ª persona singolare.",
+"i": "Una volpe {1:affamata}, come {2:vide} dei grappoli d'uva {3:che pendevano} da una vite rampicante, {4:volle} {5:impadronirsene}, ma non {6:poteva}.",
+"n": "ἠβουλήθη e ἠδύνατο hanno il doppio aumento (ἠ- invece di ἐ-). περιγίγνομαι regge il genitivo (αὐτῶν)."
+},
+{
+"g": "{1:Ἀπαλλαττομένη} δὲ πρὸς ἑαυτὴν {2:εἶπεν}· «Ὄμφακές {3:εἰσιν}.»",
+"v": [
+{
+"f": "Ἀπαλλαττομένη",
+"l": "ἀπαλλάττω",
+"c": "part pres mp nom f s",
+"a": "participio presente medio-passivo, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "εἶπεν",
+"l": "λέγω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "εἰσιν",
+"l": "εἰμί",
+"c": "ind pres a 3p",
+"a": "indicativo presente attivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "",
+"w": "Sottinteso: sempre la volpe. Lo conferma il participio Ἀπαλλαττομένη, nominativo femminile singolare. Nel discorso diretto il soggetto di εἰσιν è «i grappoli».",
+"i": "{1:Andandosene}, allora, {2:disse} tra sé: «{3:Sono} acerbi»."
+},
+{
+"g": "Οὕτω καὶ τῶν ἀνθρώπων ἔνιοι τῶν πραγμάτων {1:ἐφικέσθαι} μὴ {2:δυνάμενοι} δι᾽ ἀσθένειαν τοὺς καιροὺς {3:αἰτιῶνται}.",
+"v": [
+{
+"f": "ἐφικέσθαι",
+"l": "ἐφικνέομαι",
+"c": "inf aor m",
+"a": "infinito aoristo medio",
+"m": 0
+},
+{
+"f": "δυνάμενοι",
+"l": "δύναμαι",
+"c": "part pres mp nom m p",
+"a": "participio presente medio-passivo, nominativo maschile plurale",
+"m": 0
+},
+{
+"f": "αἰτιῶνται",
+"l": "αἰτιάομαι",
+"c": "ind pres mp 3p",
+"a": "indicativo presente medio-passivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "τῶν ἀνθρώπων ἔνιοι",
+"w": "Nominativo plurale: ἔνιοι regge il partitivo τῶν ἀνθρώπων, «alcuni degli uomini».",
+"i": "Così anche alcuni uomini, non {2:potendo} {1:raggiungere} i loro scopi per debolezza, {3:danno la colpa} alle circostanze.",
+"n": "τῶν πραγμάτων è genitivo retto da ἐφικέσθαι, «giungere a, conseguire»."
+}
+]
+}
+]
+},
+{
+"id": "leone",
+"a": "Esopo",
+"g": "Λέων μῦν φοβηθεὶς καὶ ἀλώπηξ",
+"t": "Il leone spaventato dal topo e la volpe",
+"r": "Favole, Perry 146",
+"d": "facile",
+"k": "prosa",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Λέοντος {1:κοιμωμένου} μῦς τὸ σῶμα {2:διέδραμεν}.",
+"v": [
+{
+"f": "κοιμωμένου",
+"l": "κοιμάω",
+"c": "part pres mp gen m s",
+"a": "participio presente medio-passivo, genitivo maschile singolare",
+"m": 0
+},
+{
+"f": "διέδραμεν",
+"l": "διατρέχω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "μῦς",
+"w": "Nominativo singolare. Λέοντος non può essere soggetto: è genitivo, nel genitivo assoluto.",
+"i": "Mentre un leone {1:dormiva}, un topo gli {2:corse} su tutto il corpo.",
+"n": "Λέοντος κοιμωμένου: genitivo assoluto con valore temporale."
+},
+{
+"g": "Ὁ δὲ {1:ἐξαναστὰς} πανταχόθεν {2:περιειλίττετο} {3:ζητῶν} τὸν {4:προσεληλυθότα}.",
+"v": [
+{
+"f": "ἐξαναστὰς",
+"l": "ἐξανίστημι",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "περιειλίττετο",
+"l": "περιελίττω",
+"c": "ind impf mp 3s",
+"a": "indicativo imperfetto medio-passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ζητῶν",
+"l": "ζητέω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "προσεληλυθότα",
+"l": "προσέρχομαι",
+"c": "part perf a acc m s",
+"a": "participio perfetto attivo, accusativo maschile singolare",
+"m": 0
+}
+],
+"s": "Ὁ δὲ",
+"w": "L'articolo seguito da δέ vale «quello, egli» e segnala un cambio di soggetto: ora è il leone.",
+"i": "Quello, {1:balzato in piedi}, {2:si rigirava} da ogni parte {3:cercando} {4:chi gli si era avvicinato}."
+},
+{
+"g": "Ἀλώπηξ δὲ αὐτὸν {1:θεασαμένη} {2:ὠνείδιζεν}, εἰ λέων {3:ὤν} μῦν {4:ηὐλαβήθη}.",
+"v": [
+{
+"f": "θεασαμένη",
+"l": "θεάομαι",
+"c": "part aor m nom f s",
+"a": "participio aoristo medio, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "ὠνείδιζεν",
+"l": "ὀνειδίζω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ὤν",
+"l": "εἰμί",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ηὐλαβήθη",
+"l": "εὐλαβέομαι",
+"c": "ind aor p 3s",
+"a": "indicativo aoristo passivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "Ἀλώπηξ",
+"w": "Nominativo singolare femminile, concordato con il participio θεασαμένη. Il soggetto di ηὐλαβήθη è invece il leone.",
+"i": "Una volpe, {1:vedendolo}, lo {2:rimproverava} perché, pur {3:essendo} un leone, {4:aveva avuto paura} di un topo."
+},
+{
+"g": "Καὶ ὃς {1:ἀπεκρίνατο}· «Οὐ τὸν μῦν {2:ἐφοβήθην}, {3:ἐθαύμασα} δὲ εἴ τις λέοντος {4:κοιμωμένου} τὸ σῶμα {5:ἐπιδραμεῖν} {6:ἐτόλμησεν}.»",
+"v": [
+{
+"f": "ἀπεκρίνατο",
+"l": "ἀποκρίνομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐφοβήθην",
+"l": "φοβέω",
+"c": "ind aor p 1s",
+"a": "indicativo aoristo passivo, 1ª persona singolare",
+"m": 0
+},
+{
+"f": "ἐθαύμασα",
+"l": "θαυμάζω",
+"c": "ind aor a 1s",
+"a": "indicativo aoristo attivo, 1ª persona singolare",
+"m": 0
+},
+{
+"f": "κοιμωμένου",
+"l": "κοιμάω",
+"c": "part pres mp gen m s",
+"a": "participio presente medio-passivo, genitivo maschile singolare",
+"m": 0
+},
+{
+"f": "ἐπιδραμεῖν",
+"l": "ἐπιτρέχω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+},
+{
+"f": "ἐτόλμησεν",
+"l": "τολμάω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ὃς",
+"w": "Pronome nominativo, «egli»: è il leone. Nella battuta il soggetto passa a «io» (ἐφοβήθην, ἐθαύμασα) e poi a τις, «qualcuno».",
+"i": "E quello {1:rispose}: «Non {2:ho avuto paura} del topo: {3:mi sono meravigliato} che qualcuno {6:abbia osato} {5:correre} sul corpo di un leone {4:che dorme}».",
+"n": "Καὶ ὅς: qui ὅς ha l'antico valore dimostrativo, «ed egli»."
+},
+{
+"g": "Ὁ λόγος {1:διδάσκει} τοὺς φρονίμους τῶν ἀνθρώπων μηδὲ τῶν μετρίων πραγμάτων {2:καταφρονεῖν}.",
+"v": [
+{
+"f": "διδάσκει",
+"l": "διδάσκω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "καταφρονεῖν",
+"l": "καταφρονέω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+}
+],
+"s": "Ὁ λόγος",
+"w": "Articolo e nome al nominativo singolare, davanti a un verbo di 3ª singolare.",
+"i": "La favola {1:insegna} agli uomini assennati a non {2:disprezzare} neppure le cose modeste."
+}
+]
+}
+]
+},
+{
+"id": "ciro",
+"a": "Senofonte",
+"g": "Κύρου Ἀνάβασις",
+"t": "La giovinezza di Ciro",
+"r": "Anabasi I, 1, 1-4",
+"d": "facile",
+"k": "prosa",
+"p": [
+{
+"r": "I, 1, 1-2",
+"s": [
+{
+"g": "Δαρείου καὶ Παρυσάτιδος {1:γίγνονται} παῖδες δύο, πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος·",
+"v": [
+{
+"f": "γίγνονται",
+"l": "γίγνομαι",
+"c": "ind pres mp 3p",
+"a": "indicativo presente medio-passivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "παῖδες δύο",
+"w": "Nominativo plurale: il verbo è di 3ª plurale. I due genitivi iniziali indicano l'origine.",
+"i": "Da Dario e Parisatide {1:nascono} due figli: il maggiore Artaserse, il minore Ciro.",
+"n": "Presente storico. Δαρείου καὶ Παρυσάτιδος: genitivo di origine."
+},
+{
+"g": "ἐπεὶ δὲ {1:ἠσθένει} Δαρεῖος καὶ {2:ὑπώπτευε} τελευτὴν τοῦ βίου, {3:ἐβούλετο} τὼ παῖδε ἀμφοτέρω {4:παρεῖναι}.",
+"v": [
+{
+"f": "ἠσθένει",
+"l": "ἀσθενέω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "ὑπώπτευε",
+"l": "ὑποπτεύω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "ἐβούλετο",
+"l": "βούλομαι",
+"c": "ind impf mp 3s",
+"a": "indicativo imperfetto medio-passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "παρεῖναι",
+"l": "πάρειμι",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+}
+],
+"s": "",
+"w": "Sottinteso nella principale: Dario, già nominato nella temporale (ἠσθένει Δαρεῖος). Il duale τὼ παῖδε è soggetto dell'infinito παρεῖναι, quindi in accusativo.",
+"i": "Quando Dario {1:era malato} e {2:presentiva} la fine della vita, {3:voleva} che entrambi i figli gli {4:fossero accanto}.",
+"n": "τὼ παῖδε ἀμφοτέρω: duale accusativo, soggetto dell'infinitiva."
+},
+{
+"g": "ὁ μὲν οὖν πρεσβύτερος {1:παρὼν} {2:ἐτύγχανε}·",
+"v": [
+{
+"f": "παρὼν",
+"l": "πάρειμι",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἐτύγχανε",
+"l": "τυγχάνω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ὁ μὲν οὖν πρεσβύτερος",
+"w": "Articolo e aggettivo sostantivato al nominativo. μέν annuncia il δέ della frase seguente.",
+"i": "Il maggiore, dunque, {2:si trovava per caso} {1:lì presente};",
+"n": "τυγχάνω con il participio predicativo: «trovarsi per caso a…»."
+},
+{
+"g": "Κῦρον δὲ {1:μεταπέμπεται} ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην {2:ἐποίησε}, καὶ στρατηγὸν δὲ αὐτὸν {3:ἀπέδειξε} πάντων ὅσοι ἐς Καστωλοῦ πεδίον {4:ἁθροίζονται}.",
+"v": [
+{
+"f": "μεταπέμπεται",
+"l": "μεταπέμπω",
+"c": "ind pres mp 3s",
+"a": "indicativo presente medio-passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐποίησε",
+"l": "ποιέω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "ἀπέδειξε",
+"l": "ἀποδείκνυμι",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἁθροίζονται",
+"l": "ἁθροίζω",
+"c": "ind pres mp 3p",
+"a": "indicativo presente medio-passivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "",
+"w": "Sottinteso: ancora Dario. Κῦρον è accusativo, quindi oggetto.",
+"i": "Ciro, invece, lo {1:fa venire} dalla provincia di cui lo {2:aveva fatto} satrapo; e lo {3:aveva nominato} anche comandante di tutti quelli che {4:si radunano} nella piana di Castolo."
+}
+]
+},
+{
+"r": "I, 1, 2-3",
+"s": [
+{
+"g": "{1:ἀναβαίνει} οὖν ὁ Κῦρος {2:λαβὼν} Τισσαφέρνην ὡς φίλον, καὶ τῶν Ἑλλήνων {3:ἔχων} ὁπλίτας {4:ἀνέβη} τριακοσίους, ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον.",
+"v": [
+{
+"f": "ἀναβαίνει",
+"l": "ἀναβαίνω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "λαβὼν",
+"l": "λαμβάνω",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἔχων",
+"l": "ἔχω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἀνέβη",
+"l": "ἀναβαίνω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ὁ Κῦρος",
+"w": "Nominativo con articolo: ora Ciro è soggetto, mentre Τισσαφέρνην è oggetto di λαβών.",
+"i": "Ciro dunque {1:sale verso l'interno} {2:prendendo con sé} Tissaferne, che credeva amico, e {4:vi salì} {3:con} trecento opliti greci e il loro comandante, Senia di Parrasia.",
+"n": "ἀναβαίνω indica il viaggio dalla costa verso l'interno: da qui il titolo Anabasi."
+},
+{
+"g": "ἐπεὶ δὲ {1:ἐτελεύτησε} Δαρεῖος καὶ {2:κατέστη} εἰς τὴν βασιλείαν Ἀρταξέρξης, Τισσαφέρνης {3:διαβάλλει} τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς {4:ἐπιβουλεύοι} αὐτῷ.",
+"v": [
+{
+"f": "ἐτελεύτησε",
+"l": "τελευτάω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "κατέστη",
+"l": "καθίστημι",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "διαβάλλει",
+"l": "διαβάλλω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐπιβουλεύοι",
+"l": "ἐπιβουλεύω",
+"c": "ott pres a 3s",
+"a": "ottativo presente attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "Τισσαφέρνης",
+"w": "Nominativo della principale. Δαρεῖος e Ἀρταξέρξης sono i soggetti dei due verbi retti da ἐπεί.",
+"i": "Quando Dario {1:morì} e Artaserse {2:salì} al trono, Tissaferne {3:calunnia} Ciro presso il fratello, dicendo che {4:tramava} contro di lui.",
+"n": "ἐπιβουλεύοι: ottativo obliquo, dopo un presente storico."
+},
+{
+"g": "ὁ δὲ {1:πείθεται} καὶ {2:συλλαμβάνει} Κῦρον ὡς {3:ἀποκτενῶν}·",
+"v": [
+{
+"f": "πείθεται",
+"l": "πείθω",
+"c": "ind pres mp 3s",
+"a": "indicativo presente medio-passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "συλλαμβάνει",
+"l": "συλλαμβάνω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἀποκτενῶν",
+"l": "ἀποκτείνω",
+"c": "part fut a nom m s",
+"a": "participio futuro attivo, nominativo maschile singolare",
+"m": 0
+}
+],
+"s": "ὁ δὲ",
+"w": "«Quello», cioè Artaserse: ὁ δέ segnala il cambio di soggetto.",
+"i": "Quello {1:si lascia persuadere} e {2:fa arrestare} Ciro con l'intenzione di {3:ucciderlo};",
+"n": "ὡς con il participio futuro esprime il fine."
+},
+{
+"g": "ἡ δὲ μήτηρ {1:ἐξαιτησαμένη} αὐτὸν {2:ἀποπέμπει} πάλιν ἐπὶ τὴν ἀρχήν.",
+"v": [
+{
+"f": "ἐξαιτησαμένη",
+"l": "ἐξαιτέω",
+"c": "part aor m nom f s",
+"a": "participio aoristo medio, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "ἀποπέμπει",
+"l": "ἀποπέμπω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ἡ δὲ μήτηρ",
+"w": "Nominativo femminile, concordato con il participio ἐξαιτησαμένη.",
+"i": "ma la madre, {1:ottenutane la grazia con le preghiere}, lo {2:rimanda} di nuovo nella sua provincia."
+}
+]
+},
+{
+"r": "I, 1, 4",
+"s": [
+{
+"g": "ὁ δ᾽ ὡς {1:ἀπῆλθε} {2:κινδυνεύσας} καὶ {3:ἀτιμασθείς}, {4:βουλεύεται} ὅπως μήποτε ἔτι {5:ἔσται} ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν {6:δύνηται}, {7:βασιλεύσει} ἀντ᾽ ἐκείνου.",
+"v": [
+{
+"f": "ἀπῆλθε",
+"l": "ἀπέρχομαι",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "κινδυνεύσας",
+"l": "κινδυνεύω",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἀτιμασθείς",
+"l": "ἀτιμάζω",
+"c": "part aor p nom m s",
+"a": "participio aoristo passivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "βουλεύεται",
+"l": "βουλεύω",
+"c": "ind pres mp 3s",
+"a": "indicativo presente medio-passivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἔσται",
+"l": "εἰμί",
+"c": "ind fut m 3s",
+"a": "indicativo futuro medio, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "δύνηται",
+"l": "δύναμαι",
+"c": "cong pres mp 3s",
+"a": "congiuntivo presente medio-passivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "βασιλεύσει",
+"l": "βασιλεύω",
+"c": "ind fut a 3s",
+"a": "indicativo futuro attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ὁ δ᾽",
+"w": "«Egli», cioè Ciro. È anche il soggetto sottinteso di tutte le subordinate.",
+"i": "Egli, quando {1:fu partito} dopo {2:aver corso pericolo} ed {3:essere stato disonorato}, {4:medita} come non {5:essere} mai più in potere del fratello, ma, {6:se possibile}, {7:regnare} al suo posto.",
+"n": "ὅπως con l'indicativo futuro dopo un verbo di cura (βουλεύεται). ἤν = ἐάν."
+},
+{
+"g": "Παρύσατις μὲν δὴ ἡ μήτηρ {1:ὑπῆρχε} τῷ Κύρῳ, {2:φιλοῦσα} αὐτὸν μᾶλλον ἢ τὸν {3:βασιλεύοντα} Ἀρταξέρξην.",
+"v": [
+{
+"f": "ὑπῆρχε",
+"l": "ὑπάρχω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "φιλοῦσα",
+"l": "φιλέω",
+"c": "part pres a nom f s",
+"a": "participio presente attivo, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "βασιλεύοντα",
+"l": "βασιλεύω",
+"c": "part pres a acc m s",
+"a": "participio presente attivo, accusativo maschile singolare",
+"m": 0
+}
+],
+"s": "Παρύσατις μὲν δὴ ἡ μήτηρ",
+"w": "Nominativo con la sua apposizione; il participio φιλοῦσα concorda con questo soggetto.",
+"i": "La madre Parisatide {1:stava dalla parte} di Ciro, {2:poiché lo amava} più di Artaserse {3:che regnava}."
+}
+]
+}
+]
+},
+{
+"id": "erodoto",
+"a": "Erodoto",
+"g": "Ἱστορίης ἀπόδεξις",
+"t": "Il proemio delle Storie",
+"r": "Storie, proemio",
+"d": "medio",
+"k": "prosa ionica",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε,",
+"v": [],
+"s": "ἱστορίης ἀπόδεξις",
+"w": "ἀπόδεξις è l'unico nominativo di nome, ripreso da ἥδε. Tutti i genitivi dipendono da qui.",
+"i": "Questa è l'esposizione della ricerca di Erodoto di Alicarnasso,",
+"n": "Frase nominale: è sottinteso ἐστί. ἱστορίης: ionico per ἱστορίας."
+},
+{
+"g": "ὡς μήτε τὰ {1:γενόμενα} ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα {2:γένηται},",
+"v": [
+{
+"f": "γενόμενα",
+"l": "γίγνομαι",
+"c": "part aor m nom n p",
+"a": "participio aoristo medio, nominativo neutro plurale",
+"m": 0
+},
+{
+"f": "γένηται",
+"l": "γίγνομαι",
+"c": "cong aor m 3s",
+"a": "congiuntivo aoristo medio, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "τὰ γενόμενα",
+"w": "Participio sostantivato, neutro plurale: per questo il verbo γένηται è al singolare.",
+"i": "affinché {1:le imprese compiute} dagli uomini non {2:svaniscano} con il tempo,",
+"n": "ὡς con il congiuntivo: proposizione finale. Soggetto neutro plurale, verbo singolare."
+},
+{
+"g": "μήτε ἔργα μεγάλα τε καὶ θωμαστά, τὰ μὲν Ἕλλησι, τὰ δὲ βαρβάροισι {1:ἀποδεχθέντα}, ἀκλέα {2:γένηται},",
+"v": [
+{
+"f": "ἀποδεχθέντα",
+"l": "ἀποδείκνυμι",
+"c": "part aor p nom n p",
+"a": "participio aoristo passivo, nominativo neutro plurale",
+"m": 0
+},
+{
+"f": "γένηται",
+"l": "γίγνομαι",
+"c": "cong aor m 3s",
+"a": "congiuntivo aoristo medio, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ἔργα μεγάλα τε καὶ θωμαστά",
+"w": "Neutro plurale con verbo al singolare.",
+"i": "e le opere grandi e meravigliose, {1:compiute} le une dai Greci, le altre dai barbari, non {2:restino} senza gloria;",
+"n": "θωμαστά: ionico per θαυμαστά. Ἕλλησι, βαρβάροισι: dativi d'agente."
+},
+{
+"g": "τά τε ἄλλα καὶ δι᾽ ἣν αἰτίην {1:ἐπολέμησαν} ἀλλήλοισι.",
+"v": [
+{
+"f": "ἐπολέμησαν",
+"l": "πολεμέω",
+"c": "ind aor a 3p",
+"a": "indicativo aoristo attivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "",
+"w": "Sottinteso: Greci e barbari, appena nominati al dativo.",
+"i": "e, tra l'altro, per quale causa {1:si fecero guerra} gli uni con gli altri."
+}
+]
+}
+]
+},
+{
+"id": "tucidide",
+"a": "Tucidide",
+"g": "Ξυγγραφή",
+"t": "La guerra più grande",
+"r": "Storie I, 1, 1-3",
+"d": "difficile",
+"k": "prosa",
+"p": [
+{
+"r": "I, 1, 1",
+"s": [
+{
+"g": "Θουκυδίδης Ἀθηναῖος {1:ξυνέγραψε} τὸν πόλεμον τῶν Πελοποννησίων καὶ Ἀθηναίων, ὡς {2:ἐπολέμησαν} πρὸς ἀλλήλους,",
+"v": [
+{
+"f": "ξυνέγραψε",
+"l": "συγγράφω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐπολέμησαν",
+"l": "πολεμέω",
+"c": "ind aor a 3p",
+"a": "indicativo aoristo attivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "Θουκυδίδης Ἀθηναῖος",
+"w": "Nominativo in apertura: lo storico si presenta come soggetto. L'oggetto è τὸν πόλεμον.",
+"i": "Tucidide di Atene {1:ha narrato} la guerra dei Peloponnesiaci e degli Ateniesi, come {2:combatterono} tra loro,",
+"n": "ξυν- è la forma attica antica di συν-."
+},
+{
+"g": "{1:ἀρξάμενος} εὐθὺς {2:καθισταμένου} καὶ {3:ἐλπίσας} μέγαν τε {4:ἔσεσθαι} καὶ ἀξιολογώτατον τῶν {5:προγεγενημένων},",
+"v": [
+{
+"f": "ἀρξάμενος",
+"l": "ἄρχω",
+"c": "part aor m nom m s",
+"a": "participio aoristo medio, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "καθισταμένου",
+"l": "καθίστημι",
+"c": "part pres mp gen m s",
+"a": "participio presente medio-passivo, genitivo maschile singolare",
+"m": 0
+},
+{
+"f": "ἐλπίσας",
+"l": "ἐλπίζω",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἔσεσθαι",
+"l": "εἰμί",
+"c": "inf fut m",
+"a": "infinito futuro medio",
+"m": 0
+},
+{
+"f": "προγεγενημένων",
+"l": "προγίγνομαι",
+"c": "part perf mp gen m p",
+"a": "participio perfetto medio-passivo, genitivo maschile plurale",
+"m": 0
+}
+],
+"s": "",
+"w": "I participi al nominativo singolare ἀρξάμενος ed ἐλπίσας si riferiscono sempre a Tucidide.",
+"i": "{1:cominciando} subito, {2:al suo scoppiare}, e {3:prevedendo} che {4:sarebbe stata} grande e la più degna di memoria tra {5:quelle avvenute prima},",
+"n": "καθισταμένου: genitivo assoluto con πολέμου sottinteso."
+},
+{
+"g": "{1:τεκμαιρόμενος} ὅτι {2:ἀκμάζοντές} τε {3:ᾖσαν} ἐς αὐτὸν ἀμφότεροι παρασκευῇ τῇ πάσῃ",
+"v": [
+{
+"f": "τεκμαιρόμενος",
+"l": "τεκμαίρομαι",
+"c": "part pres mp nom m s",
+"a": "participio presente medio-passivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ἀκμάζοντές",
+"l": "ἀκμάζω",
+"c": "part pres a nom m p",
+"a": "participio presente attivo, nominativo maschile plurale",
+"m": 0
+},
+{
+"f": "ᾖσαν",
+"l": "εἶμι",
+"c": "ind impf a 3p",
+"a": "indicativo imperfetto attivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "ἀμφότεροι",
+"w": "Nominativo plurale: è il soggetto di ᾖσαν. Il participio τεκμαιρόμενος, singolare, riguarda ancora Tucidide.",
+"i": "{1:deducendolo} dal fatto che entrambi {3:vi andavano} {2:al culmine della forza} in ogni genere di preparativi",
+"n": "ᾖσαν è l'imperfetto di εἶμι «andare»; alcuni editori leggono ἦσαν, da εἰμί «essere»."
+},
+{
+"g": "καὶ τὸ ἄλλο Ἑλληνικὸν {1:ὁρῶν} {2:ξυνιστάμενον} πρὸς ἑκατέρους, τὸ μὲν εὐθύς, τὸ δὲ καὶ {3:διανοούμενον}.",
+"v": [
+{
+"f": "ὁρῶν",
+"l": "ὁράω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "ξυνιστάμενον",
+"l": "συνίστημι",
+"c": "part pres mp acc n s",
+"a": "participio presente medio-passivo, accusativo neutro singolare",
+"m": 0
+},
+{
+"f": "διανοούμενον",
+"l": "διανοέομαι",
+"c": "part pres mp acc n s",
+"a": "participio presente medio-passivo, accusativo neutro singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "ὁρῶν, nominativo singolare, è Tucidide. τὸ ἄλλο Ἑλληνικόν è accusativo, oggetto di ὁρῶν.",
+"i": "e {1:vedendo} il resto del mondo greco {2:schierarsi} con gli uni o con gli altri, una parte subito, l'altra {3:avendone l'intenzione}."
+}
+]
+},
+{
+"r": "I, 1, 2-3",
+"s": [
+{
+"g": "κίνησις γὰρ αὕτη μεγίστη δὴ τοῖς Ἕλλησιν {1:ἐγένετο} καὶ μέρει τινὶ τῶν βαρβάρων, ὡς δὲ {2:εἰπεῖν} καὶ ἐπὶ πλεῖστον ἀνθρώπων.",
+"v": [
+{
+"f": "ἐγένετο",
+"l": "γίγνομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "εἰπεῖν",
+"l": "λέγω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+}
+],
+"s": "κίνησις",
+"w": "Nominativo femminile singolare; μεγίστη ne completa il predicato e αὕτη lo riprende.",
+"i": "Questo infatti {1:fu} il più grande sconvolgimento per i Greci e per una parte dei barbari e, {2:per così dire}, per la maggior parte degli uomini."
+},
+{
+"g": "τὰ γὰρ πρὸ αὐτῶν καὶ τὰ ἔτι παλαίτερα σαφῶς μὲν {1:εὑρεῖν} διὰ χρόνου πλῆθος ἀδύνατα {2:ἦν},",
+"v": [
+{
+"f": "εὑρεῖν",
+"l": "εὑρίσκω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+},
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "τὰ γὰρ πρὸ αὐτῶν καὶ τὰ ἔτι παλαίτερα",
+"w": "L'articolo neutro plurale rende sostantivi anche πρὸ αὐτῶν: «i fatti prima di questi». Il verbo è al singolare.",
+"i": "I fatti precedenti e quelli ancora più antichi {2:era} impossibile {1:accertarli} con chiarezza, per la gran quantità di tempo trascorso;",
+"n": "Soggetto neutro plurale (τὰ πρὸ αὐτῶν) con verbo al singolare."
+},
+{
+"g": "ἐκ δὲ τεκμηρίων ὧν ἐπὶ μακρότατον {1:σκοποῦντί} μοι {2:πιστεῦσαι} {3:ξυμβαίνει} οὐ μεγάλα {4:νομίζω} {5:γενέσθαι} οὔτε κατὰ τοὺς πολέμους οὔτε ἐς τὰ ἄλλα.",
+"v": [
+{
+"f": "σκοποῦντί",
+"l": "σκοπέω",
+"c": "part pres a dat m s",
+"a": "participio presente attivo, dativo maschile singolare",
+"m": 0
+},
+{
+"f": "πιστεῦσαι",
+"l": "πιστεύω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+},
+{
+"f": "ξυμβαίνει",
+"l": "συμβαίνω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "νομίζω",
+"l": "νομίζω",
+"c": "ind pres a 1s",
+"a": "indicativo presente attivo, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "γενέσθαι",
+"l": "γίγνομαι",
+"c": "inf aor m",
+"a": "infinito aoristo medio",
+"m": 0
+}
+],
+"s": "",
+"w": "1ª persona singolare: «io», Tucidide. Il soggetto dell'infinito γενέσθαι, cioè i fatti antichi, è sottinteso.",
+"i": "ma, in base agli indizi a cui {3:mi accade} di {2:prestar fede} {1:indagando} il più indietro possibile, {4:ritengo} che non {5:siano stati} grandi, né per le guerre né per il resto."
+}
+]
+}
+]
+},
+{
+"id": "apologia",
+"a": "Platone",
+"g": "Ἀπολογία Σωκράτους",
+"t": "Socrate davanti ai giudici",
+"r": "Apologia di Socrate 17a-b; 29a-b",
+"d": "medio",
+"k": "prosa",
+"p": [
+{
+"r": "17a-b",
+"s": [
+{
+"g": "Ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, {1:πεπόνθατε} ὑπὸ τῶν ἐμῶν κατηγόρων, οὐκ {2:οἶδα}·",
+"v": [
+{
+"f": "πεπόνθατε",
+"l": "πάσχω",
+"c": "ind perf a 2p",
+"a": "indicativo perfetto attivo, 2ª persona plurale",
+"m": 0
+},
+{
+"f": "οἶδα",
+"l": "οἶδα",
+"c": "ind perf a 1s",
+"a": "indicativo perfetto attivo, 1ª persona singolare",
+"m": 1
+}
+],
+"s": "ὑμεῖς",
+"w": "Soggetto della subordinata, 2ª plurale. Quello della principale οἶδα è «io», sottinteso.",
+"i": "Che effetto {1:abbiate provato} voi, Ateniesi, a causa dei miei accusatori, non lo {2:so};",
+"n": "οἶδα: perfetto con valore di presente."
+},
+{
+"g": "ἐγὼ δ᾽ οὖν καὶ αὐτὸς ὑπ᾽ αὐτῶν ὀλίγου ἐμαυτοῦ {1:ἐπελαθόμην}, οὕτω πιθανῶς {2:ἔλεγον}.",
+"v": [
+{
+"f": "ἐπελαθόμην",
+"l": "ἐπιλανθάνομαι",
+"c": "ind aor m 1s",
+"a": "indicativo aoristo medio, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "ἔλεγον",
+"l": "λέγω",
+"c": "ind impf a 3p",
+"a": "indicativo imperfetto attivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "ἐγὼ δ᾽ οὖν καὶ αὐτὸς",
+"w": "Nominativi per la 1ª persona. ἔλεγον qui è 3ª plurale: soggetto «gli accusatori».",
+"i": "quanto a me, per colpa loro {1:mi sono} quasi {1:dimenticato} di me stesso, tanto {2:parlavano} in modo persuasivo.",
+"n": "ὀλίγου (δεῖν): «per poco». ἐπιλανθάνομαι regge il genitivo."
+},
+{
+"g": "καίτοι ἀληθές γε ὡς ἔπος {1:εἰπεῖν} οὐδὲν {2:εἰρήκασιν}.",
+"v": [
+{
+"f": "εἰπεῖν",
+"l": "λέγω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+},
+{
+"f": "εἰρήκασιν",
+"l": "λέγω",
+"c": "ind perf a 3p",
+"a": "indicativo perfetto attivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "",
+"w": "3ª plurale con soggetto sottinteso: gli accusatori.",
+"i": "Eppure di vero, {1:per così dire}, non {2:hanno detto} nulla."
+},
+{
+"g": "μάλιστα δὲ αὐτῶν ἓν {1:ἐθαύμασα} τῶν πολλῶν ὧν {2:ἐψεύσαντο},",
+"v": [
+{
+"f": "ἐθαύμασα",
+"l": "θαυμάζω",
+"c": "ind aor a 1s",
+"a": "indicativo aoristo attivo, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐψεύσαντο",
+"l": "ψεύδω",
+"c": "ind aor m 3p",
+"a": "indicativo aoristo medio, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "",
+"w": "ἐθαύμασα è 1ª singolare: «io». Il soggetto di ἐψεύσαντο sono gli accusatori.",
+"i": "Tra le molte menzogne che {2:hanno detto}, di una soprattutto {1:mi sono meravigliato}:",
+"n": "ὧν: attrazione del relativo nel caso dell'antecedente (τῶν πολλῶν)."
+},
+{
+"g": "τοῦτο ἐν ᾧ {1:ἔλεγον} ὡς {2:χρῆν} ὑμᾶς {3:εὐλαβεῖσθαι} μὴ ὑπ᾽ ἐμοῦ {4:ἐξαπατηθῆτε} ὡς δεινοῦ {5:ὄντος} {6:λέγειν}.",
+"v": [
+{
+"f": "ἔλεγον",
+"l": "λέγω",
+"c": "ind impf a 3p",
+"a": "indicativo imperfetto attivo, 3ª persona plurale",
+"m": 0
+},
+{
+"f": "χρῆν",
+"l": "χρή",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "εὐλαβεῖσθαι",
+"l": "εὐλαβέομαι",
+"c": "inf pres mp",
+"a": "infinito presente medio-passivo",
+"m": 0
+},
+{
+"f": "ἐξαπατηθῆτε",
+"l": "ἐξαπατάω",
+"c": "cong aor p 2p",
+"a": "congiuntivo aoristo passivo, 2ª persona plurale",
+"m": 0
+},
+{
+"f": "ὄντος",
+"l": "εἰμί",
+"c": "part pres a gen m s",
+"a": "participio presente attivo, genitivo maschile singolare",
+"m": 0
+},
+{
+"f": "λέγειν",
+"l": "λέγω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+}
+],
+"s": "",
+"w": "Il soggetto di ἔλεγον è «essi». ὑμᾶς, accusativo, è il soggetto dell'infinito εὐλαβεῖσθαι.",
+"i": "quella in cui {1:dicevano} che {2:bisognava} che voi {3:steste attenti} a non {4:essere ingannati} da me, {5:perché sarei} abile a {6:parlare}.",
+"n": "μή con il congiuntivo dopo un verbo di timore e cautela."
+}
+]
+},
+{
+"r": "29a-b",
+"s": [
+{
+"g": "τὸ γάρ τοι θάνατον {1:δεδιέναι}, ὦ ἄνδρες, οὐδὲν ἄλλο {2:ἐστὶν} ἢ {3:δοκεῖν} σοφὸν {4:εἶναι} μὴ {5:ὄντα}·",
+"v": [
+{
+"f": "δεδιέναι",
+"l": "δείδω",
+"c": "inf perf a",
+"a": "infinito perfetto attivo",
+"m": 0
+},
+{
+"f": "ἐστὶν",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "δοκεῖν",
+"l": "δοκέω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "εἶναι",
+"l": "εἰμί",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "ὄντα",
+"l": "εἰμί",
+"c": "part pres a acc m s",
+"a": "participio presente attivo, accusativo maschile singolare",
+"m": 0
+}
+],
+"s": "τὸ γάρ τοι θάνατον δεδιέναι",
+"w": "L'articolo neutro sostantiva l'infinito: «il temere la morte» fa da soggetto.",
+"i": "{1:Temere} la morte, infatti, cittadini, non {2:è} altro che {3:credere} di {4:essere} sapienti senza {5:esserlo}:",
+"n": "τὸ… δεδιέναι: infinito sostantivato, soggetto di ἐστίν."
+},
+{
+"g": "{1:δοκεῖν} γὰρ {2:εἰδέναι} {3:ἐστὶν} ἃ οὐκ {4:οἶδεν}.",
+"v": [
+{
+"f": "δοκεῖν",
+"l": "δοκέω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "εἰδέναι",
+"l": "οἶδα",
+"c": "inf perf a",
+"a": "infinito perfetto attivo",
+"m": 0
+},
+{
+"f": "ἐστὶν",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "οἶδεν",
+"l": "οἶδα",
+"c": "ind perf a 3s",
+"a": "indicativo perfetto attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "δοκεῖν",
+"w": "L'infinito fa da soggetto: «credere di sapere».",
+"i": "{3:è}, infatti, {1:credere} di {2:sapere} ciò che non {4:si sa}."
+},
+{
+"g": "{1:οἶδε} μὲν γὰρ οὐδεὶς τὸν θάνατον οὐδ᾽ εἰ {2:τυγχάνει} τῷ ἀνθρώπῳ πάντων μέγιστον {3:ὂν} τῶν ἀγαθῶν,",
+"v": [
+{
+"f": "οἶδε",
+"l": "οἶδα",
+"c": "ind perf a 3s",
+"a": "indicativo perfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "τυγχάνει",
+"l": "τυγχάνω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "ὂν",
+"l": "εἰμί",
+"c": "part pres a nom n s",
+"a": "participio presente attivo, nominativo neutro singolare",
+"m": 0
+}
+],
+"s": "οὐδεὶς",
+"w": "Nominativo singolare: «nessuno». Nell'interrogativa il soggetto è ancora la morte.",
+"i": "Nessuno {1:conosce} la morte, né se {2:per caso} {3:sia} per l'uomo il più grande di tutti i beni,"
+},
+{
+"g": "{1:δεδίασι} δ᾽ ὡς εὖ {2:εἰδότες} ὅτι μέγιστον τῶν κακῶν {3:ἐστι}.",
+"v": [
+{
+"f": "δεδίασι",
+"l": "δείδω",
+"c": "ind perf a 3p",
+"a": "indicativo perfetto attivo, 3ª persona plurale",
+"m": 1
+},
+{
+"f": "εἰδότες",
+"l": "οἶδα",
+"c": "part perf a nom m p",
+"a": "participio perfetto attivo, nominativo maschile plurale",
+"m": 0
+},
+{
+"f": "ἐστι",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "3ª plurale: gli uomini in generale, soggetto sottinteso.",
+"i": "e invece la {1:temono} come se {2:sapessero} bene che {3:è} il più grande dei mali."
+}
+]
+}
+]
+},
+{
+"id": "metafisica",
+"a": "Aristotele",
+"g": "Τὰ μετὰ τὰ φυσικά",
+"t": "Il desiderio di sapere",
+"r": "Metafisica I, 980a 21-27",
+"d": "medio",
+"k": "prosa",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Πάντες ἄνθρωποι τοῦ {1:εἰδέναι} {2:ὀρέγονται} φύσει.",
+"v": [
+{
+"f": "εἰδέναι",
+"l": "οἶδα",
+"c": "inf perf a",
+"a": "infinito perfetto attivo",
+"m": 0
+},
+{
+"f": "ὀρέγονται",
+"l": "ὀρέγω",
+"c": "ind pres mp 3p",
+"a": "indicativo presente medio-passivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "Πάντες ἄνθρωποι",
+"w": "Nominativo plurale, concordato con ὀρέγονται. φύσει è dativo: «per natura».",
+"i": "Tutti gli uomini per natura {2:desiderano} {1:sapere}.",
+"n": "ὀρέγομαι regge il genitivo: τοῦ εἰδέναι è un infinito sostantivato."
+},
+{
+"g": "σημεῖον δ᾽ ἡ τῶν αἰσθήσεων ἀγάπησις·",
+"v": [],
+"s": "ἡ τῶν αἰσθήσεων ἀγάπησις",
+"w": "Costruzione «a panino»: tra articolo e nome sta il genitivo che dipende dal nome.",
+"i": "Ne è segno l'amore per le sensazioni:",
+"n": "Frase nominale: è sottinteso ἐστί."
+},
+{
+"g": "καὶ γὰρ χωρὶς τῆς χρείας {1:ἀγαπῶνται} δι᾽ αὑτάς, καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν ὀμμάτων.",
+"v": [
+{
+"f": "ἀγαπῶνται",
+"l": "ἀγαπάω",
+"c": "ind pres p 3p",
+"a": "indicativo presente passivo, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "",
+"w": "Le sensazioni, sottintese da τῶν αἰσθήσεων. Poi ἡ διὰ τῶν ὀμμάτων è il soggetto del secondo membro.",
+"i": "infatti {1:sono amate} per sé stesse anche indipendentemente dall'utilità, e più di tutte quella che si ha per mezzo degli occhi.",
+"n": "αὑτάς con spirito aspro = ἑαυτάς, riflessivo."
+},
+{
+"g": "οὐ γὰρ μόνον ἵνα {1:πράττωμεν} ἀλλὰ καὶ μηθὲν {2:μέλλοντες} {3:πράττειν} τὸ {4:ὁρᾶν} {5:αἱρούμεθα} ἀντὶ πάντων ὡς {6:εἰπεῖν} τῶν ἄλλων.",
+"v": [
+{
+"f": "πράττωμεν",
+"l": "πράττω",
+"c": "cong pres a 1p",
+"a": "congiuntivo presente attivo, 1ª persona plurale",
+"m": 0
+},
+{
+"f": "μέλλοντες",
+"l": "μέλλω",
+"c": "part pres a nom m p",
+"a": "participio presente attivo, nominativo maschile plurale",
+"m": 0
+},
+{
+"f": "πράττειν",
+"l": "πράττω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "ὁρᾶν",
+"l": "ὁράω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "αἱρούμεθα",
+"l": "αἱρέω",
+"c": "ind pres mp 1p",
+"a": "indicativo presente medio-passivo, 1ª persona plurale",
+"m": 1
+},
+{
+"f": "εἰπεῖν",
+"l": "λέγω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+}
+],
+"s": "",
+"w": "La desinenza -ούμεθα indica la 1ª plurale: «noi».",
+"i": "Non solo per {1:agire}, infatti, ma anche quando non {2:abbiamo intenzione} di {3:fare} nulla, {5:preferiamo} il {4:vedere}, {6:per così dire}, a tutte le altre sensazioni."
+},
+{
+"g": "αἴτιον δ᾽ ὅτι μάλιστα {1:ποιεῖ} {2:γνωρίζειν} ἡμᾶς αὕτη τῶν αἰσθήσεων καὶ πολλὰς {3:δηλοῖ} διαφοράς.",
+"v": [
+{
+"f": "ποιεῖ",
+"l": "ποιέω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "γνωρίζειν",
+"l": "γνωρίζω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "δηλοῖ",
+"l": "δηλόω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "αὕτη",
+"w": "Nominativo femminile singolare: «questa» sensazione, cioè la vista.",
+"i": "La causa è che, tra le sensazioni, è questa che ci {1:fa} {2:conoscere} di più e ci {3:mostra} molte differenze.",
+"n": "Nella principale (αἴτιον δέ) è sottinteso ἐστί."
+}
+]
+}
+]
+},
+{
+"id": "epicuro",
+"a": "Epicuro",
+"g": "Ἐπιστολὴ πρὸς Μενοικέα",
+"t": "Mai troppo presto, mai troppo tardi",
+"r": "Lettera a Meneceo 122",
+"d": "medio",
+"k": "prosa",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Μήτε νέος τις {1:ὢν} {2:μελλέτω} {3:φιλοσοφεῖν}, μήτε γέρων {4:ὑπάρχων} {5:κοπιάτω} {6:φιλοσοφῶν}.",
+"v": [
+{
+"f": "ὢν",
+"l": "εἰμί",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "μελλέτω",
+"l": "μέλλω",
+"c": "imp pres a 3s",
+"a": "imperativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "φιλοσοφεῖν",
+"l": "φιλοσοφέω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "ὑπάρχων",
+"l": "ὑπάρχω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "κοπιάτω",
+"l": "κοπιάω",
+"c": "imp pres a 3s",
+"a": "imperativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "φιλοσοφῶν",
+"l": "φιλοσοφέω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+}
+],
+"s": "τις",
+"w": "Il soggetto è «uno, qualcuno»: νέος e γέρων sono predicativi, uniti ai participi ὤν e ὑπάρχων.",
+"i": "Né, {1:quando si è} giovani, {2:si indugi} a {3:filosofare}, né, {4:quando si è} vecchi, {5:ci si stanchi} di {6:filosofare}.",
+"n": "μελλέτω, κοπιάτω: imperativi di terza persona, con negazione μήτε."
+},
+{
+"g": "οὔτε γὰρ ἄωρος οὐδείς {1:ἐστιν} οὔτε πάρωρος πρὸς τὸ κατὰ ψυχὴν {2:ὑγιαῖνον}.",
+"v": [
+{
+"f": "ἐστιν",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ὑγιαῖνον",
+"l": "ὑγιαίνω",
+"c": "part pres a acc n s",
+"a": "participio presente attivo, accusativo neutro singolare",
+"m": 0
+}
+],
+"s": "οὐδείς",
+"w": "Nominativo singolare; ἄωρος e πάρωρος sono i nomi del predicato.",
+"i": "Nessuno, infatti, {1:è} troppo giovane né troppo vecchio per {2:la salute} dell'anima."
+},
+{
+"g": "ὁ δὲ {1:λέγων} ἢ μήπω τοῦ {2:φιλοσοφεῖν} {3:ὑπάρχειν} ὥραν ἢ {4:παρεληλυθέναι} τὴν ὥραν,",
+"v": [
+{
+"f": "λέγων",
+"l": "λέγω",
+"c": "part pres a nom m s",
+"a": "participio presente attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "φιλοσοφεῖν",
+"l": "φιλοσοφέω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "ὑπάρχειν",
+"l": "ὑπάρχω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "παρεληλυθέναι",
+"l": "παρέρχομαι",
+"c": "inf perf a",
+"a": "infinito perfetto attivo",
+"m": 0
+}
+],
+"s": "ὁ δὲ λέγων",
+"w": "Articolo e participio: «chi dice». I due infiniti hanno come soggetto l'accusativo ὥραν.",
+"i": "E {1:chi dice} che l'età di {2:filosofare} non {3:è} ancora giunta, o che {4:è già passata},",
+"n": "ὁ λέγων: participio sostantivato, soggetto della frase seguente."
+},
+{
+"g": "ὅμοιός {1:ἐστιν} τῷ {2:λέγοντι} πρὸς εὐδαιμονίαν ἢ μὴ {3:παρεῖναι} τὴν ὥραν ἢ μηκέτι {4:εἶναι}.",
+"v": [
+{
+"f": "ἐστιν",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "λέγοντι",
+"l": "λέγω",
+"c": "part pres a dat m s",
+"a": "participio presente attivo, dativo maschile singolare",
+"m": 0
+},
+{
+"f": "παρεῖναι",
+"l": "πάρειμι",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "εἶναι",
+"l": "εἰμί",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+}
+],
+"s": "",
+"w": "Continua il soggetto ὁ λέγων della frase precedente.",
+"i": "{1:è} simile a {2:chi dice} che, per la felicità, il momento non {3:è ancora arrivato} o non {4:c'è} più."
+}
+]
+}
+]
+},
+{
+"id": "epitteto",
+"a": "Epitteto",
+"g": "Ἐγχειρίδιον",
+"t": "Ciò che dipende da noi",
+"r": "Manuale 1, 1-2",
+"d": "facile",
+"k": "prosa",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Τῶν {1:ὄντων} τὰ μέν {2:ἐστιν} ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν.",
+"v": [
+{
+"f": "ὄντων",
+"l": "εἰμί",
+"c": "part pres a gen n p",
+"a": "participio presente attivo, genitivo neutro plurale",
+"m": 0
+},
+{
+"f": "ἐστιν",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "τὰ μέν",
+"w": "Articolo con valore pronominale: τὰ μέν… τὰ δέ, «alcune cose… altre». Neutro plurale, verbo al singolare.",
+"i": "Delle {1:cose che esistono}, alcune {2:sono} in nostro potere, altre non sono in nostro potere.",
+"n": "τὰ ὄντα: participio sostantivato. ἐπί + dativo: «in potere di»."
+},
+{
+"g": "ἐφ᾽ ἡμῖν μὲν ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις καὶ ἑνὶ λόγῳ ὅσα ἡμέτερα ἔργα·",
+"v": [],
+"s": "ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις",
+"w": "Una serie di nominativi: sono i soggetti del verbo «essere» sottinteso.",
+"i": "In nostro potere sono il giudizio, l'impulso, il desiderio, l'avversione e, in una parola, tutto ciò che è opera nostra;",
+"n": "Frase nominale: è sottinteso ἐστί."
+},
+{
+"g": "οὐκ ἐφ᾽ ἡμῖν δὲ τὸ σῶμα, ἡ κτῆσις, δόξαι, ἀρχαὶ καὶ ἑνὶ λόγῳ ὅσα οὐχ ἡμέτερα ἔργα.",
+"v": [],
+"s": "τὸ σῶμα, ἡ κτῆσις, δόξαι, ἀρχαὶ",
+"w": "Una serie di nominativi: sono i soggetti del verbo «essere» sottinteso.",
+"i": "non in nostro potere sono il corpo, i beni, la fama, le cariche e, in una parola, tutto ciò che non è opera nostra.",
+"n": "Frase nominale: è sottinteso ἐστί."
+},
+{
+"g": "καὶ τὰ μὲν ἐφ᾽ ἡμῖν {1:ἐστι} φύσει ἐλεύθερα, ἀκώλυτα, ἀπαραπόδιστα· τὰ δὲ οὐκ ἐφ᾽ ἡμῖν ἀσθενῆ, δοῦλα, κωλυτά, ἀλλότρια.",
+"v": [
+{
+"f": "ἐστι",
+"l": "εἰμί",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "τὰ μὲν ἐφ᾽ ἡμῖν",
+"w": "L'articolo sostantiva l'espressione: «le cose in nostro potere». Neutro plurale, verbo al singolare.",
+"i": "E le cose in nostro potere {1:sono} per natura libere, senza impedimenti, senza ostacoli; quelle non in nostro potere sono deboli, schiave, soggette a impedimenti, altrui."
+}
+]
+}
+]
+},
+{
+"id": "iliade",
+"a": "Omero",
+"g": "Ἰλιάς",
+"t": "L'ira di Achille",
+"r": "Iliade I, 1-7",
+"d": "difficile",
+"k": "esametri",
+"p": [
+{
+"r": "vv. 1-7",
+"s": [
+{
+"g": "μῆνιν {1:ἄειδε} θεὰ Πηληϊάδεω Ἀχιλῆος /",
+"v": [
+{
+"f": "ἄειδε",
+"l": "ἀείδω",
+"c": "imp pres a 2s",
+"a": "imperativo presente attivo, 2ª persona singolare",
+"m": 1
+}
+],
+"s": "",
+"w": "Imperativo di 2ª singolare: «tu». θεά è vocativo, la persona a cui si parla.",
+"i": "{1:Canta}, o dea, l'ira di Achille figlio di Peleo,",
+"n": "Πηληϊάδεω, Ἀχιλῆος: genitivi epici (attico Πηλείδου, Ἀχιλλέως)."
+},
+{
+"g": "{1:οὐλομένην}, ἣ μυρί᾽ Ἀχαιοῖς ἄλγε᾽ {2:ἔθηκε}, /",
+"v": [
+{
+"f": "οὐλομένην",
+"l": "ὄλλυμι",
+"c": "part aor m acc f s",
+"a": "participio aoristo medio, accusativo femminile singolare",
+"m": 0
+},
+{
+"f": "ἔθηκε",
+"l": "τίθημι",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ἣ",
+"w": "Pronome relativo, nominativo femminile: riprende μῆνιν, «l'ira che…».",
+"i": "{1:rovinosa}, che infiniti dolori {2:inflisse} agli Achei",
+"n": "οὐλομένην: forma epica di ὀλομένην, con allungamento metrico."
+},
+{
+"g": "πολλὰς δ᾽ ἰφθίμους ψυχὰς Ἄϊδι {1:προΐαψεν} / ἡρώων,",
+"v": [
+{
+"f": "προΐαψεν",
+"l": "προϊάπτω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "Prosegue il soggetto ἥ: l'ira.",
+"i": "e molte anime forti di eroi {1:gettò} all'Ade,",
+"n": "προΐαψεν: aoristo senza aumento, frequente in Omero."
+},
+{
+"g": "αὐτοὺς δὲ ἑλώρια {1:τεῦχε} κύνεσσιν / οἰωνοῖσί τε πᾶσι,",
+"v": [
+{
+"f": "τεῦχε",
+"l": "τεύχω",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "Prosegue ancora il soggetto ἥ. αὐτούς è oggetto, ἑλώρια predicativo.",
+"i": "e i loro corpi {1:rendeva} preda per i cani e per tutti gli uccelli,"
+},
+{
+"g": "Διὸς δ᾽ {1:ἐτελείετο} βουλή,",
+"v": [
+{
+"f": "ἐτελείετο",
+"l": "τελέω",
+"c": "ind impf mp 3s",
+"a": "indicativo imperfetto medio-passivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "βουλή",
+"w": "Nominativo singolare, posto in fondo al verso. Διός è il genitivo che ne dipende.",
+"i": "e {1:si compiva} il volere di Zeus,"
+},
+{
+"g": "ἐξ οὗ δὴ τὰ πρῶτα {1:διαστήτην} {2:ἐρίσαντε} / Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς.",
+"v": [
+{
+"f": "διαστήτην",
+"l": "διίστημι",
+"c": "ind aor a 3d",
+"a": "indicativo aoristo attivo, 3ª persona duale",
+"m": 0
+},
+{
+"f": "ἐρίσαντε",
+"l": "ἐρίζω",
+"c": "part aor a nom m d",
+"a": "participio aoristo attivo, nominativo maschile duale",
+"m": 0
+}
+],
+"s": "Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς",
+"w": "Due nominativi singolari: insieme fanno due, da cui il verbo al duale.",
+"i": "da quando, dapprima, {1:si divisero} {2:in contesa} l'Atride signore di uomini e il divino Achille.",
+"n": "διαστήτην (senza aumento) ed ἐρίσαντε sono forme di duale."
+}
+]
+}
+]
+},
+{
+"id": "odissea",
+"a": "Omero",
+"g": "Ὀδύσσεια",
+"t": "L'uomo dai molti percorsi",
+"r": "Odissea I, 1-10",
+"d": "difficile",
+"k": "esametri",
+"p": [
+{
+"r": "vv. 1-5",
+"s": [
+{
+"g": "ἄνδρα μοι {1:ἔννεπε}, μοῦσα, πολύτροπον,",
+"v": [
+{
+"f": "ἔννεπε",
+"l": "ἐννέπω",
+"c": "imp pres a 2s",
+"a": "imperativo presente attivo, 2ª persona singolare",
+"m": 1
+}
+],
+"s": "",
+"w": "Imperativo di 2ª singolare: «tu», la Musa (vocativo μοῦσα).",
+"i": "L'uomo {1:narrami}, o Musa, dai molti percorsi,"
+},
+{
+"g": "ὃς μάλα πολλὰ / {1:πλάγχθη}, ἐπεὶ Τροίης ἱερὸν πτολίεθρον {2:ἔπερσεν}·",
+"v": [
+{
+"f": "πλάγχθη",
+"l": "πλάζω",
+"c": "ind aor p 3s",
+"a": "indicativo aoristo passivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "ἔπερσεν",
+"l": "πέρθω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ὃς",
+"w": "Pronome relativo, nominativo maschile: riprende ἄνδρα.",
+"i": "che moltissimo {1:andò errando}, dopo che {2:ebbe distrutto} la sacra rocca di Troia;"
+},
+{
+"g": "πολλῶν δ᾽ ἀνθρώπων {1:ἴδεν} ἄστεα καὶ νόον {2:ἔγνω},",
+"v": [
+{
+"f": "ἴδεν",
+"l": "ὁράω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἔγνω",
+"l": "γιγνώσκω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "",
+"w": "Sottinteso: sempre l'uomo, Odisseo.",
+"i": "di molti uomini {1:vide} le città e {2:conobbe} l'indole,"
+},
+{
+"g": "πολλὰ δ᾽ ὅ γ᾽ ἐν πόντῳ {1:πάθεν} ἄλγεα ὃν κατὰ θυμόν, / {2:ἀρνύμενος} ἥν τε ψυχὴν καὶ νόστον ἑταίρων.",
+"v": [
+{
+"f": "πάθεν",
+"l": "πάσχω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἀρνύμενος",
+"l": "ἄρνυμαι",
+"c": "part pres mp nom m s",
+"a": "participio presente medio-passivo, nominativo maschile singolare",
+"m": 0
+}
+],
+"s": "ὅ",
+"w": "Pronome nominativo, «egli». πολλὰ… ἄλγεα, lontani tra loro, vanno uniti: sono l'oggetto.",
+"i": "e molti dolori {1:patì} sul mare nel suo animo, {2:cercando di salvare} la propria vita e il ritorno dei compagni.",
+"n": "ὃν… θυμόν, ἣν… ψυχήν: possessivo ὅς, ἥ, ὅν «suo»."
+}
+]
+},
+{
+"r": "vv. 6-10",
+"s": [
+{
+"g": "ἀλλ᾽ οὐδ᾽ ὣς ἑτάρους {1:ἐρρύσατο}, {2:ἱέμενός} περ·",
+"v": [
+{
+"f": "ἐρρύσατο",
+"l": "ἐρύομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἱέμενός",
+"l": "ἵημι",
+"c": "part pres mp nom m s",
+"a": "participio presente medio-passivo, nominativo maschile singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "Sottinteso: Odisseo, a cui si riferisce il participio ἱέμενος.",
+"i": "Ma neppure così {1:salvò} i compagni, pur {2:desiderandolo};",
+"n": "περ con il participio ha valore concessivo."
+},
+{
+"g": "αὐτῶν γὰρ σφετέρῃσιν ἀτασθαλίῃσιν {1:ὄλοντο}, / νήπιοι,",
+"v": [
+{
+"f": "ὄλοντο",
+"l": "ὄλλυμι",
+"c": "ind aor m 3p",
+"a": "indicativo aoristo medio, 3ª persona plurale",
+"m": 1
+}
+],
+"s": "",
+"w": "Sottinteso: i compagni, a cui si riferisce l'apposizione νήπιοι.",
+"i": "per la loro stessa follia, infatti, {1:perirono}, stolti,"
+},
+{
+"g": "οἳ κατὰ βοῦς Ὑπερίονος Ἠελίοιο / {1:ἤσθιον}·",
+"v": [
+{
+"f": "ἤσθιον",
+"l": "ἐσθίω",
+"c": "ind impf a 3p",
+"a": "indicativo imperfetto attivo, 3ª persona plurale",
+"m": 0
+}
+],
+"s": "οἳ",
+"w": "Pronome relativo, nominativo plurale: i compagni.",
+"i": "che {1:divorarono} i buoi del Sole Iperione;",
+"n": "κατὰ… ἤσθιον: tmesi, da κατεσθίω «divorare»."
+},
+{
+"g": "αὐτὰρ ὁ τοῖσιν {1:ἀφείλετο} νόστιμον ἦμαρ.",
+"v": [
+{
+"f": "ἀφείλετο",
+"l": "ἀφαιρέω",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ὁ",
+"w": "In Omero ὁ è pronome: «egli», cioè il dio Sole.",
+"i": "ed egli {1:tolse} loro il giorno del ritorno."
+},
+{
+"g": "τῶν ἁμόθεν γε, θεά, θύγατερ Διός, {1:εἰπὲ} καὶ ἡμῖν.",
+"v": [
+{
+"f": "εἰπὲ",
+"l": "λέγω",
+"c": "imp aor a 2s",
+"a": "imperativo aoristo attivo, 2ª persona singolare",
+"m": 1
+}
+],
+"s": "",
+"w": "Imperativo di 2ª singolare: «tu», la dea.",
+"i": "Di queste vicende, da un punto qualsiasi, o dea figlia di Zeus, {1:racconta} anche a noi."
+}
+]
+}
+]
+},
+{
+"id": "antigone",
+"a": "Sofocle",
+"g": "Ἀντιγόνη",
+"t": "Le leggi non scritte",
+"r": "Antigone 450-464",
+"d": "difficile",
+"k": "trimetri giambici",
+"p": [
+{
+"r": "vv. 450-457",
+"s": [
+{
+"g": "οὐ γάρ τί μοι Ζεὺς {1:ἦν} ὁ {2:κηρύξας} τάδε,",
+"v": [
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "κηρύξας",
+"l": "κηρύσσω",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+}
+],
+"s": "ὁ κηρύξας",
+"w": "Articolo e participio: «colui che ha proclamato». Ζεύς è il nome del predicato.",
+"i": "Per me, infatti, non {1:era} Zeus {2:chi ha proclamato} questi divieti,"
+},
+{
+"g": "οὐδ᾽ ἡ ξύνοικος τῶν κάτω θεῶν Δίκη / τοιούσδ᾽ ἐν ἀνθρώποισιν {1:ὥρισεν} νόμους,",
+"v": [
+{
+"f": "ὥρισεν",
+"l": "ὁρίζω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ἡ ξύνοικος τῶν κάτω θεῶν Δίκη",
+"w": "Tra l'articolo ἡ e il nome Δίκη sta racchiuso tutto ciò che la descrive.",
+"i": "né la Giustizia che abita con gli dèi di sotterra {1:ha stabilito} tali leggi tra gli uomini;"
+},
+{
+"g": "οὐδὲ {1:σθένειν} τοσοῦτον {2:ᾠόμην} τὰ σὰ / κηρύγμαθ᾽ ὥστ᾽ ἄγραπτα κἀσφαλῆ θεῶν / νόμιμα {3:δύνασθαι} θνητὸν {4:ὄνθ᾽} {5:ὑπερδραμεῖν}.",
+"v": [
+{
+"f": "σθένειν",
+"l": "σθένω",
+"c": "inf pres a",
+"a": "infinito presente attivo",
+"m": 0
+},
+{
+"f": "ᾠόμην",
+"l": "οἴομαι",
+"c": "ind impf mp 1s",
+"a": "indicativo imperfetto medio-passivo, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "δύνασθαι",
+"l": "δύναμαι",
+"c": "inf pres mp",
+"a": "infinito presente medio-passivo",
+"m": 0
+},
+{
+"f": "ὄνθ᾽",
+"l": "εἰμί",
+"c": "part pres a acc m s",
+"a": "participio presente attivo, accusativo maschile singolare",
+"m": 0
+},
+{
+"f": "ὑπερδραμεῖν",
+"l": "ὑπερτρέχω",
+"c": "inf aor a",
+"a": "infinito aoristo attivo",
+"m": 0
+}
+],
+"s": "",
+"w": "ᾠόμην è 1ª singolare: «io». τὰ σὰ κηρύγματα, accusativo, è il soggetto dell'infinito σθένειν.",
+"i": "né {2:credevo} che i tuoi bandi {1:avessero tanta forza} che un uomo, {4:essendo} mortale, {3:potesse} {5:calpestare} le leggi non scritte e incrollabili degli dèi.",
+"n": "κἀσφαλῆ = καὶ ἀσφαλῆ (crasi). ὄνθ᾽ = ὄντα, eliso davanti a spirito aspro."
+},
+{
+"g": "οὐ γάρ τι νῦν γε κἀχθές, ἀλλ᾽ ἀεί ποτε / {1:ζῇ} ταῦτα, κοὐδεὶς {2:οἶδεν} ἐξ ὅτου {3:᾽φάνη}.",
+"v": [
+{
+"f": "ζῇ",
+"l": "ζάω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "οἶδεν",
+"l": "οἶδα",
+"c": "ind perf a 3s",
+"a": "indicativo perfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "᾽φάνη",
+"l": "φαίνω",
+"c": "ind aor p 3s",
+"a": "indicativo aoristo passivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "ταῦτα",
+"w": "Neutro plurale con verbo al singolare, ζῇ. Poi il soggetto di οἶδεν è κοὐδείς, «e nessuno».",
+"i": "Esse infatti non {1:vivono} da oggi o da ieri, ma da sempre, e nessuno {2:sa} da quando {3:siano apparse}.",
+"n": "κἀχθές = καὶ ἐχθές, κοὐδείς = καὶ οὐδείς (crasi); ᾽φάνη = ἐφάνη."
+}
+]
+},
+{
+"r": "vv. 458-464",
+"s": [
+{
+"g": "τούτων ἐγὼ οὐκ {1:ἔμελλον}, ἀνδρὸς οὐδενὸς / φρόνημα {2:δείσασ᾽}, ἐν θεοῖσι τὴν δίκην / {3:δώσειν}·",
+"v": [
+{
+"f": "ἔμελλον",
+"l": "μέλλω",
+"c": "ind impf a 1s",
+"a": "indicativo imperfetto attivo, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "δείσασ᾽",
+"l": "δείδω",
+"c": "part aor a nom f s",
+"a": "participio aoristo attivo, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "δώσειν",
+"l": "δίδωμι",
+"c": "inf fut a",
+"a": "infinito futuro attivo",
+"m": 0
+}
+],
+"s": "ἐγὼ",
+"w": "Pronome espresso per dare forza. Il participio δείσασα, femminile, conferma che parla Antigone.",
+"i": "Io non {1:avevo intenzione}, {2:per paura} della superbia di nessun uomo, di {3:pagare la pena} davanti agli dèi per averle violate.",
+"n": "δίκην διδόναι: «pagare la pena», con il genitivo della colpa (τούτων)."
+},
+{
+"g": "{1:θανουμένη} γὰρ {2:ἐξῄδη}, τί δ᾽ οὔ; / κεἰ μὴ σὺ {3:προυκήρυξας}.",
+"v": [
+{
+"f": "θανουμένη",
+"l": "θνῄσκω",
+"c": "part fut m nom f s",
+"a": "participio futuro medio, nominativo femminile singolare",
+"m": 0
+},
+{
+"f": "ἐξῄδη",
+"l": "ἔξοιδα",
+"c": "ind ppf a 1s",
+"a": "indicativo piuccheperfetto attivo, 1ª persona singolare",
+"m": 1
+},
+{
+"f": "προυκήρυξας",
+"l": "προκηρύσσω",
+"c": "ind aor a 2s",
+"a": "indicativo aoristo attivo, 2ª persona singolare",
+"m": 0
+}
+],
+"s": "",
+"w": "1ª singolare: «io». θανουμένη, nominativo femminile, si riferisce al soggetto.",
+"i": "{2:Sapevo} bene, infatti, che {1:sarei morta} — e come no? — anche se tu non {3:avessi emanato il bando}.",
+"n": "κεἰ = καὶ εἰ (crasi). ἐξῄδη regge il participio predicativo."
+},
+{
+"g": "εἰ δὲ τοῦ χρόνου / πρόσθεν {1:θανοῦμαι}, κέρδος αὔτ᾽ ἐγὼ {2:λέγω}.",
+"v": [
+{
+"f": "θανοῦμαι",
+"l": "θνῄσκω",
+"c": "ind fut m 1s",
+"a": "indicativo futuro medio, 1ª persona singolare",
+"m": 0
+},
+{
+"f": "λέγω",
+"l": "λέγω",
+"c": "ind pres a 1s",
+"a": "indicativo presente attivo, 1ª persona singolare",
+"m": 1
+}
+],
+"s": "ἐγὼ",
+"w": "Pronome nominativo espresso; anche θανοῦμαι è di 1ª singolare.",
+"i": "E se {1:morirò} prima del tempo, io lo {2:chiamo} un guadagno.",
+"n": "αὔτ᾽ = αὐτό: nell'elisione l'accento risale sulla prima sillaba."
+},
+{
+"g": "ὅστις γὰρ ἐν πολλοῖσιν ὡς ἐγὼ κακοῖς / {1:ζῇ}, πῶς ὅδ᾽ οὐχὶ {2:κατθανὼν} κέρδος {3:φέρει};",
+"v": [
+{
+"f": "ζῇ",
+"l": "ζάω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 0
+},
+{
+"f": "κατθανὼν",
+"l": "καταθνῄσκω",
+"c": "part aor a nom m s",
+"a": "participio aoristo attivo, nominativo maschile singolare",
+"m": 0
+},
+{
+"f": "φέρει",
+"l": "φέρω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ὅδ᾽",
+"w": "«Costui», ripreso da ὅστις, «chiunque», soggetto della relativa.",
+"i": "Chi infatti {1:vive}, come me, tra molti mali, come non {3:ricava} un guadagno {2:morendo}?",
+"n": "κατθανών = καταθανών (apocope della preposizione)."
+}
+]
+}
+]
+},
+{
+"id": "giovanni",
+"a": "Nuovo Testamento",
+"g": "Κατὰ Ἰωάννην",
+"t": "In principio era il Logos",
+"r": "Vangelo di Giovanni 1, 1-5",
+"d": "facile",
+"k": "koinè",
+"p": [
+{
+"r": "",
+"s": [
+{
+"g": "Ἐν ἀρχῇ {1:ἦν} ὁ λόγος, καὶ ὁ λόγος {2:ἦν} πρὸς τὸν θεόν, καὶ θεὸς {3:ἦν} ὁ λόγος.",
+"v": [
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ὁ λόγος",
+"w": "Il nominativo con l'articolo è il soggetto; θεός, senza articolo, è il predicato.",
+"i": "In principio {1:era} il Verbo, e il Verbo {2:era} presso Dio, e il Verbo {3:era} Dio.",
+"n": "θεὸς ἦν ὁ λόγος: il soggetto è ὁ λόγος, che ha l'articolo; θεός è il nome del predicato."
+},
+{
+"g": "Οὗτος {1:ἦν} ἐν ἀρχῇ πρὸς τὸν θεόν.",
+"v": [
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "Οὗτος",
+"w": "Pronome dimostrativo al nominativo: riprende ὁ λόγος.",
+"i": "Egli {1:era} in principio presso Dio."
+},
+{
+"g": "Πάντα δι᾽ αὐτοῦ {1:ἐγένετο}, καὶ χωρὶς αὐτοῦ {2:ἐγένετο} οὐδὲ ἓν ὃ {3:γέγονεν}.",
+"v": [
+{
+"f": "ἐγένετο",
+"l": "γίγνομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἐγένετο",
+"l": "γίγνομαι",
+"c": "ind aor m 3s",
+"a": "indicativo aoristo medio, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "γέγονεν",
+"l": "γίγνομαι",
+"c": "ind perf a 3s",
+"a": "indicativo perfetto attivo, 3ª persona singolare",
+"m": 0
+}
+],
+"s": "Πάντα",
+"w": "Neutro plurale con verbo al singolare. Nella seconda parte il soggetto è οὐδὲ ἕν, «neppure una cosa».",
+"i": "Tutto {1:fu fatto} per mezzo di lui, e senza di lui non {2:fu fatto} nulla di ciò che {3:esiste}."
+},
+{
+"g": "Ἐν αὐτῷ ζωὴ {1:ἦν}, καὶ ἡ ζωὴ {2:ἦν} τὸ φῶς τῶν ἀνθρώπων·",
+"v": [
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "ἦν",
+"l": "εἰμί",
+"c": "ind impf a 3s",
+"a": "indicativo imperfetto attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "ζωὴ",
+"w": "Nominativo singolare: prima soggetto di «c'era», poi, con l'articolo, soggetto di τὸ φῶς ἦν.",
+"i": "In lui {1:era} la vita, e la vita {2:era} la luce degli uomini;"
+},
+{
+"g": "καὶ τὸ φῶς ἐν τῇ σκοτίᾳ {1:φαίνει}, καὶ ἡ σκοτία αὐτὸ οὐ {2:κατέλαβεν}.",
+"v": [
+{
+"f": "φαίνει",
+"l": "φαίνω",
+"c": "ind pres a 3s",
+"a": "indicativo presente attivo, 3ª persona singolare",
+"m": 1
+},
+{
+"f": "κατέλαβεν",
+"l": "καταλαμβάνω",
+"c": "ind aor a 3s",
+"a": "indicativo aoristo attivo, 3ª persona singolare",
+"m": 1
+}
+],
+"s": "τὸ φῶς",
+"w": "Neutro singolare: nominativo e accusativo sono uguali, decide il senso. Poi il soggetto è ἡ σκοτία.",
+"i": "e la luce {1:splende} nelle tenebre, e le tenebre non l'{2:hanno sopraffatta}.",
+"n": "κατέλαβεν può significare anche «comprendere, accogliere»."
+}
+]
+}
+]
+}
+]

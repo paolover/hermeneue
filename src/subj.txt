@@ -1,0 +1,92 @@
+#volpe
+Ἀλώπηξ | Nominativo singolare: è l'unico nominativo della frase e concorda con la 3ª persona singolare.
+- | Sottinteso: sempre la volpe. Lo conferma il participio Ἀπαλλαττομένη, nominativo femminile singolare. Nel discorso diretto il soggetto di εἰσιν è «i grappoli».
+τῶν ἀνθρώπων ἔνιοι | Nominativo plurale: ἔνιοι regge il partitivo τῶν ἀνθρώπων, «alcuni degli uomini».
+#leone
+μῦς | Nominativo singolare. Λέοντος non può essere soggetto: è genitivo, nel genitivo assoluto.
+Ὁ δὲ | L'articolo seguito da δέ vale «quello, egli» e segnala un cambio di soggetto: ora è il leone.
+Ἀλώπηξ | Nominativo singolare femminile, concordato con il participio θεασαμένη. Il soggetto di ηὐλαβήθη è invece il leone.
+ὃς | Pronome nominativo, «egli»: è il leone. Nella battuta il soggetto passa a «io» (ἐφοβήθην, ἐθαύμασα) e poi a τις, «qualcuno».
+Ὁ λόγος | Articolo e nome al nominativo singolare, davanti a un verbo di 3ª singolare.
+#ciro
+παῖδες δύο | Nominativo plurale: il verbo è di 3ª plurale. I due genitivi iniziali indicano l'origine.
+- | Sottinteso nella principale: Dario, già nominato nella temporale (ἠσθένει Δαρεῖος). Il duale τὼ παῖδε è soggetto dell'infinito παρεῖναι, quindi in accusativo.
+ὁ μὲν οὖν πρεσβύτερος | Articolo e aggettivo sostantivato al nominativo. μέν annuncia il δέ della frase seguente.
+- | Sottinteso: ancora Dario. Κῦρον è accusativo, quindi oggetto.
+ὁ Κῦρος | Nominativo con articolo: ora Ciro è soggetto, mentre Τισσαφέρνην è oggetto di λαβών.
+Τισσαφέρνης | Nominativo della principale. Δαρεῖος e Ἀρταξέρξης sono i soggetti dei due verbi retti da ἐπεί.
+ὁ δὲ | «Quello», cioè Artaserse: ὁ δέ segnala il cambio di soggetto.
+ἡ δὲ μήτηρ | Nominativo femminile, concordato con il participio ἐξαιτησαμένη.
+ὁ δ᾽ | «Egli», cioè Ciro. È anche il soggetto sottinteso di tutte le subordinate.
+Παρύσατις μὲν δὴ ἡ μήτηρ | Nominativo con la sua apposizione; il participio φιλοῦσα concorda con questo soggetto.
+#erodoto
+ἱστορίης ἀπόδεξις | ἀπόδεξις è l'unico nominativo di nome, ripreso da ἥδε. Tutti i genitivi dipendono da qui.
+τὰ γενόμενα | Participio sostantivato, neutro plurale: per questo il verbo γένηται è al singolare.
+ἔργα μεγάλα τε καὶ θωμαστά | Neutro plurale con verbo al singolare.
+- | Sottinteso: Greci e barbari, appena nominati al dativo.
+#tucidide
+Θουκυδίδης Ἀθηναῖος | Nominativo in apertura: lo storico si presenta come soggetto. L'oggetto è τὸν πόλεμον.
+- | I participi al nominativo singolare ἀρξάμενος ed ἐλπίσας si riferiscono sempre a Tucidide.
+ἀμφότεροι | Nominativo plurale: è il soggetto di ᾖσαν. Il participio τεκμαιρόμενος, singolare, riguarda ancora Tucidide.
+- | ὁρῶν, nominativo singolare, è Tucidide. τὸ ἄλλο Ἑλληνικόν è accusativo, oggetto di ὁρῶν.
+κίνησις | Nominativo femminile singolare; μεγίστη ne completa il predicato e αὕτη lo riprende.
+τὰ γὰρ πρὸ αὐτῶν καὶ τὰ ἔτι παλαίτερα | L'articolo neutro plurale rende sostantivi anche πρὸ αὐτῶν: «i fatti prima di questi». Il verbo è al singolare.
+- | 1ª persona singolare: «io», Tucidide. Il soggetto dell'infinito γενέσθαι, cioè i fatti antichi, è sottinteso.
+#apologia
+ὑμεῖς | Soggetto della subordinata, 2ª plurale. Quello della principale οἶδα è «io», sottinteso.
+ἐγὼ δ᾽ οὖν καὶ αὐτὸς | Nominativi per la 1ª persona. ἔλεγον qui è 3ª plurale: soggetto «gli accusatori».
+- | 3ª plurale con soggetto sottinteso: gli accusatori.
+- | ἐθαύμασα è 1ª singolare: «io». Il soggetto di ἐψεύσαντο sono gli accusatori.
+- | Il soggetto di ἔλεγον è «essi». ὑμᾶς, accusativo, è il soggetto dell'infinito εὐλαβεῖσθαι.
+τὸ γάρ τοι θάνατον δεδιέναι | L'articolo neutro sostantiva l'infinito: «il temere la morte» fa da soggetto.
+δοκεῖν | L'infinito fa da soggetto: «credere di sapere».
+οὐδεὶς | Nominativo singolare: «nessuno». Nell'interrogativa il soggetto è ancora la morte.
+- | 3ª plurale: gli uomini in generale, soggetto sottinteso.
+#metafisica
+Πάντες ἄνθρωποι | Nominativo plurale, concordato con ὀρέγονται. φύσει è dativo: «per natura».
+ἡ τῶν αἰσθήσεων ἀγάπησις | Costruzione «a panino»: tra articolo e nome sta il genitivo che dipende dal nome.
+- | Le sensazioni, sottintese da τῶν αἰσθήσεων. Poi ἡ διὰ τῶν ὀμμάτων è il soggetto del secondo membro.
+- | La desinenza -ούμεθα indica la 1ª plurale: «noi».
+αὕτη | Nominativo femminile singolare: «questa» sensazione, cioè la vista.
+#epicuro
+τις | Il soggetto è «uno, qualcuno»: νέος e γέρων sono predicativi, uniti ai participi ὤν e ὑπάρχων.
+οὐδείς | Nominativo singolare; ἄωρος e πάρωρος sono i nomi del predicato.
+ὁ δὲ λέγων | Articolo e participio: «chi dice». I due infiniti hanno come soggetto l'accusativo ὥραν.
+- | Continua il soggetto ὁ λέγων della frase precedente.
+#epitteto
+τὰ μέν | Articolo con valore pronominale: τὰ μέν… τὰ δέ, «alcune cose… altre». Neutro plurale, verbo al singolare.
+ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις | Una serie di nominativi: sono i soggetti del verbo «essere» sottinteso.
+τὸ σῶμα, ἡ κτῆσις, δόξαι, ἀρχαὶ | Una serie di nominativi: sono i soggetti del verbo «essere» sottinteso.
+τὰ μὲν ἐφ᾽ ἡμῖν | L'articolo sostantiva l'espressione: «le cose in nostro potere». Neutro plurale, verbo al singolare.
+#iliade
+- | Imperativo di 2ª singolare: «tu». θεά è vocativo, la persona a cui si parla.
+ἣ | Pronome relativo, nominativo femminile: riprende μῆνιν, «l'ira che…».
+- | Prosegue il soggetto ἥ: l'ira.
+- | Prosegue ancora il soggetto ἥ. αὐτούς è oggetto, ἑλώρια predicativo.
+βουλή | Nominativo singolare, posto in fondo al verso. Διός è il genitivo che ne dipende.
+Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς | Due nominativi singolari: insieme fanno due, da cui il verbo al duale.
+#odissea
+- | Imperativo di 2ª singolare: «tu», la Musa (vocativo μοῦσα).
+ὃς | Pronome relativo, nominativo maschile: riprende ἄνδρα.
+- | Sottinteso: sempre l'uomo, Odisseo.
+ὅ | Pronome nominativo, «egli». πολλὰ… ἄλγεα, lontani tra loro, vanno uniti: sono l'oggetto.
+- | Sottinteso: Odisseo, a cui si riferisce il participio ἱέμενος.
+- | Sottinteso: i compagni, a cui si riferisce l'apposizione νήπιοι.
+οἳ | Pronome relativo, nominativo plurale: i compagni.
+ὁ | In Omero ὁ è pronome: «egli», cioè il dio Sole.
+- | Imperativo di 2ª singolare: «tu», la dea.
+#antigone
+ὁ κηρύξας | Articolo e participio: «colui che ha proclamato». Ζεύς è il nome del predicato.
+ἡ ξύνοικος τῶν κάτω θεῶν Δίκη | Tra l'articolo ἡ e il nome Δίκη sta racchiuso tutto ciò che la descrive.
+- | ᾠόμην è 1ª singolare: «io». τὰ σὰ κηρύγματα, accusativo, è il soggetto dell'infinito σθένειν.
+ταῦτα | Neutro plurale con verbo al singolare, ζῇ. Poi il soggetto di οἶδεν è κοὐδείς, «e nessuno».
+ἐγὼ | Pronome espresso per dare forza. Il participio δείσασα, femminile, conferma che parla Antigone.
+- | 1ª singolare: «io». θανουμένη, nominativo femminile, si riferisce al soggetto.
+ἐγὼ | Pronome nominativo espresso; anche θανοῦμαι è di 1ª singolare.
+ὅδ᾽ | «Costui», ripreso da ὅστις, «chiunque», soggetto della relativa.
+#giovanni
+ὁ λόγος | Il nominativo con l'articolo è il soggetto; θεός, senza articolo, è il predicato.
+Οὗτος | Pronome dimostrativo al nominativo: riprende ὁ λόγος.
+Πάντα | Neutro plurale con verbo al singolare. Nella seconda parte il soggetto è οὐδὲ ἕν, «neppure una cosa».
+ζωὴ | Nominativo singolare: prima soggetto di «c'era», poi, con l'articolo, soggetto di τὸ φῶς ἦν.
+τὸ φῶς | Neutro singolare: nominativo e accusativo sono uguali, decide il senso. Poi il soggetto è ἡ σκοτία.
