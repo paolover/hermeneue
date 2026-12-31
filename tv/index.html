@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>ἑρμήνευε per TV</title>
+<meta name="claude:search" content="Versione per televisore dell'app ἑρμήνευε: brani di greco antico a caratteri grandi, da seguire una frase alla volta con le frecce e il tasto OK del telecomando. Mostra verbo, soggetto e traduzione passo per passo. Sfondo color vino, scaffale di libri, evidenziazioni zafferano.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;650&family=GFS+Didot&family=Literata:wght@400;500&display=swap">
+<style>
+/* Browser TV datati: niente funzioni CSS recenti. 1rem = unità calcolata dallo script sullo schermo. */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#1c0a12;color:#fbeef0;font-family:Commissioner,Arial,sans-serif}
+body{font-size:1rem;line-height:1.4}
+.gr{font-family:"GFS Didot",Literata,"Times New Roman",serif}
+.p{position:absolute;top:0;left:0;width:100%;height:100%;padding:2.2rem 3.6rem;display:flex;flex-direction:column}
+.off{display:none!important}
+button{font:inherit;color:inherit;border:0;cursor:pointer;text-align:left}
+button:focus{outline:none}
+h1{font:400 2.7rem/1 "GFS Didot",Literata,serif;margin:0}
+.dim{color:#d9b4bd}
+#shelf{display:flex;align-items:flex-end;height:13.6rem;margin-top:.8rem;overflow:hidden;border-bottom:.6rem solid #5c1230;flex:none}
+.bk{flex:1 0 3.7rem;height:10.2rem;margin-right:.3rem;border-radius:.3rem .3rem 0 0;padding:.6rem .3rem;-webkit-writing-mode:vertical-rl;writing-mode:vertical-rl;font-size:1rem;line-height:1.2;overflow:hidden;white-space:nowrap;display:flex;align-items:flex-start;flex-direction:column;justify-content:center}
+.bk b{font-weight:650}
+.c0{background:#a32c52}.c1{background:#d9748c;color:#2b0e19}.c2{background:#86203f}.c3{background:#f3cdd3;color:#2b0e19}
+.bk:focus,.bk.cur{background:#ffc72e;color:#2b0e19;height:12.6rem}
+#info{flex:1;overflow:hidden;padding-top:1.1rem;min-height:0}
+#info .t{font-size:2.4rem;line-height:1.15}#info .s{font-size:1.25rem;margin-top:.3rem}
+#tiles{display:flex;flex:none}
+.tile{flex:1;margin-right:.8rem;background:#3a1322;border-radius:.6rem;padding:.8rem 1rem;font-size:1rem;min-height:3.8rem}
+.tile:last-child{margin-right:0}.tile b{display:block;font-weight:650;font-size:1.15rem}
+.tile:focus{background:#ffc72e;color:#2b0e19}.tile:focus .dim{color:#2b0e19}
+.help{flex:none;margin-top:1rem;font-size:.95rem;color:#d9b4bd}
+kbd{font:inherit;color:#fbeef0;background:#5c1230;border-radius:.3rem;padding:.1rem .5rem;margin-right:.2rem}
+#rh{flex:none;display:flex;justify-content:space-between;font-size:1.05rem}
+#mid{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:.6rem 0}
+#g{font-size:2.7em;line-height:1.42}#i{font-size:1.75em;line-height:1.4;font-family:Literata,Georgia,serif;margin-top:.6em}
+.w{border-radius:.15em;padding:0 .06em}
+.vv{border-radius:.15em;padding:0 .12em}
+.vm{background:#ffc72e;color:#2b0e19}.vo{background:#6b4a10;box-shadow:inset 0 -.09em #ffc72e}
+.sj{color:#7fdcec;border-bottom:.08em solid #7fdcec}
+.w.on{outline:.09em solid #fff;outline-offset:.04em}
+#ex{flex:none;background:#3a1322;border-radius:.6rem;padding:.9rem 1.2rem;font-size:1.25rem;min-height:8.2rem}
+#ex p{margin:0 0 .35rem}#ex .l{font-size:1.25em}#ex b{font-weight:650}
+#dots{display:flex;flex:none;margin:.7rem 0}#dots i{flex:1;height:.3rem;margin-right:.3rem;border-radius:.2rem;background:#5c1230}#dots i.on{background:#ffc72e}
+#bar{display:flex;flex:none;align-items:center}
+#bar button{background:#5c1230;border-radius:.5rem;padding:.55rem 1rem;margin-right:.6rem;font-size:1rem}
+#bar #ok{background:#ffc72e;color:#2b0e19;font-weight:650}#bar span{margin-left:auto;font-size:.95rem;color:#d9b4bd}
+</style>
+</head>
+<body>
+<div id="home" class="p">
+<div style="display:flex;align-items:flex-end"><h1 class="gr" lang="grc">ἑρμήνευε</h1><span class="dim" style="margin-left:1.4rem;font-size:1.15rem">Scegli un testo dallo scaffale</span></div>
+<div id="shelf"></div><div id="info"><p id="wait" style="font-size:1.4rem">Carico i testi…</p></div><div id="tiles"></div>
+<div class="help"><kbd>Frecce</kbd> scegli &nbsp; <kbd>OK</kbd> apri</div></div>
+<div id="read" class="p off">
+<div id="rh"><span id="rt"></span><span id="rn" class="dim"></span></div>
+<div id="mid"><div id="g" class="gr" lang="grc"></div><div id="i"></div></div>
+<div id="ex"></div><div id="dots"></div>
+<div id="bar"><button id="ok" tabindex="-1"></button><button id="pv" tabindex="-1">Frase prima</button><button id="nx" tabindex="-1">Frase dopo</button><button id="bk" tabindex="-1">Scaffale</button><span><kbd>◀ ▶</kbd> parola &nbsp; <kbd>▲ ▼</kbd> frase &nbsp; <kbd>OK</kbd> avanti</span></div></div>
+<script src="tv.js"></script>
+</body>
+</html>
