@@ -24,8 +24,8 @@ function home(){
   cur=ex=null;$('read').className='p off';$('home').className='p';
   $('shelf').innerHTML=all().map(function(t,i){return '<button class="bk c'+(i%4)+'" data-t="'+esc(t.id)+'"><b>'+esc(t.a||'Mio testo')+'</b><span class="gr">'+esc(t.g||t.t)+'</span></button>'}).join('');
   $('tiles').innerHTML=X.map(function(x,i){return '<button class="tile" data-x="'+i+'"><b>'+esc(x.n)+'</b><span class="dim">Esempio svolto</span></button>'}).join('')+
-    '<button class="tile" data-m="1"><b>'+(steps?'Modo: passo passo':'Modo: testo a fronte')+'</b><span class="dim">'+'OK per cambiare modo'+'</span></button>'+
-    '<button class="tile" data-q="1"><b>Versione completa</b><span class="dim">Per PC e telefono</span></button>';
+    '<button class="tile" data-m="1"><b>'+(steps?'Modo: passo passo':'Modo: testo a fronte')+'</b><span class="dim">'+'OK per cambiare'+'</span></button>'+
+    '<button class="tile" data-q="1"><b>App completa</b><span class="dim">Per PC e telefono</span></button>';
   var l=LS('tv-last'),b=$('shelf').children,f=b[0];for(var i=0;i<b.length;i++)if(b[i].getAttribute('data-t')===l)f=b[i];focus(f);
 }
 function focus(b){if(!b)return;b.focus();var p=b.parentNode;[].forEach.call($('shelf').children,function(x){x.classList.remove('cur')});
