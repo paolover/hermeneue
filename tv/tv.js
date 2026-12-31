@@ -15,7 +15,7 @@ function look(w){return EX[exact(w)]||LO[bare(w)]||GE[bare(w)]||[]}
 /* ---------- stato ---------- */
 var steps=LS('tv-modo')!=='fronte',cur=null,ex=null,list=[],n=0,stage=0,word=-1,words=[],lastTile=0;
 var framed=false;try{framed=window.parent!==window}catch(e){framed=true}
-var LAST=4;
+var LAST=4,APP=/[?&]app/.test(location.search); /* APP: dentro l'app Android */
 
 /* ---------- scaffale ---------- */
 function mine(){var s=LS('store'),o=[];if(s&&s.items)Object.keys(s.items).forEach(function(k){var v=s.items[k];if(v&&v.k==='testo'&&v.x&&v.x.p)o.push(v.x)});return o}
@@ -25,7 +25,7 @@ function home(){
   $('shelf').innerHTML=all().map(function(t,i){return '<button class="bk c'+(i%4)+'" data-t="'+esc(t.id)+'"><b>'+esc(t.a||'Mio testo')+'</b><span class="gr">'+esc(t.g||t.t)+'</span></button>'}).join('');
   $('tiles').innerHTML=X.map(function(x,i){return '<button class="tile" data-x="'+i+'"><b>'+esc(x.n)+'</b><span class="dim">Esempio svolto</span></button>'}).join('')+
     '<button class="tile" data-m="1"><b>'+(steps?'Modo: passo passo':'Modo: testo a fronte')+'</b><span class="dim">'+'OK per cambiare'+'</span></button>'+
-    '<button class="tile" data-q="1"><b>App completa</b><span class="dim">Per PC e telefono</span></button>';
+    (APP?'':'<button class="tile" data-q="1"><b>App completa</b><span class="dim">Per PC e telefono</span></button>');
   var l=LS('tv-last'),b=$('shelf').children,f=b[0];for(var i=0;i<b.length;i++)if(b[i].getAttribute('data-t')===l)f=b[i];focus(f);
 }
 function focus(b){if(!b)return;b.focus();var p=b.parentNode;[].forEach.call($('shelf').children,function(x){x.classList.remove('cur')});
@@ -90,6 +90,10 @@ function key(e){var c=e.keyCode,k=e.key,L=c===37||k==='ArrowLeft',R=c===39||k===
   if(L)focus(a.previousElementSibling);else if(R)focus(a.nextElementSibling);else if(W&&p===$('shelf'))focus($('tiles').children[Math.min($('tiles').children.length-1,Math.floor(lastTile/$('shelf').children.length*$('tiles').children.length))]);
   else if(U&&p===$('tiles'))focus($('shelf').children[lastTile]);else if(O){if(!e.repeat)pick(a)}else if(B&&framed)window.parent.postMessage('herm-tv-esci','*');else if(!(U||W))return;e.preventDefault()}
 document.addEventListener('keydown',key);
+/* chiamate dall'app Android, che riceve i tasti del telecomando */
+window.hermKey=function(c,rep){key({keyCode:c,repeat:!!rep,preventDefault:function(){}});return true};
+window.hermBack=function(){if(cur||ex){back();return true}return false};
+window.hermState=function(){return ex?'esempio':cur?cur.id+' '+n+' '+stage+' '+word:T.length?'scaffale':'attesa'};
 function up(t,sel){while(t&&t!==document){if(t.matches&&t.matches(sel))return t;t=t.parentNode}return null}
 document.addEventListener('click',function(e){var b=up(e.target,'button'),w=up(e.target,'.w');if(b){if(b.id==='ok')ok();else if(b.id==='pv')move(-1);else if(b.id==='nx')move(1);else if(b.id==='bk')back();else pick(b)}else if(w){word=+w.getAttribute('data-k');draw()}});
 document.addEventListener('mouseover',function(e){var b=up(e.target,'#shelf button, #tiles button'),w=up(e.target,'.w');if(b&&b!==document.activeElement){b.focus();if(b.parentNode===$('shelf')){lastTile=[].indexOf.call(b.parentNode.children,b);info(b.getAttribute('data-t'))}}else if(w&&+w.getAttribute('data-k')!==word){word=+w.getAttribute('data-k');draw()}});
