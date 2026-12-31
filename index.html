@@ -7,15 +7,15 @@
 <script>/* sui televisori apre da solo la versione TV */
 if(self===top&&/github\.io$/.test(location.hostname)&&!/[?&]pc/.test(location.search)&&/SMART-?TV|SmartTV|Web0S|HbbTV|BRAVIA|Google ?TV|Android ?TV|AFT[A-Z]/i.test(navigator.userAgent))location.replace("tv/");</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;650&family=GFS+Didot&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;650&family=Gentium+Book+Plus&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a12);--ink:light-dark(#2b0e19,#f8e9ec);--soft:light-dark(#71505b,#cfaeb7);--line:light-dark(#e6d3d8,#4a2333);--wine:#5c1230;--sel:light-dark(#fbe6ea,#46192b);--panel:light-dark(#fdf4f5,#2a111b);--saf:#ffc72e;--saf2:light-dark(#fff0c2,#6b4a10);--sub:light-dark(#0c6b7c,#6fd3e4);--link:light-dark(#8a1746,#ff9dba)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Commissioner,system-ui,sans-serif;overflow-x:clip}
-.gr{font-family:"GFS Didot",Literata,"Times New Roman",serif}
-h1,h2,h3{line-height:1.15;margin:0;font-weight:500}h2{font:400 clamp(28px,4vw,40px)/1.1 "GFS Didot",Literata,serif}h3{font-size:18px;font-weight:650}
+.gr{font-family:"Gentium Book Plus",Literata,"Times New Roman",serif}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:500}h2{font:400 clamp(28px,4vw,40px)/1.1 "Gentium Book Plus",Literata,serif}h3{font-size:18px;font-weight:650}
 p{margin:0 0 .8em}a{color:var(--link)}
 .wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -36,15 +36,15 @@ textarea{resize:vertical;line-height:1.6}label{display:block;font-weight:500;mar
 <style>
 header{background:var(--wine);color:#fff}
 header .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:14px 10px}
-h1{font:400 clamp(34px,5vw,46px)/1 "GFS Didot",Literata,serif}
+h1{font:400 clamp(34px,5vw,46px)/1 "Gentium Book Plus",Literata,serif}
 nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;max-width:100%}
 nav a{flex:none;color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;min-height:44px}
 nav button{flex:none;color:#fff;background:none;border:1px solid #d9748c;padding:8px 12px;border-radius:8px;min-height:44px}nav button:hover{background:#7a2446}#tv{position:fixed;top:0;left:0;width:100%;height:100%;z-index:20;background:#1c0a12}#tv iframe{width:100%;height:100%;border:0;display:block}
 nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);color:#2b0e19;font-weight:650}
 .shelf{background:var(--wine)}
 .shelf>div{display:flex;align-items:flex-end;gap:5px;overflow-x:auto;padding-top:18px;border-bottom:10px solid #3a0a1d}
-.bk{flex:1 0 58px;max-width:92px;height:196px;border:0;border-radius:4px 4px 0 0;padding:12px 6px;writing-mode:vertical-rl;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:2px;transition:height .2s;border-inline:3px solid #0002}
-.bk b{font-weight:650;font-size:15px;line-height:1.15}.bk span{font-size:15px;line-height:1.15;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-height:100%}
+.bk{flex:1 0 58px;max-width:92px;height:196px;border:0;border-radius:4px 4px 0 0;padding:12px 6px;color:#fff;transition:height .2s;border-inline:3px solid #0002}
+.bk i{font-style:normal;height:100%;margin:auto;writing-mode:vertical-rl;text-align:left;display:flex;flex-direction:column;justify-content:center;gap:2px}.bk b{font-weight:650;font-size:15px;line-height:1.15}.bk span{font-size:15px;line-height:1.15;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-height:100%}
 .bk:nth-child(4n+1){background:#a32c52}.bk:nth-child(4n+2){background:#d9748c;color:#2b0e19;height:180px}.bk:nth-child(4n+3){background:#86203f;height:206px}.bk:nth-child(4n){background:#f3cdd3;color:#2b0e19;height:188px}
 .bk[aria-current=true]{background:var(--saf);color:#2b0e19;height:222px}
 .bk.add{background:transparent;color:#fff;border:2px dashed #d9748c;border-bottom:0;height:180px}
@@ -62,7 +62,7 @@ nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);co
 .cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 26px}
 .s{display:contents}
 .c{padding:9px 12px;border-radius:8px;cursor:pointer;margin-bottom:3px}
-.c.g{font:21px/1.62 "GFS Didot",Literata,serif}.c.i{font:17px/1.62 Literata,Georgia,serif}
+.c.g{font:21px/1.62 "Gentium Book Plus",Literata,serif}.c.i{font:17px/1.62 Literata,Georgia,serif}
 .c:hover{background:var(--panel)}.s.on .c{background:var(--sel)}
 .v{font-weight:inherit;border-radius:4px;padding:1px 3px;margin:0 -3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .s.on .v,.all .v{background:var(--saf2);box-shadow:inset 0 -2px var(--saf)}
@@ -78,7 +78,7 @@ nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);co
 .cover{color:var(--soft);font-style:italic}
 #panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;grid-column:1/-1;margin:2px 0 16px}
 #panel h3{margin-bottom:6px}#panel section+section{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
-.lem{font:26px/1.2 "GFS Didot",Literata,serif}
+.lem{font:26px/1.2 "Gentium Book Plus",Literata,serif}
 .vb{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:8px;margin-inline:-8px;min-height:44px}
 .vb:hover{background:var(--sel)}.vb .gr{font-size:19px;background:var(--saf2);padding:0 4px;border-radius:4px}.vb.m .gr{background:var(--saf);color:#2b0e19}
 .steps{display:flex;gap:4px;margin:8px 0 12px}.steps i{flex:1;height:6px;border-radius:3px;background:var(--line)}.steps i.on{background:var(--saf)}
@@ -93,10 +93,10 @@ nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);co
 <section id="v-dizionario" hidden>
 <style>
 .pad{padding-block:32px 64px}.find{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:12px;margin:18px 0 10px}
-#abc{display:flex;gap:2px;overflow-x:auto;margin-bottom:14px}#abc button{flex:1 0 40px;min-height:44px;border:0;background:none;border-radius:6px;font:20px "GFS Didot",Literata,serif}#abc button:hover,#abc .on{background:var(--saf);color:#2b0e19}
+#abc{display:flex;gap:2px;overflow-x:auto;margin-bottom:14px}#abc button{flex:1 0 40px;min-height:44px;border:0;background:none;border-radius:6px;font:20px "Gentium Book Plus",Literata,serif}#abc button:hover,#abc .on{background:var(--saf);color:#2b0e19}
 .en{border-bottom:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 28px}
 .en .row{margin-top:6px}.en p{margin:0}.en .b{min-height:40px;padding:5px 12px;font-size:14px}
-.occ{background:none;border:0;padding:8px 0;text-align:left;font:17px/1.4 "GFS Didot",Literata,serif;text-decoration:underline;text-decoration-color:var(--saf);text-underline-offset:4px}
+.occ{background:none;border:0;padding:8px 0;text-align:left;font:17px/1.4 "Gentium Book Plus",Literata,serif;text-decoration:underline;text-decoration-color:var(--saf);text-underline-offset:4px}
 @media(max-width:600px){.find,.en{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="wrap pad"><h2>Dizionario greco – italiano</h2>
@@ -107,12 +107,12 @@ nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);co
 <section id="v-metodo" hidden>
 <style>
 .me{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px}.me>section.full{grid-column:1/-1}
-.me h3{font:400 26px/1.2 "GFS Didot",Literata,serif;margin-bottom:10px}
+.me h3{font:400 26px/1.2 "Gentium Book Plus",Literata,serif;margin-bottom:10px}
 .me ol,.me ul{margin:0;padding-left:1.3em}.me li{margin-bottom:8px}
 .me table{width:100%;border-collapse:collapse}.me td,.me th{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}.me th{font-weight:650}
 .me .gr{font-size:1.12em}.me td.gr{color:var(--ink)}
 .ex{background:var(--wine);color:#fff;padding-block:32px}.ex .row .b{background:transparent;color:#fff;border-color:#d9748c}.ex .row .b.on,.ex .row .b.k{background:var(--saf);color:#2b0e19}
-.ex .big{font:clamp(24px,4vw,38px)/1.5 "GFS Didot",Literata,serif;margin:20px 0 14px;min-height:3em}
+.ex .big{font:clamp(24px,4vw,38px)/1.5 "Gentium Book Plus",Literata,serif;margin:20px 0 14px;min-height:3em}
 .ex .big mark{background:var(--saf);color:#2b0e19;border-radius:5px;padding:0 5px}.ex .big s{text-decoration:none;opacity:.45}
 .ex .say{min-height:7.5em;max-width:68ch;font-size:17px}.ex h2{color:#fff}
 @media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}}
@@ -172,8 +172,8 @@ nav a:hover{background:#7a2446}nav a[aria-current=page]{background:var(--saf);co
 
 <section id="v-nuovo" hidden>
 <style>
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}.two h3{font:400 26px/1.2 "GFS Didot",Literata,serif;margin-bottom:12px}
-.two>div>*+*{margin-top:12px}#ng{font:20px/1.6 "GFS Didot",Literata,serif;min-height:240px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}.two h3{font:400 26px/1.2 "Gentium Book Plus",Literata,serif;margin-bottom:12px}
+.two>div>*+*{margin-top:12px}#ng{font:20px/1.6 "Gentium Book Plus",Literata,serif;min-height:240px}
 .res{border-top:1px solid var(--line);padding:14px 0}.res .gr{font-size:18px;max-height:9em;overflow:auto;white-space:pre-line}
 .msg{background:var(--sel);border-radius:8px;padding:12px 14px}.msg:empty{display:none}
 .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--saf);width:0}

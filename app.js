@@ -79,7 +79,7 @@ function caps(){$('nsb').disabled=!web;$('nb1').disabled=!ask;if(!web&&!$('nsm')
 /* ---------- lettura ---------- */
 let view='leggi',cur=null,pg=0,sel=0,word=null,foc=0,guide=0,hide=!!LS('hide'),all=false,open={};
 const S=()=>cur.p[pg].s[sel];const tid=(p,s)=>'t-'+cur.id+'-'+p+'-'+s;
-function shelf(){$('shelf').innerHTML=texts().map(t=>`<button class="bk" data-t="${esc(t.id)}" aria-current="${cur?.id===t.id}" title="${esc(t.a+', '+t.t)}"><b>${esc(t.a||'Mio testo')}</b><span class="gr">${esc(t.g||t.t)}</span></button>`).join('')+'<button class="bk add" data-t="+"><b>Aggiungi un testo</b></button>'}
+function shelf(){$('shelf').innerHTML=texts().map(t=>`<button class="bk" data-t="${esc(t.id)}" aria-current="${cur?.id===t.id}" title="${esc(t.a+', '+t.t)}"><i><b>${esc(t.a||'Mio testo')}</b><span class="gr">${esc(t.g||t.t)}</span></i></button>`).join('')+'<button class="bk add" data-t="+"><i><b>Aggiungi un testo</b></i></button>'}
 $('shelf').onclick=e=>{const b=e.target.closest('.bk');if(b)location.hash=b.dataset.t==='+'?'nuovo':b.dataset.t};
 function greek(s,on){const m=/\{(\d+):([^}]*)\}|([^{]+)/g,plain=s.g.replace(/\{\d+:([^}]*)\}/g,'$1');let a=-1,b=-1;if(s.s){a=plain.indexOf(s.s);b=a+s.s.length}
   let off=0,h='',x;const words=(t,vn)=>{let l=0,o='';for(const q of t.matchAll(WORD)){o+=esc(t.slice(l,q.index));const at=off+q.index;const c=(at>=a&&at<b&&on&&guide>=2?' sj':'')+(on&&guide>=3&&!vn&&CONN[exact(q[0])]?' cn':'')+(on&&word&&word.at===at?' cur':'');o+=`<span class="w${c}" data-w="${esc(q[0])}" data-at="${at}"${vn?` data-v="${vn}"`:''}>${esc(q[0])}</span>`;l=q.index+q[0].length}o+=esc(t.slice(l));off+=t.length;return o};
