@@ -6,6 +6,8 @@ App web in italiano per imparare a tradurre dal greco antico, pensata per studen
 
 **Versione TV:** https://paolover.github.io/hermeneue/tv/
 
+**App per Android TV, Google TV e Fire TV:** https://paolover.github.io/hermeneue/apk/ (funziona anche senza internet; se c'è già una versione precedente, va prima disinstallata)
+
 ## Che cosa fa
 
 - **Testi a fronte**: 13 brani greco/italiano. Cliccando una frase si evidenziano la corrispondente e i verbi, con l'analisi.
@@ -26,6 +28,7 @@ I testi greci sono in pubblico dominio. Traduzioni, analisi e dizionario sono st
 
 - `index.html`, `app.js`: l'app, senza dipendenze da installare
 - `tv/`: versione per televisore, in JavaScript essenziale per i browser meno recenti
+- `android/tv/`: app per Android TV, costruita e provata da GitHub Actions
 - `esempi.json`: esempi svolti del Metodo
 - `testi.json`, `dizionario.json`: dati generati, da non modificare a mano
 - `src/`: sorgenti dei dati. Dopo una modifica: `python3 src/build.py`
